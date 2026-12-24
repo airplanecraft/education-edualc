@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "volume_novice",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "01-first": "p9–25 首次成功看T1误入名单，想查是谁开的文件。上轮离线实跑 start复现login→T1 T2，export→T3。复核上轮盲答 ACACCC，6/6。练习推演 双卡改done比名单,export改完应空。缺完整手写与现场验证。"
+  },
+  "figures": [
+    "p11 图1.1 缩读可辨，本机开文件，许可后执行",
+    "p17 图1.2 缩读可辨，分清数据和源码入口",
+    "p19 图1.3 缩读可辨，T2独过两关",
+    "p23 图1.4 缩读可辨，三处复现材料"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9–25 本机开文件,脚本预设,看任务状态行,T3缺词,完成且命中,只证重读"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p13 初看PASS会以为修好了。建议把已复现放在PASS旁加粗，复验时说出通过后仍应出现的错误编号。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p9–25 start复现login→T1 T2，export→T3。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p11 图1.1 缩读可辨，本机开文件，许可后执行；p17 图1.2 缩读可辨，分清数据和源码入口；p19 图1.3 缩读可辨，T2独过两关；p23 图1.4 缩读可辨，三处复现材料"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p9–25 首次成功看T1误入名单，想查是谁开的文件，只证重读"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p24–25 双卡改done比名单,export改完应空。选择题单看选项可排除部分干扰项，容易高估掌握程度。建议先遮选项并写反例，复验时换一组输入再判。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p23 图1.4 缩读可辨，三处复现材料，能据此复述。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p9–25 p11 图1.1 缩读可辨，本机开文件，许可后执行，可从对应副本进入。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p9–25 首次成功看T1误入名单，想查是谁开的文件"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p24–25 换条件推演 双卡改done比名单,export改完应空，依据 本机开文件,脚本预设,看任务状态行,T3缺词,完成且命中,只证重读"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "assertion"
+      ],
+      "prompt": "Which expected result should you use for Login?",
+      "options": [
+        "The list of open task IDs derived from the requirement",
+        "A copy of the list just printed",
+        "The number of matches"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "An independent expectation reveals the extra completed task."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "assertion"
+      ],
+      "prompt": "Two open tasks share a title with a completed task between them. How should you compare the results?",
+      "options": [
+        "Convert them to a set",
+        "Compare the two IDs as an ordered list",
+        "Check the length"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A set or a length would accept the IDs in reverse order."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "subprocess"
+      ],
+      "prompt": "The output limit is exceeded halfway through. What should the report say?",
+      "options": [
+        "Discard the excess lines and accept the output so far",
+        "The run was incomplete"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A later check might still fail."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "test-evidence"
+      ],
+      "prompt": "One test ran with exit code zero and an empty success list. Can you deliver?",
+      "options": [
+        "Yes",
+        "No. Check whether the required test was skipped."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A skipped test contributes to the count without entering the success list."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "test-evidence"
+      ],
+      "prompt": "The source is identical across two runs. Can the previous report stand in for the current one?",
+      "options": [
+        "Yes, the files match",
+        "No, check the current run ID"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The version identifies the files and the run ID identifies the execution."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "assertion"
+      ],
+      "prompt": "All four checks passed yesterday. Today one line changed. How should you use the report?",
+      "options": [
+        "Keep it as evidence for the old version and approve a fresh run",
+        "Reuse it if the filename matches",
+        "Check only the pass count"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Delivery requires both the current version and the current run."
+    }
+  ]
+}

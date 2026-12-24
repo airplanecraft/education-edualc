@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Install the extension in a fresh copy and query Docs, a registered project with no conditions.",
+      "done": "The query returns empty conditions and user memory survives removal.",
+      "solution": "solutions/ch08_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Register an older tool under the same name before enabling the plugin.",
+      "done": "Activation fails and the original tool still answers a call.",
+      "solution": "solutions/ch08_ex2.py"
+    }
+  ]
+}

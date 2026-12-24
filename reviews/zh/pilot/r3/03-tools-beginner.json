@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_final_b",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "03-tools": "代理初学者，按顺序读盲稿，核对74–75页全对。Python 3.12.12临时副本离线实操，未测联网、其他平台或真人体验。借用end对应模块验证关键操作，未逐行手敲全章。36–53页。首次成功为Ready。首次需要推断为44页lambda。盲答 BAABA。扩展双键题仅推演。最有帮助的是49页注释变、编号末尾2427不变，能分出录制和本地读取。优先改进见44页首次lambda需猜如何把一个参数适配到两个。改成具名小函数对照，复验能指出空列表传给谁。"
+  },
+  "figures": [
+    "PDF缩图第39 图3.1 未登记不读盘",
+    "PDF缩图第42 图3.2 先看tool_calls",
+    "PDF缩图第51 图3.3 id配tool_call_id"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "38、46页，能区分坏键、缺文件及缺编号三种停止位置。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "44页首次lambda需猜如何把一个参数适配到两个。改成具名小函数对照，复验能指出空列表传给谁。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "44–49页旧聊天回放、test通过，探针回单含自加注释。反复重输41页字典易错，建议给可导入样例，复验重开解释器能直接试坏参数。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "39、42页缩图分支可辨，沿空正文有请求走到取编号。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "49页注释变、编号末尾2427不变，能分出录制和本地读取。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "53页能推演rules加进枚举和本地映射，第二题可照46页改写。加入缺回单条件，复验是否识别缺号。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "51页循三步找声明、执行、同号回单。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "36、51页Ready及旧聊天两问验证接口衔接，能指出还缺第二轮发送。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "49页为何旧录制能读到今天的注释最吸引我。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "46–49页把未录入的注释加到line.py，实际回单有新行，同编号仍能配对。"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Stop before the second read, record both call IDs, and immediately ask another question.",
+      "done": "The first ID has an execute event. The second has only a request. The read count at cancellation is one.",
+      "solution": "solutions/ch05_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Enter invalid to give the second call a bad argument. Find the ID of the successful read.",
+      "done": "You can identify two receipts and one file read. Only the first execute event says read.",
+      "solution": "solutions/ch05_ex2.py"
+    }
+  ]
+}

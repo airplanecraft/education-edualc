@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "volume_novice",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "13-install": "p243–261 离开源码还能否运行。上轮离线实跑 包摘要吻合，离线安装1.0.0并导出记录。复核上轮盲答 CABCAA，6/6。练习推演 改名改字节验摘要,交换参数反驳写死。缺完整手写与现场验证。"
+  },
+  "figures": [
+    "p246 图13.1 缩读可辨，入口加载函数",
+    "p249 图13.2 缩读可辨，只传wheel",
+    "p259 图13.3 缩读可辨，外部验行为"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p243–261 安装入口,随包资源,重算摘要,导入位置,审失败更新,无用量未知"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p252–253 从ch13/start执行导出，第一问按系统选解释器，第二问按来源选wheel，能直接找到随书安装对应行。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p253 随书包及run-env/bin/python与上轮实跑路径相符，两项输入无需回翻安装页。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p246 图13.1 缩读可辨，入口加载函数；p249 图13.2 缩读可辨，只传wheel；p259 图13.3 缩读可辨，外部验行为"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p243–261 离开源码还能否运行，无用量未知"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p260–261 改名改字节验摘要,交换参数反驳写死。选择题单看选项可排除部分干扰项，容易高估掌握程度。建议先遮选项并写反例，复验时换一组输入再判。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p259 图13.3 缩读可辨，外部验行为，能据此复述。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p252–253 两次输入按系统、包来源分别列出，生成记录与命令两条路径，接p264核对安装。上轮实际交接成功。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p243–261 离开源码还能否运行"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p260–261 换条件推演 改名改字节验摘要,交换参数反驳写死，依据 安装入口,随包资源,重算摘要,导入位置,审失败更新,无用量未知"
+    }
+  }
+}

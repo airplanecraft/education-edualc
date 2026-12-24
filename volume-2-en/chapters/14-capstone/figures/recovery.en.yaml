@@ -1,0 +1,5 @@
+{
+  "a": "git diff shows the edit",
+  "b": "workers.json records test",
+  "c": "/tasks shows fresh IDs"
+}

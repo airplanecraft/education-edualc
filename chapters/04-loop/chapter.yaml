@@ -1,0 +1,1 @@
+{"title":{"zh":"实现 Agent Loop，让模型根据文件回答问题"},"code":"ch04","requires":["03-tools"],"introduces":["loop","turn","stop"]}

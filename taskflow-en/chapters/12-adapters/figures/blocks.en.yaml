@@ -1,0 +1,15 @@
+{
+  "title": "One read in two formats",
+  "a0": "DeepSeek action",
+  "b0": "tool_calls",
+  "c0": "arguments string",
+  "a1": "Anthropic action",
+  "b1": "tool_use",
+  "c1": "input object",
+  "a2": "DeepSeek result",
+  "b2": "tool role",
+  "c2": "tool_call_id",
+  "a3": "Anthropic result",
+  "b3": "user role",
+  "c3": "tool_use_id"
+}

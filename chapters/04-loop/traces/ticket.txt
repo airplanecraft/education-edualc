@@ -1,0 +1,2 @@
+{'role': 'tool', 'tool_call_id': 'local-1', 'content': '"""Select the next ticket.\nBook: Chapter 4, section 4.3\nRun: python lab.py test\n"""\ndef next_ticket(tickets):\n    return min(tickets)\n\n# marker: amber-kite-47\n'}
+answer | min(tickets) compares ticket strings. A10 precedes A2. | 1

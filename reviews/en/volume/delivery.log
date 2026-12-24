@@ -1,0 +1,20 @@
+/Users/eric/work/education/books/edualc/taskflow-en/lab/check_delivery.py:13: SyntaxWarning: invalid escape sequence '\s'
+  assert re.search(r'^\s*2\s+Annotation\s+'+re.escape(url)+'\s*$',out('pdfinfo','-url',p),re.M)
+checking /Users/eric/work/education/books/edualc/taskflow-en/delivery/edualc-volume-1-en.pdf
+PDF Version: 1.4
+File is not encrypted
+File is not linearized
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+checking /Users/eric/work/education/books/edualc/taskflow-en/delivery/edualc-volume-1-en-preview.pdf
+PDF Version: 1.4
+File is not encrypted
+File is not linearized
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+edualc-volume-1-en 276 pages 14 chapters 154 command lines in both formats
+f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c edualc-volume-1-en.pdf
+3089d4c4fd3789fe48d90a3c3e66c83e2eeb13748c3a94bc26a7399058a70543 edualc-volume-1-en.epub
+edualc-volume-1-en-preview 67 pages 3 chapters 39 command lines in both formats
+aa466eb8e207398c2ac33f7820c0e0885ad7400168e238ce67d2e11d265793a6 edualc-volume-1-en-preview.pdf
+c714cf4c8b5fd965c5877c9797adc1967a9ec673ffe14daaa50ab36156263bae edualc-volume-1-en-preview.epub

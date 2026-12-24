@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "按 3.5 运行独做脚本。任选一处，读卡和日志，写下下一步，输入目录编号核对。",
+      "done": "说明能否再次写入，用 written 的条数核对这个样本的写入次数。",
+      "solution": "solutions/ch03_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "在 3.5 实验里把检查点放在 proposed 之后。只凭旧状态先猜待批数，再重放两条新记录。",
+      "done": "指出哪一行关闭了提议，解释只保存位置为何不够。",
+      "solution": "solutions/ch03_ex2.py"
+    }
+  ]
+}

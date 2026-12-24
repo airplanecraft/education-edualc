@@ -1,0 +1,15 @@
+{
+  "title": "Trace one call",
+  "a0": "Propose",
+  "b0": "request",
+  "c0": "read-1-1 proposed",
+  "a1": "Run",
+  "b1": "execute",
+  "c1": "read-1-1 read",
+  "a2": "Reply",
+  "b2": "return",
+  "c2": "read-1-1 receipt",
+  "a3": "Inspect",
+  "b3": "inspect",
+  "c3": "/inspect 3"
+}

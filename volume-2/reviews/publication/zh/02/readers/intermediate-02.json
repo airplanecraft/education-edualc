@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "p27–41 中级代理逐页浏览，实跑start check-start。34移开旧笔记后能判新建。最有用的是32破坏引号阻断合法参数。变式推演，改选Docs仍不能抬高用户上限。优先改善 p40二选一易猜，要求附source并撤参再查。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p30/33/36 图2.1起依次缩读可辨 API优先、只读上限、三种来源"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p33授权交集独立于选组"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p29先拆语法和登记才谈覆盖"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p34移开旧笔记后能判新建。多次改名后需回翻34找旧笔记，附恢复顺序并重启核对"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p30/33/36 图2.1起依次缩读可辨 API优先、只读上限、三种来源"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p32破坏引号阻断合法参数"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p40重启核来源排除临时参数。p40二选一易猜，要求附source并撤参再查"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p39能依次问来源、权限、重名"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p38根目录查历史再回原start"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p35重名仍拒写"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p27–41 换题判断，改选Docs仍不能抬高用户上限"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "tfbeginner",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "01-first": "p4、7–19。最有用的是先看输入状态再比名单。首次成功为 Ready 后看到 T1 T2，自己换卡实测并恢复。自测5/5。优先修图1.3，避免误读独立判断。 代理试读，Python 3.12.12 临时副本 OFFLINE=1，各章 start 检查及 end 测试通过。未测联网、安装及付费，未逐行重建全章。盲答见 r1/beginner.md，已对照 p75–76。沿用未变图页，复核 r2 唯一文字改动 p48。"
+  },
+  "figures": [
+    "p9 图1.1 请求与原文方向可辨",
+    "p13 图1.2 两入口分别查名单和源码",
+    "p16 图1.3 T2通过，箭头像依赖",
+    "p17 图1.4 顺次核对输入、结果和条件"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p13 实跑可指出替身发路径，本机才读，if 缺 status"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p10–15 版本、定位、运行、比较顺序清楚，按提示可从解释器退出"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p10–14 在 start 两条命令得到名单与源码，能照 p14 核对状态并恢复"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p16 缩图文字清楚，卡间箭头像 T1 传给 T2，改成并列后让读者单独判断 T3"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p15、19 实改 T3 done 仍命中 export，排除了恰好正确"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p19 第二题可复述 p15，换另一个命中词并请提交前后行，复验是否会选反例"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p16–17 按图可独立复列关键词、状态、实际编号和筛选条件"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p17–20 还原初始卡后首问中 T1 T2 与运行一致"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p14 两项都关闭谁还要接手，促使我换卡复跑"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p19 自拟 sync 的 S1、S2，S2 关闭后应空却仍返回两个编号"
+    }
+  }
+}

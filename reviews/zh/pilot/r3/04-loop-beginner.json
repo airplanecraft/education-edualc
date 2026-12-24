@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_final_b",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "04-loop": "代理初学者，按顺序读盲稿，核对74–75页全对。Python 3.12.12临时副本离线实操，未测联网、其他平台或真人体验。借用end对应模块验证关键操作，未逐行手敲全章。54–73页。首次成功为probe回单末尾2427。首次需猜62页zip的配对语义。盲答 ABAAB。未从空文件重写两模块。最有帮助的是65–67页结果相同和改变对应不同终点，test两行PASS。优先改进见62页tuple、zip连用，难凭前置解释签名怎样配对。加双调用展开例，复验能写出两对。"
+  },
+  "figures": [
+    "PDF缩图第56 图4.1 回单接在助手后",
+    "PDF缩图第60 图4.2 零剩余仍可执行本轮",
+    "PDF缩图第65 图4.3 同动作不同结果",
+    "PDF缩图第71 图4.4 换短语核对读取数"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "59、67页，能分开轮数、读取数、放行次数，拒发实测仍读1。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "62页tuple、zip连用，难凭前置解释签名怎样配对。加双调用展开例，复验能写出两对。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "63、67页0、1、2轮实测分别budget零读、budget一读、answer一读。69页闭卷重建跨度大，建议把70页回调说明前移，复测只看题能否写出接口。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "56页箭头清楚，但模型提出读取放在system+user框易误认发言人。移到assistant框，遮正文复问。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "65–67页结果相同和改变对应不同终点，test两行PASS。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "73页错号实测Missing matching receipt；4.1完成标准已给两种结论，建议追加第三组未知结果，复验能先预测再跑。"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "71页看卡可恢复预算与重复，拒发和无效编号需回翻。补两分支，复验能区分零读和一读。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "54、67页从上一章回单到改短语，输出证实文件内容进入本地脚本答案。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "54页“谁看见了这段代码”促使我检查第二次输入。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "67页换new-hat-42，两处一起变化，答案读数1，能排除固定旧短语。"
+    }
+  }
+}

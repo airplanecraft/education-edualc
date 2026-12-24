@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "模型究竟看到了什么？"
+  },
+  "code": "ch11",
+  "requires": [
+    "10-rules"
+  ],
+  "introduces": [
+    "snapshot",
+    "reserve",
+    "compact"
+  ]
+}

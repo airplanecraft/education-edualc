@@ -1,0 +1,20 @@
+[
+  {
+    "id": "plugin",
+    "en": "Plugin",
+    "zh": "插件",
+    "introducedIn": "08-plugins"
+  },
+  {
+    "id": "plugin-manifest",
+    "en": "Plugin manifest",
+    "zh": "插件清单",
+    "introducedIn": "08-plugins"
+  },
+  {
+    "id": "activation-transaction",
+    "en": "Activation transaction",
+    "zh": "启用事务",
+    "introducedIn": "08-plugins"
+  }
+]

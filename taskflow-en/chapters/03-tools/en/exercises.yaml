@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Register the fixed key rules for taskflow/rules.txt. Update the declaration and execution function, then count disk reads for an empty argument object.",
+      "done": "rules returns the exercise file verbatim. Empty arguments produce an error with the original ID and zero file reads.",
+      "solution": "solutions/ch03_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Write a display function that receives requests in order A, B and results in order B, A. A reads line and B reads rules. Return the source and rules as a list in request order.",
+      "done": "After you swap the results, each request still displays its own file contents.",
+      "solution": "solutions/ch03_ex2.py"
+    }
+  ]
+}

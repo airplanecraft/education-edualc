@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "在全新副本装好扩展，查已登记但条件为空的 Docs。",
+      "done": "返回空条件并保留用户记忆。",
+      "solution": "solutions/ch08_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "预登记同名工具再启用插件。",
+      "done": "启用失败且原工具仍可调用。",
+      "solution": "solutions/ch08_ex2.py"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Create two cards in tasks.json with a shared keyword and different statuses. Predict the IDs before running the search. Then mark the open card done and compare. Restore the original file.",
+      "done": "Give the keyword, statuses, expected IDs and complete observed IDs for both runs. Identify each unwanted card.",
+      "solution": "solutions/ch01_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Search for export and confirm the correct result. Change one value so the title still matches but the list should be empty. Record the second run and restore the original value.",
+      "done": "Submit the task line and Matches line from each run. Explain why the first result alone cannot establish that the search checks status.",
+      "solution": "solutions/ch01_ex2.py"
+    }
+  ]
+}

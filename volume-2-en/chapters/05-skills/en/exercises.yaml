@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Write a skill for sorting today's tickets. For equal priorities, put the smaller ticket number first. Swap their input order and try again.",
+      "done": "Submit both orders for priority 1 tickets T9 and T2 and priority 2 ticket T1. Compare with the solution.",
+      "solution": "solutions/ch05_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Keep two copies of the same skill. Include an empty-project check only in the project copy. Load both and choose the one to use.",
+      "done": "Give the full name you chose and identify the instruction that differs between the bodies.",
+      "solution": "solutions/ch05_ex2.py"
+    }
+  ]
+}

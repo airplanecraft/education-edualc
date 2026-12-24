@@ -1,0 +1,9 @@
+{
+  "title": "同一台机器上的两个环境",
+  "a0": "build-env",
+  "b0": "build 调用 flit_core",
+  "a1": "dist",
+  "b1": "留下可检查的 wheel",
+  "a2": "run-env",
+  "b2": "pip 安装，生成命令"
+}

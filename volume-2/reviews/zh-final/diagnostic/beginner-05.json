@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "05-skills": "第5章 冻结PDF p77–92 代理顺读关键段与全部图题，实跑start/check-start。probe search --finish API:T8 后 Web waiting、API done。纸排特设规则得T2 T9 T1。 实操只覆盖所列项目，其他判断为推演。最有帮助的是只数完成总数为何会漏掉串单？ 优先改「先按优先」独做同级按编号，易带到12章。标临时约定，换序复验。"
+  },
+  "figures": [
+    "第5章 冻结PDF p77–92 图5.1起依序见p79/84/88 两T8都等，列索引后才取正文，项目版查空项目。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第5章 冻结PDF p77–92 技能是可复用的排查步骤。发现时建索引，按需加载在选定来源后才打开正文。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第5章 冻结PDF p77–92 4章Web/API在这里改用带项目的编号。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第5章 冻结PDF p77–92 probe search --finish API:T8 后 Web waiting、API done。纸排特设规则得T2 T9 T1。未重载同名技能，宜用修改前后备注复验。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第5章 冻结PDF p77–92 图5.1起依序见p79/84/88 两T8都等，列索引后才取正文，项目版查空项目。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第5章 冻结PDF p77–92 反转同级输入，第5章规则不改变结果。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第5章 冻结PDF p77–92 盲答6/6，逐题引文见beginner-trial.md。5.6可凭关键词猜，要求给加载前后两份上下文。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第5章 冻结PDF p77–92 章末复述：能从用途、卡身和上下文三处重查技能。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "第5章 冻结PDF p77–92 4章Web/API在这里改用带项目的编号。 能从用途、卡身和上下文三处重查技能。独做同级按编号，易带到12章。标临时约定，换序复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第5章 冻结PDF p77–92 只数完成总数为何会漏掉串单？"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第5章 冻结PDF p77–92 反转同级输入，第5章规则不改变结果。 据此改输入后逐项比对。"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "09-tests",
+  "recordedAt": "2026-12-22T11:45:05.672249+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "edualc",
+    "--learn"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch09/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Learning terminal. Type /help.\nlearn> script\nlearn> Review the exercise source and checks. Type /approve-tests to run them.\nlearn> HOLD status=finished count=4 required=['test_search.SearchTests.test_open_export', 'test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] passed=['test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_open_export'] missing=['test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] failed=['test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] run=7faa00aa117f4e0b9200db5cfc3a0390 version=8b0bed693551aade0d0dbdc3f23614fcbf40f989882af4557d618f55b1bb34b6\nlearn> Registered: /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/tmpsjf01u8u/taskflow/search.py\nlearn> --- before/search.py\n+++ after/search.py\n@@ -5,7 +5,7 @@\n def search(tasks, query):\n     matches = []\n     for task in tasks:\n-        if query.lower() in task[\"title\"].lower():\n+        if query.lower() in task[\"title\"].lower() and task[\"status\"] == \"open\":\n             matches.append(task[\"id\"])\n     return matches\n \n\nlearn> --- before/search.py\n+++ after/search.py\n@@ -5,7 +5,7 @@\n def search(tasks, query):\n     matches = []\n     for task in tasks:\n-        if query.lower() in task[\"title\"].lower():\n+        if query.lower() in task[\"title\"].lower() and task[\"status\"] == \"open\":\n             matches.append(task[\"id\"])\n     return matches\n \n\nlearn> Applied\nlearn> HOLD status=finished count=4 required=['test_search.SearchTests.test_open_export', 'test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] passed=['test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_open_export'] missing=['test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] failed=['test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] run=7faa00aa117f4e0b9200db5cfc3a0390 version=8b0bed693551aade0d0dbdc3f23614fcbf40f989882af4557d618f55b1bb34b6\nlearn> Review the exercise source and checks. Type /approve-tests to run them.\nlearn> PASS status=finished count=4 required=['test_search.SearchTests.test_open_export', 'test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] passed=['test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order', 'test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_open_export'] missing=[] failed=[] run=61d71c0bb02f4a859399689ff338dc52 version=4bf06674b5073e4cfed120d7ca611db18ba4e8dce524fa29c5fe9a73875df4dc\nlearn> PASS status=finished count=4 required=['test_search.SearchTests.test_open_export', 'test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order'] passed=['test_search.SearchTests.test_hide_done_login', 'test_search.SearchTests.test_keep_input_order', 'test_search.SearchTests.test_no_match', 'test_search.SearchTests.test_open_export'] missing=[] failed=[] run=61d71c0bb02f4a859399689ff338dc52 version=4bf06674b5073e4cfed120d7ca611db18ba4e8dce524fa29c5fe9a73875df4dc\nlearn> "
+    }
+  ]
+}

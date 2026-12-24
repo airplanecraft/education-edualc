@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "12-adapters",
+  "recordedAt": "2026-12-22T11:44:35.668188+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "test_providers.py"
+  ],
+  "env": {},
+  "entry": "ch12/end/test_providers.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Check both offline protocols at the conversation boundary.\nBook: Chapter 12, section 12.1\nRun: python test_providers.py\n\"\"\"\nimport unittest\nfrom edualc.loop import run\nfrom edualc.providers import PROFILES, adapter, fixture\nfrom edualc.protocols import decode_other, encode_other\n\n\nclass ProtocolTests(unittest.TestCase):\n    def test_two_rounds(self):\n        for profile, (_, key, _, _) in PROFILES.items():\n            sent = []\n\n            def capture(host, credential, body):\n                sent.append(body)\n                return fixture(profile)(host, credential, body)\n\n            reply = adapter(profile, \"sample\", {key: \"fake\"}, capture)\n            result = run(\"Read.\", reply, event=lambda r: None)\n            self.assertEqual(result, (\"answer\", \"Receipt received.\", 1))\n            self.assertEqual(len(sent), 2)\n            last = sent[-1][\"messages\"][-1]\n            if profile == \"other\":\n                self.assertEqual(last[\"content\"][0][\"tool_use_id\"], \"sample-1\")\n            else:\n                self.assertEqual(last[\"tool_call_id\"],\n                                 sent[-1][\"messages\"][-2][\"tool_calls\"][0][\"id\"])\n\n    def test_missing_id(self):\n        sample = dict(stop_reason=\"tool_use\", content=[\n            dict(type=\"tool_use\", name=\"read_line\", input={\"key\": \"line\"})])\n        result = run(\"Read.\", lambda m, t: decode_other(sample))\n        self.assertEqual((result[0], result[2]), (\"invalid-call\", 0))\n\n    def test_text_only(self):\n        reply = adapter(\"other\", \"text\", {}, None, supports_tools=False)\n        self.assertEqual(run(\"Read.\", reply)[::2], (\"unverified\", 0))\n\n    def test_bad_arguments(self):\n        message = dict(role=\"assistant\", tool_calls=[\n            dict(id=\"a\", function=dict(name=\"read_line\", arguments=\"{\"))])\n        with self.assertRaises(ValueError):\n            encode_other(\"sample\", [message], [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n"
+    }
+  ]
+}

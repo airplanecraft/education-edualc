@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "p60-77 end PASS memory，90字节须另做。换条件推演或实测见迁移项。移走源文件即暂停采用"
+  },
+  "figures": [
+    "p60-77 缩看图按章内顺序，框内关键词可辨。62/65/68/71/73 上下框保错误，末行丢限制，来源加版本，Web先筛，改源跳旧卡。4.1图注却指左右，全章重复图号"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p60-77 上下文、日志、偏好分开"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p60-77 先预算再存卡。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p60-77 end PASS memory，90字节须另做。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p60-77 62/65/68/71/73 上下框保错误，末行丢限制，来源加版本，Web先筛，改源跳旧卡。4.1图注却指左右，全章重复图号。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p60-77 同词跨项目"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p60-77 4.6查版本而非扩容"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p60-77 三命令可复原取证"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p60-77 用旧动作号，独立会话能接入"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p60-77 90字节逼人选择"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p60-77 移走源文件即暂停采用"
+    }
+  },
+  "blockers": [],
+  "best": "同词跨项目",
+  "priority": "62/65/68/71/73 上下框保错误，末行丢限制，来源加版本，Web先筛，改源跳旧卡。4.1图注却指左右，全章重复图号",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

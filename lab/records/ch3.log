@@ -1,0 +1,5 @@
+Local settings OK. No request sent.
+live | api.deepseek.com | deepseek-flash | cap USD 0.10 | reserve USD 0.0105
+{"model": "deepseek-flash", "messages": [{"role": "system", "content": "Explain ticket ordering in plain English."}, {"role": "user", "content": "Read line to explain the ticket order"}], "stream": false, "thinking": {"type": "disabled"}, "tools": [{"type": "function", "function": {"name": "read_line", "description": "Read the local ticket ordering function.", "parameters": {"type": "object", "properties": {"key": {"type": "string", "enum": ["line"]}}, "required": ["key"], "additionalProperties": false}}}], "max_tokens": 512}
+Usage: 288 37 Peak USD estimate: 0.0001308
+{'role': 'assistant', 'content': '', 'tool_calls': [{'index': 0, 'id': 'call_00_JefipTKsZ8upx6q3x2M42427', 'type': 'function', 'function': {'name': 'read_line', 'arguments': '{"key": "line"}'}}]}

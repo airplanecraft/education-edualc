@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "tfintermediate",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "04-loop": "代理试读，p4–5跳读路线，盲答封存 r1/intermediate.md，p75–76核对全对。私有副本OFFLINE=1，四个起点检查及仓库8项测试通过。未做现场调用、下载、逐字重录或真人试读。p54–74，start回放，end注入两种连续读值及错号。4.1空白重写只做算法推演，未独立重录整个模块。最有用是连续读对照，优先区分两个起点。"
+  },
+  "figures": [
+    "p56 图4.1 保留请求与同号回单",
+    "p60 图4.2 零剩余仍执行本轮读取",
+    "p65 图4.3 四种退出可辨",
+    "p72 图4.4 拒发与错号分列清晰"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p60–66 模型按轮扣，成功读取单计，新编号不构成新进展。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p57–63 从追加和展开到回调，能解释传函数时不能加括号。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p66、74 mock连续AA得到no-progress，AB得到budget，均读2次，错号Missing matching receipt。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p65 缩小仍能辨别两种零读与两条连续读路径。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p67 读两次却只送最后一张，说明还需逐项对号。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p73–74 ABAAB，4.1需换掉默认答题逻辑，固定再请求才可测两轮。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p72 可独立推得拒发时已经读一次，错号应停。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p54 实跑check-start与第三章同样输出Ready: chat messages and taskflow/search.py，不能凭此确认目录。加章号，分别从两章运行辨别。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p68 临时短语同时核对回单和答案，比单看答案可信。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p74 改成每轮仅发请求，绕开默认第二轮作答，独立测出内容变化时上限兜底。"
+    }
+  }
+}

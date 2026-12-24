@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "lesson": "04-loop",
+  "recordedAt": "2026-12-22",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python3",
+    "-m",
+    "edualc",
+    "ask",
+    "Why A10?"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch04/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "{'role': 'tool', 'tool_call_id': 'local-1', 'content': '\"\"\"Select the next ticket.\\nBook: Chapter 4, section 4.3\\nRun: python lab.py test\\n\"\"\"\\ndef next_ticket(tickets):\\n    return min(tickets)\\n\\n# marker: amber-kite-47\\n'}\nanswer | min(tickets) compares ticket strings. A10 precedes A2. | 1\n"
+    }
+  ],
+  "exitCode": 0
+}

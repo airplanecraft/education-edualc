@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "在仓库根运行 python solutions/ch11_ex1.py 建立中断现场。读日志，再到 ch11/end 运行 python lab.py，输入 /resume 完成恢复。",
+      "done": "先判断 cli 下一项权限，再让两个内容检查通过。",
+      "solution": "solutions/ch11_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "在仓库根运行 python solutions/ch11_ex2.py 建立中断现场。读日志，再到 ch11/end 运行 python lab.py，输入 /resume 完成恢复。",
+      "done": "先判断 board 下一项权限，再让两个内容检查通过。",
+      "solution": "solutions/ch11_ex2.py"
+    }
+  ]
+}

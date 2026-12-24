@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "13-install",
+  "recordedAt": "2026-12-22T11:48:59.954609+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-m",
+    "edualc",
+    "--version"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch13/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Launch the installed assistant.\nBook: Chapter 13, section 13.1\nRun: python -m edualc --help\n\"\"\"\nimport argparse\nfrom pathlib import Path\n\nfrom . import __version__\n\n\n# region: entry\ndef main():\n    parser = argparse.ArgumentParser(prog=\"edualc\")\n    parser.add_argument(\"--learn\", action=\"store_true\",\n                        help=\"open a learning session\")\n    parser.add_argument(\"--live\", action=\"store_true\",\n                        help=\"request a live model session\")\n    parser.add_argument(\"--version\", action=\"version\",\n                        version=f\"edualc {__version__}\")\n    parser.add_argument(\"command\", nargs=\"?\", choices=[\"ask\"])\n    parser.add_argument(\"question\", nargs=\"?\")\n    args = parser.parse_args()\n    if args.command == \"ask\":\n        if not args.question or not args.question.strip():\n            parser.error(\"Give one quoted question.\")\n        from .loop import run, scripted\n        if args.live:\n            from .chat import reply\n            def confirm(results):\n                return input(\"Send these results? [y/N] \").lower() == \"y\"\n            outcome = run(args.question,\n                          lambda m, t: reply(m, t, feature=\"ask\"), confirm)\n        else:\n            outcome = run(args.question, scripted)\n        print(*outcome, sep=\" | \")\n    elif Path(\"exercise.txt\").is_file():\n        from .studio import start\n        start(live=args.live)\n    else:\n        from .inspector import learn\n        learn(live=args.live)\n# endregion\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "edualc 1.0.0\n"
+    }
+  ]
+}

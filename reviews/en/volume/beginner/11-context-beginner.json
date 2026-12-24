@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "11-context": "p194–211 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p197 嵌套复制测试通过。推演压缩保留 case-17 腾出 convention，恰好容纳时配对完整，少一字符整轮停。p211 边界试验要回翻 p203。注明按字符计量，用差一字符再次验证。"
+  },
+  "figures": [
+    "图 11.1–11.4，p196,199,205,209 缩略可辨主干。p199 必选调用和回执一起保留"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p194–211 我能解释快照与原请求独立。同名日志也需比较内容与版本。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p196 至 p209 先看图再核对动作。p197 嵌套复制测试通过。推演压缩保留 case-17 腾出 convention，恰好容纳时配对完整，少一字符整轮停。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p197 嵌套复制测试通过。推演压缩保留 case-17 腾出 convention，恰好容纳时配对完整，少一字符整轮停。p211 边界试验要回翻 p203。注明按字符计量，用差一字符再次验证。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 11.1–11.4，p196,199,205,209 缩略可辨主干。p199 必选调用和回执一起保留"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p194–211 能用反例判断，同名日志也需比较内容与版本。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p210–211 独答六题见 blind.md。p197 嵌套复制测试通过。推演压缩保留 case-17 腾出 convention，恰好容纳时配对完整，少一字符整轮停。p211 边界试验要回翻 p203。注明按字符计量，用差一字符再次验证。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p209 回顾能复述“快照与原请求独立”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p194 起点到 p211 的练习，p197 嵌套复制测试通过。推演压缩保留 case-17 腾出 convention，恰好容纳时配对完整，少一字符整轮停。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p199 必选调用和回执一起保留。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "同名日志也需比较内容与版本。p197 嵌套复制测试通过。推演压缩保留 case-17 腾出 convention，恰好容纳时配对完整，少一字符整轮停。"
+    }
+  }
+}

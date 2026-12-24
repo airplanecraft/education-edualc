@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "13-package": "p215–231 中级代理逐页浏览，实跑start check-start。221参考包实装W1退W3重W6写W7测。最有用的是222修改时间识别重复写。变式推演，W1先到仍按角色替换示例号。优先改善 p221两个终端角色易混，在命令旁标开发解释器并用独立路径重验。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p216/218/219/223/227 图13.1起依次缩读可辨 修订来源、wheel归属、路径、历史拒绝、四件交付"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p220模块来源可独验"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p216先补保存再组装"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p221参考包实装W1退W3重W6写W7测。多解释器需回翻，给验收命令标开发端并查导入"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p216/218/219/223/227 图13.1起依次缩读可辨 修订来源、wheel归属、路径、历史拒绝、四件交付"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p222修改时间识别重复写"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p231改副本核差异"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p230能列包摘要和另题预期"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p224先导出再核交付供14"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p223故障仅API与Docs告警"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p215–231 换题判断，W1先到仍按角色替换示例号"
+    }
+  }
+}

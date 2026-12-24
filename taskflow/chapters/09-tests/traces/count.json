@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "09-tests",
+  "recordedAt": "2026-12-22T11:40:32.956053+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-B",
+    "probe_tests.py",
+    "count"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch09/end/probe_tests.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "status: finished exit: 1 ran: 4\npassed: (none)\nmissing: test_search.SearchTests.test_hide_done_login, test_search.SearchTests.test_keep_input_order, test_search.SearchTests.test_no_match, test_search.SearchTests.test_open_export\ndecision: HOLD\n"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "14-capstone": "p228-241 stale-binding拒错，init-repo --pair实读三项目，未跑毕业全程。换条件推演或实测见迁移项。预测Mobile可开M1，M2等M1，Archive两栏空"
+  },
+  "figures": [
+    "p228-241 缩看图按章内顺序，框内关键词可辨。230/234/237 Ops同级，文件阶段请求分查，新目录重装换样本"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p228-241 毕业须自建可追溯"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p228-241 接13安装包再换工单。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p228-241 stale-binding拒错，init-repo --pair实读三项目，未跑毕业全程。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p228-241 230/234/237 Ops同级，文件阶段请求分查，新目录重装换样本。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p228-241 O3在O1前戳穿编号排序"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p228-241 六题二选一，14.3可改手排。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p228-241 p239单人提交证据明确"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p228-241 重回双阶段和换题"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p228-241 盲样本防硬编码"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p228-241 预测Mobile可开M1，M2等M1，Archive两栏空"
+    }
+  },
+  "blockers": [],
+  "best": "O3在O1前戳穿编号排序",
+  "priority": "六题二选一，14.3可改手排",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Read the report",
+  "a0": "Observation",
+  "b0": "Inspect",
+  "c0": "Next step",
+  "a1": "Zero tests",
+  "b1": "Discovery",
+  "c1": "Restore tests",
+  "a2": "Skipped",
+  "b2": "Passed IDs",
+  "c2": "Run check",
+  "a3": "Timeout",
+  "b3": "Run status",
+  "c3": "Find wait",
+  "a4": "Stale",
+  "b4": "ID/version",
+  "c4": "Approve again"
+}

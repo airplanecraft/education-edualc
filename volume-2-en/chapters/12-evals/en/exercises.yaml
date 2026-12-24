@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Make the terminal and the ready column both omit T9. Mark both against your written answer and submit the returned list.",
+      "done": "The evaluator reports cli and board-ready in order.",
+      "solution": "solutions/ch12_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Record a rejection and a fresh approval for the same draft text. Submit the two decision records.",
+      "done": "The requests have distinct identifiers and each decision can be traced independently.",
+      "solution": "solutions/ch12_ex2.py"
+    }
+  ]
+}

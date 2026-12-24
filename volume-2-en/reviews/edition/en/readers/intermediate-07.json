@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "p108–123 切 venv 要回查，建议 probe 前印解释器再比。已有环境 mcp 2.3.0 查出两个 rules。实测 Web 当 API 报 project mismatch。服务和技能进入插件。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "110/113/116/120 图7.1–4 stdin stdout 和重查询可辨，斜线冒号混排易错，统一全名试查"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p108–123 期望项目由调用者保存。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p108–123 切 venv 要回查，建议 probe 前印解释器再比。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p108–123 已有环境 mcp 2.3.0 查出两个 rules。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p108–123 110/113/116/120 图7.1–4 stdin stdout 和重查询可辨，斜线冒号混排易错，统一全名试查。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p108–123 Docs 空条件区别未知。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p108–123 新增 Mobile 返回 Review offline mode。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p108–123 按发现选源校验复做。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p108–123 服务和技能进入插件。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p108–123 超时能否重试写有意义。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p108–123 实测 Web 当 API 报 project mismatch。"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Handoff checklist",
+  "a0": "File",
+  "b0": "main.py",
+  "c0": "Record version",
+  "a1": "Run",
+  "b1": "Command",
+  "c1": "Python and folder",
+  "a2": "Check",
+  "b2": "Sealed case",
+  "c2": "Compare full output",
+  "a3": "Decide",
+  "b3": "Verdict",
+  "c3": "Record pass or fail"
+}

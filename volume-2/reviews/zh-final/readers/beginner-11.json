@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p180–196。先看单任务，再用管道收两份候选。实跑 queue 两次分别先返回cli和board，第二次PID 25924和25923。独立判断 先写board后恢复只批其测试，cli仍须写。 MINOR “先收哪一行由调度决定”图中没有具体编号。建议加一对乱序示例，再按角色匹配。"
+  },
+  "figures": [
+    "图11.1 p182父端批写",
+    "图11.2 p186两项各等编号",
+    "图11.3 p193写过后请测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p180–196 子代理接单交草稿，任务单固定角色、文件和验收，预算预留由父端先扣额度。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p180–196 先看单任务，再用管道收两份候选。 需回查步骤。给两份提议各配一个请求号，交换先后重跑。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p180–196 queue 两次分别先返回cli和board，第二次PID 25924和25923。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p180–196 缩页可辨。图11.1 p182父端批写。图11.2 p186两项各等编号。图11.3 p193写过后请测 需回查步骤。给两份提议各配一个请求号，交换先后重跑。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p180–196 未知费用冻结公共余额。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p180–196 中断改换先写角色仍需判断待办。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p180–196 只带日志、树与新请求恢复。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p180–196 提交号留作对照，下章另备分支。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p180–196 “先收哪一行由调度决定”图中没有具体编号。建议加一对乱序示例，再按角色匹配。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p180–196 先写board后恢复只批其测试，cli仍须写。"
+    }
+  }
+}

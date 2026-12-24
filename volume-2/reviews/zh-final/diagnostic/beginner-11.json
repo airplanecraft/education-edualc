@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "11-workers": "第11章 冻结PDF p178–194 代理顺读关键段与全部图题，实跑start/check-start。end compare-plan 得共享函数串行、分文件并行。probe queue 见PASS queue与两个不同进程号。 封存后另跑题解两次造现场，第二次 board test W3 恢复为 board test W4、cli write W5。 实操只覆盖所列项目，其他判断为推演。最有帮助的是第二项会不会偷用第一项批准？第六次读到同一干扰项开始跳读。 优先改「仅比较输出长度」六题重复，靠排除就能过。逐题换相邻阶段或真实错误，遮选项复答。"
+  },
+  "figures": [
+    "第11章 冻结PDF p178–194 图11.1起依序见p181/184/192 子交稿父批写，两个角色分别等，已写请测。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第11章 冻结PDF p178–194 子代理接一份任务返回草稿。任务单绑定角色与树及验收。预算预留在派工前占住名额。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第11章 冻结PDF p178–194 先检查实例，再由父进程审批。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第11章 冻结PDF p178–194 end compare-plan 得共享函数串行、分文件并行。probe queue 见PASS queue与两个不同进程号。 封存后另跑题解两次造现场，第二次 board test W3 恢复为 board test W4、cli write W5。只从题解恢复，宜再以自己补的模块重走两角色。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第11章 冻结PDF p178–194 图11.1起依序见p181/184/192 子交稿父批写，两个角色分别等，已写请测。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第11章 冻结PDF p178–194 两人都改ready就先串行。"
+    },
+    "exercises": {
+      "points": 6,
+      "evidence": "第11章 冻结PDF p178–194 盲答6/6，逐题引文见beginner-trial.md。11.3应要求说明角色、进程号与请求号分别配什么。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第11章 冻结PDF p178–194 章末复述：用旧号先试拒绝，再匹配当前角色阶段。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第11章 冻结PDF p178–194 先检查实例，再由父进程审批。 用旧号先试拒绝，再匹配当前角色阶段。"
+    },
+    "engagement": {
+      "points": 3,
+      "evidence": "第11章 冻结PDF p178–194 第二项会不会偷用第一项批准？第六次读到同一干扰项开始跳读。六题重复，靠排除就能过。逐题换相邻阶段或真实错误，遮选项复答。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第11章 冻结PDF p178–194 两人都改ready就先串行。 据此改输入后逐项比对。"
+    }
+  }
+}

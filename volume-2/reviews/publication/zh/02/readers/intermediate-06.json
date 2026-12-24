@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "p94–110 中级代理逐页浏览，实跑start check-start。107恢复原字节可再比较。最有用的是101同内容异目录也拒绝。变式推演，只改注释也需核新摘要。优先改善 p103长会话变量易失，列出需保留对象并中途重开复验。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p95/104/105 图6.1起依次缩读可辨 写前核对、三秒回收、版本异则过期"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p102只写未测独列"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p99保留解释器后103重载"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p107恢复原字节可再比较。保留解释器多页后难找变量来源，列前置并中断复测"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p95/104/105 图6.1起依次缩读可辨 写前核对、三秒回收、版本异则过期"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p101同内容异目录也拒绝"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p109破坏期望区分写入与测试"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p108能重做空项目和错期望"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p108核本地版本接服务规则"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p105超时后卡仍在"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p94–110 换题判断，只改注释也需核新摘要"
+    }
+  }
+}

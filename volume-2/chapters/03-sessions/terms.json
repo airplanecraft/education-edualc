@@ -1,0 +1,20 @@
+[
+  {
+    "id": "session-log",
+    "en": "Session log",
+    "zh": "会话日志",
+    "introducedIn": "03-sessions"
+  },
+  {
+    "id": "checkpoint",
+    "en": "Checkpoint",
+    "zh": "检查点",
+    "introducedIn": "03-sessions"
+  },
+  {
+    "id": "session-fork",
+    "en": "Session fork",
+    "zh": "会话分叉",
+    "introducedIn": "03-sessions"
+  }
+]

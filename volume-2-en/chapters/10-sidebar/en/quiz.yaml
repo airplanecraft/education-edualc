@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "tree-snapshot"
+      ],
+      "prompt": "How do you determine whether cli is dirty?",
+      "options": [
+        "Query status in cli.",
+        "Query status in main.",
+        "Compare the branch names."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Each worktree has its own files. Section 10.1 queries status at the path for the row."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "tree-snapshot"
+      ],
+      "prompt": "What should the editor preserve when the sidebar closes?",
+      "options": [
+        "The width reserved for status.",
+        "The unsent draft and its cursor position.",
+        "The number of terminal rows."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Section 10.2 keeps both editing values in memory while the screen layout changes."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "refresh-sequence"
+      ],
+      "prompt": "Observation 2 has been accepted. What should the receiver do with a late observation 1?",
+      "options": [
+        "Replace the current rows.",
+        "Merge its dirty flag into the current row.",
+        "Discard it."
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Section 10.3 assigns numbers at the start of a query. Result 1 belongs to an earlier round."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "refresh-sequence"
+      ],
+      "prompt": "How should the screen handle a failed query?",
+      "options": [
+        "Keep the existing rows and mark them stale.",
+        "Clear every row.",
+        "Increment each instance number."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "A failure supplies no evidence of removal. Section 10.3 keeps the last successful observation visible."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "tree-instance"
+      ],
+      "prompt": "After an observed removal and recreation at the same path, which value must change?",
+      "options": [
+        "The commit ID.",
+        "The instance number.",
+        "The directory path."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "In Section 10.4 the newly observed path takes the sequence number of a later observation."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "tree-instance"
+      ],
+      "prompt": "Could a worktree have been recreated while the observer was offline?",
+      "options": [
+        "The path alone tells you.",
+        "A matching digest tells you.",
+        "The available observations leave that unknown."
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Section 10.4 requires an observed absence to distinguish two successive instances at the same path."
+    }
+  ]
+}

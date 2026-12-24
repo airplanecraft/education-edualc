@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "07-mcp",
+  "recordedAt": "2026-12-22T23:51:07.836293+00:00",
+  "model": "none",
+  "framework": "MCP Python SDK",
+  "frameworkVersion": "2.3.0",
+  "command": [
+    "python",
+    "lab.py",
+    "probe",
+    "rules"
+  ],
+  "env": {},
+  "entry": "ch07/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "{'project': 'Web', 'version': 'v1', 'found': True, 'conditions': ['Review the page sketch']}\n"
+    }
+  ]
+}

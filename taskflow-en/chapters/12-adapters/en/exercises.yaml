@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Assign distinct IDs to two same-name reads. Supply the results in reverse order, restore their order by action ID and encode them in both formats. Check the actual read count in a separate run.",
+      "done": "Both protocols preserve the IDs. Pairing performs no reads. Each protocol in the demo performs one real read.",
+      "solution": "solutions/ch12_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Use two different fake values and a capture function in place of the network. Select other, then deepseek. Check which value each host receives.",
+      "done": "Each host receives only its own fake credential. The test reads no environment variables.",
+      "solution": "solutions/ch12_ex2.py"
+    }
+  ]
+}

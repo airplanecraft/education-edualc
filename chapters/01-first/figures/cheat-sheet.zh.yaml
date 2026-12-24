@@ -1,0 +1,8 @@
+{
+  "code0": "desk/tickets.txt",
+  "note0": "换票：纯文本，每行一张，保存后重跑。",
+  "code1": "python lab.py demo",
+  "note1": "复现：先确认输入，再看选中了谁。",
+  "code2": "python -m edualc demo",
+  "note2": "调查：区分请求、读回的代码、替身解释。"
+}

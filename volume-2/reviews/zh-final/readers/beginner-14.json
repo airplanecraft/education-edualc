@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "14-capstone": "p229–242。先定验收再写树外草稿，自己选中断点。实跑 board先写，旧W3拒绝，W5验板，W4写cli、W6验，修正提交56c4cc0后重装通过。独立判断 blind先预测O2、O1，O3等O2，实测吻合。 MINOR “需求单和命令索引”需要自行收集。建议列命令所在页，空目录试找导出与重装。"
+  },
+  "figures": [
+    "图14.1 p231 Ops查同级",
+    "图14.2 p235文件、阶段、编号三问",
+    "图14.3 p238空目录重装后换题"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p229–242 冻结件保留可复验的版本，接收者换样只动临时副本。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p229–242 先定验收再写树外草稿，自己选中断点。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p229–242 board先写，旧W3拒绝，W5验板，W4写cli、W6验，修正提交56c4cc0后重装通过。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p229–242 缩页可辨。图14.1 p231 Ops查同级。图14.2 p235文件、阶段、编号三问。图14.3 p238空目录重装后换题"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p229–242 Archive错显M1，追到固定Mobile。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p229–242 14.2跑出Mobile M3及Archive EMPTY。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p229–242 合书要求证据和不同输入。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p229–242 回到第1章流程图，两种角色都可解释。 需回查步骤。附命令索引页码，复测不借上次终端历史导出。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p229–242 “需求单和命令索引”需要自行收集。建议列命令所在页，空目录试找导出与重装。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p229–242 blind先预测O2、O1，O3等O2，实测吻合。"
+    }
+  }
+}

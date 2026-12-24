@@ -1,0 +1,14 @@
+[
+  {
+    "id": "config-precedence",
+    "en": "Configuration precedence",
+    "zh": "配置优先级",
+    "introducedIn": "02-config"
+  },
+  {
+    "id": "permission-intersection",
+    "en": "Permission intersection",
+    "zh": "权限交集",
+    "introducedIn": "02-config"
+  }
+]

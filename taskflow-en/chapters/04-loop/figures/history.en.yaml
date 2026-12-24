@@ -1,0 +1,15 @@
+{
+  "title": "From two messages to four",
+  "a0": "Question",
+  "b0": "system + user",
+  "c0": "No file yet",
+  "a1": "Keep",
+  "b1": "assistant",
+  "c1": "Read + call ID",
+  "a2": "Local",
+  "b2": "tool",
+  "c2": "Same ID",
+  "a3": "Ask again",
+  "b3": "Full history",
+  "c3": "File visible"
+}

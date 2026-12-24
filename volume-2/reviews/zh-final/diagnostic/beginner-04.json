@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "04-memory": "第4章 冻结PDF p59–76 代理顺读关键段与全部图题，实跑start/check-start。session 加载 W7，/context 得520 bytes，A3为empty label。推算17+21+18+2=58。 实操只覆盖所列项目，其他判断为推演。最有帮助的是关窗口后问句和偏好谁留下？ 优先改「图 4.1 图 4.1」连续五图重复编号。去重后核对图4.5。"
+  },
+  "figures": [
+    "第4章 冻结PDF p59–76 图4.1起依序见p62/65/68/71/73 A3原文、短标签限制、来源路径与版本、先排API、重读Web.txt。图号双印。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第4章 冻结PDF p59–76 上下文是本轮实际送出的消息。压缩先保必要原文，项目记忆保存已确认的约定及版本。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第4章 冻结PDF p59–76 从日志取证要回查W7/A3，提问另输。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第4章 冻结PDF p59–76 session 加载 W7，/context 得520 bytes，A3为empty label。推算17+21+18+2=58。未复跑压缩，宜按58与57字节两组核对。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第4章 冻结PDF p59–76 图4.1起依序见p62/65/68/71/73 A3原文、短标签限制、来源路径与版本、先排API、重读Web.txt。图号双印。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。连续五图重复编号。去重后核对图4.5。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第4章 冻结PDF p59–76 只少一字节就该停止。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第4章 冻结PDF p59–76 盲答6/6，逐题引文见beginner-trial.md。4.4可猜，要求重启证明临时问句消失。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第4章 冻结PDF p59–76 章末复述：请求预览、原日志和偏好表分别核对。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第4章 冻结PDF p59–76 从日志取证要回查W7/A3，提问另输。 请求预览、原日志和偏好表分别核对。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第4章 冻结PDF p59–76 关窗口后问句和偏好谁留下？"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第4章 冻结PDF p59–76 只少一字节就该停止。 据此改输入后逐项比对。"
+    }
+  }
+}

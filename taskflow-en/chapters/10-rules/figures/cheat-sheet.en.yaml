@@ -1,0 +1,21 @@
+{
+  "title": "From request to delivery",
+  "a0": "First turn",
+  "b0": "Once per run",
+  "c0": "Long question",
+  "a1": "Next turn",
+  "b1": "Keep history",
+  "c1": "Both questions",
+  "a2": "Clear",
+  "b2": "Clear history",
+  "c2": "Old event stays",
+  "a3": "Format",
+  "b3": "Walk the path",
+  "c3": "Record source",
+  "a4": "Action",
+  "b4": "Local policy",
+  "c4": "Check approval",
+  "a5": "Delivery",
+  "b5": "Fixed list",
+  "c5": "Compare IDs"
+}

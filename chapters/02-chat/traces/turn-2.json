@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "lesson": "02-chat",
+  "recordedAt": "2026-12-22T09:43:25+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "model": "deepseek-flash",
+  "command": [
+    "python -m edualc.chat --replay"
+  ],
+  "entry": "ch02/end/edualc/chat.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Model: deepseek-flash\nInput: 177  Output: 131  Total: 308\nIf we compare the **numbers** on those two tickets, then **2 comes before 10**, so the ticket with **2** would come first.\n\nIn other words:\n\n- **Text sort:** `\"A10\"` before `\"A2\"` (because `\"1\"` comes before `\"2\"`)\n- **Numeric sort:** `\"A2\"` before `\"A10\"` (because 2 < 10)\n\nThis is why tickets like `A2`, `A10`, etc. often need a “natural sort” that treats the numeric part as an actual number rather than as text characters."
+    }
+  ]
+}

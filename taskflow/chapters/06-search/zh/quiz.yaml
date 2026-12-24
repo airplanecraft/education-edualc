@@ -1,0 +1,100 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "source-hit"
+      ],
+      "prompt": "只展示第一条时还能确定什么？",
+      "options": [
+        "只有一处命中",
+        "展示顺序不足以确定运行文件"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "截断影响展示数量，执行关系需要另查。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "entry-import"
+      ],
+      "prompt": "from . import search 的点对应哪里？",
+      "options": [
+        "当前包",
+        "当前终端目录"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "相对导入以入口所属包为依据。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "symlink"
+      ],
+      "prompt": "legacy 是符号链接，还能打开下一层吗？",
+      "options": [
+        "先读文本再判断",
+        "在目录这一层停止"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "下一层可能已越过练习边界。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "symlink"
+      ],
+      "prompt": "为何检查根目录自身？",
+      "options": [
+        "相对名字的循环没有检查起点",
+        "为行号增加一"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "第一项分量拼接前必须单独看起点。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "source-hit"
+      ],
+      "prompt": "同一行写两次 lower，会登记几个地址？",
+      "options": [
+        "两个",
+        "一个"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "逐行判断并只保存一次地址。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "entry-import"
+      ],
+      "prompt": "两个文件正文相同，哪项能核实本次调用？",
+      "options": [
+        "第一条命中",
+        "调用后打印所用模块的 __file__"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "模块对象提供本次载入的位置。"
+    }
+  ]
+}

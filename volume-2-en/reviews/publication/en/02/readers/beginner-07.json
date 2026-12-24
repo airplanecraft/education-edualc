@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "p108–123 初学者代理，未注明实跑处为推演。MCP 客户端发问，服务端答，标准输入输出传协议，声明只列工具和输入。Mobile 先注册再以 team:rules 查，API 收到 Web 即停。实跑预装 mcp 2.3.0，Web 返回 Review the page sketch。。本地 v1 Web 条件复现。MINOR p111 “await asyncio.sleep(30)” 到114才释 await，提前注等待再解释超时。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p110 图7.1 缩页可辨 输入输出",
+    "p113 图7.2 缩页可辨 限定team",
+    "p116 图7.3 缩页可辨 核对API",
+    "p120 图7.4 缩页可辨 超时重查"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p108–123 声明与答复独立。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "p108–123 先实查再看异步桥。p111 “await asyncio.sleep(30)” 到114才释 await，提前注等待再解释超时。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p108–123 本地 v1 Web 条件复现。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p108–123 p110 图7.1 缩页可辨 输入输出、p113 图7.2 缩页可辨 限定team、p116 图7.3 缩页可辨 核对API、p120 图7.4 缩页可辨 超时重查。p111 “await asyncio.sleep(30)” 到114才释 await，提前注等待再解释超时。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p108–123 Doc 和 Docs 区别明确。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p108–123 Mobile 要能新增查回。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p108–123 能列交接字段。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p108–123 留解释器接插件。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p108–123 未注册是否无要求。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p108–123 超时后另项目回复不能销账。"
+    }
+  }
+}

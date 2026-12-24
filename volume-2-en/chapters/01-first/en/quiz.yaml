@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "model"
+      ],
+      "prompt": "A model receives only a bug report. What can it do now?",
+      "options": [
+        "Report the contents of the local file",
+        "Suggest reading the relevant file",
+        "Confirm that the tests pass"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A tool must open the file to report its contents. Checking a test result requires running the test."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "tool"
+      ],
+      "prompt": "Who opens search.py at the path you checked?",
+      "options": [
+        "The request dictionary",
+        "The manager",
+        "The read tool"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The dictionary describes the operation. The manager supplies the task. The read tool opens the file."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "agent-loop"
+      ],
+      "prompt": "What goes into the next round after a file read?",
+      "options": [
+        "The contents the tool read",
+        "Permission for the next write",
+        "The correct answer to the ticket"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The read returns file contents. You approve a write separately and work out the expected behavior from the ticket."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "approval"
+      ],
+      "prompt": "The write succeeded. You have yet to approve the test. What can you confirm?",
+      "options": [
+        "All tests passed",
+        "All matching tickets are complete",
+        "You can see the change on disk"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Writing and testing require separate approvals. Changing the search condition also leaves the status of each ticket alone."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "Web finishes T5. Which card has just become ready?",
+      "options": [
+        "Login token in API",
+        "Login button in Web",
+        "Export report in Web"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Only the button was waiting for the report. The token was already ready, and the report is complete."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "How can you check that rejecting the proposal left the file as it was?",
+      "options": [
+        "Read search.py again in the target directory",
+        "Count the items in the list",
+        "Look at the old board again"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The target file contains the search condition. Lists of equal length can contain different tickets, and the old board records no edits to this file."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "lesson": "11-workers",
+  "recordedAt": "2026-12-23T03:24:58.275108+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch11/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Coordinate two local TaskFlow workers.\nBook: Chapter 11, section 11.4\nRun: python lab.py demo\n\"\"\"\nimport sys\nfrom pathlib import Path\nfrom engine import run\nfrom workers import collect\nhere = Path(__file__).resolve().parent\nsys.path.insert(0,str(here.parents[1]))\nfrom factory import init, bound\n\n\ndef main():\n    args=sys.argv[1:]\n    if args[:1]==[\"check-start\"]:\n        print(\"Python\",sys.version.split()[0],here)\n    elif args[:1]==[\"compare-plan\"]:\n        print(\"Shared function: serial. Separate view files: parallel.\")\n    elif args[:1] in ([\"probe\"],[\"test\"]):\n        cards=[dict(role=r,candidate=r) for r in (\"cli\",\"board\")]\n        rows=collect(cards,True)\n        assert {r for r,p,s in rows if r==s}=={\"cli\",\"board\"} and len({p for r,p,s in rows})==2\n        print(\"PASS queue\",[(r,p) for r,p,s in rows])\n    elif args[:1]==[\"init\"]:\n        run(init(here,\"pair\"),[])\n    elif args[:1]==[\"draft\"] and args[-1] in (\"cli\",\"board\"):\n        tree=bound(here)\n        run(tree,[])\n        print(tree.parent/\"drafts\"/(args[-1]+\"_view.py\"))\n    elif args[:2]==[\"interrupt\",\"pair\"]:\n        tree=bound(here)\n        first=args[args.index(\"--first\")+1] if \"--first\" in args else \"cli\"\n        assert first in (\"cli\",\"board\")\n        (tree.parent/\"worker-interrupt\").write_text(first)\n        print(\"Ready: approve only\",first)\n    elif args[:1] in ([\"sample\"],[\"demo\"]):\n        main_tree=init(here,\"pair\")\n        first=args[args.index(\"--first\")+1] if \"--first\" in args else \"cli\"\n        other=\"board\" if first==\"cli\" else \"cli\"\n        state=run(main_tree,[\"/tasks add \"+first,\"/tasks add \"+other,\"/tasks run parallel\"])\n        def approve(role):\n            current=run(main_tree,[\"/tasks select \"+role])\n            return run(main_tree,[\"/approve \"+current[\"tasks\"][role][\"request\"]])\n        approve(first)\n        if args[0]==\"demo\":\n            approve(first)\n            approve(other)\n            approve(other)\n            run(main_tree,[\"/tasks\"])\n    else:\n        run(bound(here))\n\n\nif __name__==\"__main__\":\n    main()\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "cli <temp>/taskflow-x8dme2na/cli\nboard <temp>/taskflow-x8dme2na/board\nmain <temp>/taskflow-x8dme2na/main fe3b44505d585264a43e9311c75033ef544d8961\nPASS content cli\nPASS content board\ncli write W1\nboard write W2\ncli test W3\nboard test W4\ncli done 88315 None\nboard done 88316 None\n"
+    }
+  ]
+}

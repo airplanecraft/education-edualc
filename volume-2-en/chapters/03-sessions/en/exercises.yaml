@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Run the independent exercise from Section 3.5. Choose one directory, read its card and log, and write down your next action before entering the directory number.",
+      "done": "Explain whether another write is authorized. Compare your count of written events with the reported number of recorded writes.",
+      "solution": "solutions/ch03_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Place the checkpoint just after proposed in the Section 3.5 example. Predict the pending count from that saved state, then replay the two later events.",
+      "done": "Identify the event that closes the request. Explain what would be missing if you had saved only the byte position.",
+      "solution": "solutions/ch03_ex2.py"
+    }
+  ]
+}

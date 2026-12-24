@@ -1,0 +1,13 @@
+{
+  "title": "Two calls in one process",
+  "first": "First call",
+  "second": "Second call",
+  "a0": "system",
+  "b0": "Rule",
+  "a1": "user",
+  "b1": "Question",
+  "a2": "assistant",
+  "b2": "Reply",
+  "a3": "user",
+  "b3": "Follow-up"
+}

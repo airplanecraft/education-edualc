@@ -1,0 +1,6 @@
+{
+  "a": "移除前：cli 已提交",
+  "b": "移除：git worktree remove",
+  "c": "查目录：git worktree list",
+  "d": "查提交：git rev-parse cli"
+}

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "en2mid",
+  "sha256": "d74a0f98954ab1fe21a680c820d8082f03203449e7dfccc352e6b02c663647c2",
+  "chapters": {
+    "02-config": "代理读 p.27–40，独立从 ch02/start 切入，实跑配置、写入、重放和两项测试，自测 A A B B A B。仅有 start 副本，根目录历史推演，save-part 缺根模块 parts 未验，跳过选读。盲稿不含解析。"
+  },
+  "figures": [
+    "p.31 图2.1 盖住 API 得 Web，Docs 仍在下一层。",
+    "p.33 图2.2 双 write 才允许提出写入，单边 read 限制另一边。",
+    "p.36 图2.3 script、replay 离线，live 发新请求。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p.31–35 API 项目获选同时仍只读，能区分设置来源、权限和待批准动作。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p.27–30 从新 start 的 read、validate 写出 choose_project，demo 2.1 得 Web T5，test_projects 通过。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p.38–39 交接保存依赖根目录，单拷 start 实测缺 parts。加一句保留完整目录的理由，再从完整副本验保存。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p.31、33、36 缩至长边600px仍能判定临时覆盖、双写条件和唯一新请求来源。"
+    },
+    "examples": {
+      "points": 9,
+      "evidence": "p.32 只试低层文件语法坏掉，容易误以为合法字符串错名也阻断启动。补对照，实测项目 Wbe 加参数 API 成功，缺引号失败。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p.40 2.5 可排除重输名称来猜对。加入双写且同名文件已存在的情景，再查前后内容。练习实际 cmp 未变。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p.38–39 可凭交接问题定位临时参数和无待办，知道还要查文件是否已存在。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p.27、38–40 独立开局，不依赖先前 T5。跳过选读仍有明确回程 cd ch02/start，练习后恢复 Web/read。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p.34–35 旧便签会误导下一班，促使我先备份再比对，验证旧 Web 内容未动。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p.32、37 在 API 选择下预判 Web 回放仍可用，实得 T5，API 回放不匹配。另测参数覆盖错名和语法损坏的边界。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "code0": "python lab.py demo",
+  "note0": "业务程序读任务并列出匹配编号。",
+  "code1": "python -m edualc demo",
+  "note1": "替身请求源码，本机程序读取并交回。"
+}

@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "Which role carries an Anthropic tool result?",
+      "options": [
+        "system",
+        "user",
+        "assistant"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A tool_result block belongs in a user message."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "Two calls have the same name. The second lacks an identifier. How many may execute?",
+      "options": [
+        "Zero",
+        "One",
+        "Two"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The dispatcher checks the identifiers for the whole batch before executing any call."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "What do the two passing offline samples demonstrate?",
+      "options": [
+        "The second account is enabled.",
+        "The same loop handles both samples.",
+        "The second live model will always request a read."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The local transport checks both representations and the local read without connecting to either provider."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "Parsing the argument text yields a list. What has been established?",
+      "options": [
+        "The JSON syntax is valid.",
+        "The input satisfies read_line.",
+        "The file exists."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The tool requires an object with a key field. Only execution can establish that the file opens."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "What happens if you select a text-only profile for this reading task?",
+      "options": [
+        "One successful read",
+        "An unverified suggestion",
+        "A fabricated tool result"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The adapter offers local advice without opening a file or generating a tool result."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "Which error could escape detection if the fake credentials were identical?",
+      "options": [
+        "Sending to the wrong host",
+        "Selecting the other profile’s credential",
+        "Returning an empty identifier"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Equal values hide which profile supplied the credential. The host and identifier can still be checked separately."
+    }
+  ]
+}

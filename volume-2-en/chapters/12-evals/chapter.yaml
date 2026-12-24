@@ -1,0 +1,11 @@
+{
+  "title": {
+    "zh": "合并与评估，两个分支都通过了，为什么看板还是错的？",
+    "en": "Both branches passed. Why does the merged board show the wrong tickets?"
+  },
+  "code": "ch12",
+  "requires": [],
+  "introduces": [
+    "independent-oracle"
+  ]
+}

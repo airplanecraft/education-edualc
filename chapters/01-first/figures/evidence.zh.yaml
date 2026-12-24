@@ -1,0 +1,6 @@
+{
+  "code0": "python lab.py demo",
+  "note0": "叫号台读取票号。检查 Tickets 和 Called。",
+  "code1": "python -m edualc demo",
+  "note1": "替身请求查看实现。本机返回代码原文。"
+}

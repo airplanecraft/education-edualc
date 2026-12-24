@@ -1,0 +1,10 @@
+{
+  "title": {
+    "zh": "合并与评估，两个分支都通过了，为什么看板还是错的？"
+  },
+  "code": "ch12",
+  "requires": [],
+  "introduces": [
+    "independent-oracle"
+  ]
+}

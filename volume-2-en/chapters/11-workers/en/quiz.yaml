@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "subagent"
+      ],
+      "prompt": "Which pair of jobs can start together?",
+      "options": [
+        "Two workers edit separate views that share a fixed interface",
+        "Both jobs change the same function",
+        "One job needs a file the other has yet to produce"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Each view can use the agreed interface and pass its own check. Settle a shared function before dispatching work that depends on it."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "subagent"
+      ],
+      "prompt": "Who reads commands typed at the assistant prompt?",
+      "options": [
+        "The parent process at the terminal",
+        "The fastest child",
+        "The currently selected child"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The parent reads terminal commands. The child returns its candidate through a pipe. Selecting a task changes the approval target."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "task-card"
+      ],
+      "prompt": "How does the parent match a late proposal to its job?",
+      "options": [
+        "The task ID in the message",
+        "Its arrival position",
+        "The order in which children started"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The role serves as the task ID. The message carries it even when workers finish in a different order."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "reservation"
+      ],
+      "prompt": "There is enough credit for one call. What should the parent do first?",
+      "options": [
+        "Reserve the credit",
+        "Allow both calls at once",
+        "Give each child its own copy of the balance"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The parent sets aside the shared credit for one holder. Two private balances could allow the same credit to be spent twice."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "task-card"
+      ],
+      "prompt": "What evidence should the parent check before accepting a revision?",
+      "options": [
+        "The worktree instance and the digest of the file that failed its content test",
+        "The numerical value of the old request ID",
+        "The line counts of the two drafts"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The parent also checks the commit. An old ID and equal line counts cannot establish that the target still contains the version that failed."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "task-card"
+      ],
+      "prompt": "A verified write reached disk before shutdown. Which action needs approval after recovery?",
+      "options": [
+        "Run the test",
+        "Write the same candidate again",
+        "Reuse the write approval issued before shutdown"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The target already matches the candidate and still needs a test. Use the new test ID issued on recovery."
+    }
+  ]
+}

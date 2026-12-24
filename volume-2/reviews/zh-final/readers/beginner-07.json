@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "p111–128。探针先走通，再补选名和验证。实跑 MCP 2.3.0 probe rules 得Web v1及Review the page sketch，两项测试通过。独立判断 重连API成功仍不能销掉Delayed待办。 MINOR “await 表示让出等待时间”对首次异步阅读略快。建议加一行等待前后日志，重测先发现再调用。"
+  },
+  "figures": [
+    "图7.1 p113服务标准输出回消息",
+    "图7.2 p117 team限定工具",
+    "图7.3 p121核登记后取文本",
+    "图7.4 p125到期重连"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "p111–128 MCP让客户端发现并调用服务端工具，标准流从服务视角收发，工具声明写明名称和入参。 需回查步骤。给异步等待两侧各加一条标记，复测协议次序。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p111–128 探针先走通，再补选名和验证。 需回查步骤。给异步等待两侧各加一条标记，复测协议次序。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p111–128 MCP 2.3.0 probe rules 得Web v1及Review the page sketch，两项测试通过。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p111–128 缩页可辨。图7.1 p113服务标准输出回消息。图7.2 p117 team限定工具。图7.3 p121核登记后取文本。图7.4 p125到期重连"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p111–128 Docs与Doc均可为空却登记不同。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p111–128 换Web回单给API可验串项。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p111–128 小结明确区分单测与服务探针。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p111–128 技能、检查与服务即将同包搬运。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p111–128 “await 表示让出等待时间”对首次异步阅读略快。建议加一行等待前后日志，重测先发现再调用。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p111–128 重连API成功仍不能销掉Delayed待办。"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "p145-161 start coverage接线过，内容缺等待对，end通过。换条件推演或实测见迁移项。未跟踪交接文件也先保留"
+  },
+  "figures": [
+    "p145-161 缩看图按章内顺序，框内关键词可辨。148/151/154/158 同基线，三副本，cli独脏，移除后查rev-parse"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p145-161 同提交各有工作区"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p145-161 创建提交到三目录再移除"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p145-161 start coverage接线过，内容缺等待对，end通过"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p145-161 148/151/154/158 同基线，三副本，cli独脏，移除后查rev-parse。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p145-161 标题正确缺等待项"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p145-161 9.2检验暂存位置。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p145-161 三提交号可独查"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p145-161 三处状态给侧栏"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p145-161 熟手跳首次提交。熟手重复阅读，标跳读位置后直接试变式。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p145-161 未跟踪交接文件也先保留"
+    }
+  },
+  "blockers": [],
+  "best": "标题正确缺等待项",
+  "priority": "148/151/154/158 同基线，三副本，cli独脏，移除后查rev-parse",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "Anthropic 的工具回单放在哪个角色下？",
+      "options": [
+        "system",
+        "user",
+        "assistant"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "工具结果放进 user 消息的 tool_result 内容块。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "已收到两个同名动作，其中第二个缺少编号，可以执行几次？",
+      "options": [
+        "零次",
+        "一次",
+        "两次"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "分派器在整组编号检查通过后才执行动作。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "两份离线样本通过后，哪件事已有证据？",
+      "options": [
+        "第二家账号已开通",
+        "同一循环能处理两种样本",
+        "第二家现场模型必然请求读取"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "本地传输函数未连接厂商，只验证两种表示和本地读取。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "参数文本能被解析成列表，这一步能证明什么？",
+      "options": [
+        "JSON 语法有效",
+        "已经满足 read_line 的输入要求",
+        "文件存在"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "解析只验证语法。该工具还要求带 key 的对象，文件能否打开要等执行时才知道。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "选择仅支持文字的档案执行本章的读取练习，结果应是什么？",
+      "options": [
+        "读取一次",
+        "给出未核实的建议",
+        "生成虚构的工具回单"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "适配器在本地给出文字建议，既没有打开文件，也没有工具回单。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "provider-adapter"
+      ],
+      "prompt": "把两个档案的假凭据设为同一个值，会漏掉哪种错误？",
+      "options": [
+        "发送到了错误的主机",
+        "选取了另一个档案的凭据",
+        "返回的编号为空"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "相等的值无法区分来自哪一个档案，主机和编号仍可单独检查。"
+    }
+  ]
+}

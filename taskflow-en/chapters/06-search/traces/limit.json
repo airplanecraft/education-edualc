@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "06-search",
+  "recordedAt": "2026-12-22T11:34:11.469045+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-c",
+    "from pathlib import Path; from edualc.search import locate; locate(Path(\"taskflow\"), 1)"
+  ],
+  "env": {},
+  "entry": "ch06/end/edualc/search.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Locate the source used by the fixed TaskFlow example.\nBook: Chapter 6, section 6.3\nRun: python lab.py demo\n\"\"\"\nimport ast\nfrom pathlib import Path\n\nFILES = (\"legacy/search.py\", \"main.py\", \"notes.txt\", \"search.py\")\n\n\ndef read(root, name):\n    if name not in FILES or root.is_symlink():\n        raise ValueError(\"outside the exercise\")\n    path = root\n    for component in Path(name).parts:\n        path = path / component\n        if path.is_symlink():\n            raise ValueError(\"linked path\")\n    if not path.is_file():\n        raise ValueError(\"expected an ordinary file\")\n    return path.read_text(encoding=\"utf8\")\n\n\ndef hits(root, term):\n    return [(name, number) for name in FILES\n            for number, line in enumerate(read(root, name).splitlines(), 1)\n            if term in line]\n\n\ndef locate(root, limit=8):\n    found = hits(root, \"lower\")\n    print(\"search | lower\")\n    for name, number in found[:limit]:\n        print(f\"hit | {name}:{number}\")\n    print(\"hidden |\", len(found[limit:]))\n    tree = ast.parse(read(root, \"main.py\"))\n    imports = [node for node in tree.body if isinstance(node, ast.ImportFrom)\n               and node.level == 1 and node.module is None]\n    for node in imports:\n        for alias in node.names:\n            target = alias.name + \".py\"\n            if any(name == target for name, _ in found):\n                print(f\"select | main.py:{node.lineno} -> {target}\")\n                lines = read(root, target).splitlines()\n                for name, number in found:\n                    if name == target:\n                        print(f\"read | {name}:{number} | {lines[number-1].strip()}\")\n                print(\"answer |\", target)\n                return\n    print(\"answer | no supported import matches\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "search | lower\nhit | legacy/search.py:6\nhidden | 2\nselect | main.py:8 -> search.py\nread | search.py:8 | if query.lower() in task[\"title\"].lower():\nanswer | search.py\n"
+    }
+  ]
+}

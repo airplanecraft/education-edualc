@@ -1,0 +1,6 @@
+search | lower
+hit | legacy/search.py:6
+hidden | 2
+select | main.py:8 -> search.py
+read | search.py:8 | if query.lower() in task["title"].lower():
+answer | search.py

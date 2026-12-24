@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "第7章 p111–128 中级代理，实跑范围为 使用已有MCP 2.3.0，end两测过，team:rules API实返Agree on response fields。其余以阅读推演。最有帮助的是错项目同版本可击穿只验版本的实现。独立变式推演为同版本Web回给API仍拒绝，带副作用的调用不能照搬读重试。先改处与复验建议为图7.1加收发箭头和退出边界，改一次日志目的地后解释谁读到。"
+  },
+  "figures": [
+    "第7章 p111–128 PDF 缩览。图7.1 p113标准流；图7.2 p117同名限定；图7.3 p121验登记；图7.4 p125重连可读，113方向靠文字。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第7章 p111–128 发现声明不等于拿到条件，空列表还要看found。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第7章 p111–128 从标准流进入异步上下文，清理时点要回翻7.2。扣分处及复验建议见本章记录。图7.1加收发箭头和退出边界，改一次日志目的地后解释谁读到。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第7章 p111–128 使用已有MCP 2.3.0，end两测过，team:rules API实返Agree on response fields。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第7章 p111–128 113标准流、117同名限定、121验登记、125重连可读，113方向靠文字。扣分处及复验建议见本章记录。图7.1加收发箭头和退出边界，改一次日志目的地后解释谁读到。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第7章 p111–128 错项目同版本可击穿只验版本的实现。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第7章 p111–128 7.2能背stderr，Mobile和交换回单题需操作。扣分处及复验建议见本章记录。图7.1加收发箭头和退出边界，改一次日志目的地后解释谁读到。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第7章 p111–128 新增条件后发现、查询、验证。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第7章 p111–128 下一章把服务和检查器一起声明。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第7章 p111–128 最想继续查断连后能否重试。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第7章 p111–128 同版本Web回给API仍拒绝，带副作用的调用不能照搬读重试。"
+    }
+  }
+}

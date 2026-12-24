@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "build-manifest"
+      ],
+      "prompt": "第六章模块缺失，怎样取得自建记录？",
+      "options": [
+        "复制 end",
+        "在第六章 start 复测并保存",
+        "改清单中的章号"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "保存命令在独立副本测试该章的文件并记录来源。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "distribution-wheel"
+      ],
+      "prompt": "构建完成后重新修改组装目录会怎样？",
+      "options": [
+        "旧 wheel 自动改变",
+        "命令自动升级",
+        "旧 wheel 仍是原来的字节"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "wheel 是构建时写出的独立文件。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "import-origin"
+      ],
+      "prompt": "怎样确认助手从交付环境导入？",
+      "options": [
+        "查看当前目录名",
+        "用那个环境的解释器查询模块路径",
+        "查看终端提示颜色"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "解释器给出的文件位置能与目标环境的真实路径比较。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "build-manifest"
+      ],
+      "prompt": "拒绝一条录制的读取请求后，应核对什么？",
+      "options": [
+        "本轮未执行该请求",
+        "删除原实录",
+        "下次读取自动获准"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "历史返回值属于历史调用。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "distribution-wheel"
+      ],
+      "prompt": "接收者要重建环境，应交什么？",
+      "options": [
+        "开发者的缓存",
+        "整个临时工作树",
+        "安装包、本地依赖和验收入口等交付件"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "新环境从交付件独立安装，再验导入来源。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "build-manifest"
+      ],
+      "prompt": "换题时为何先手算另一个项目？",
+      "options": [
+        "方便猜构建号",
+        "可发现按固定项目取数的接线错误",
+        "便于改变交付件摘要"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "默认项目可能碰巧与错误接线选择的项目相同。"
+    }
+  ]
+}

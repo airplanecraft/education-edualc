@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "12-evals": "第12章 冻结PDF p195–210 代理顺读关键段与全部图题，实跑start/check-start。合并两树后 API 标题下实见 T5、T8 waits for T5。改参数为 project 后 T8 T9、T10 waits for T9。补 evaluate.py 得 PASS evaluator；双端漏 T9 检出cli与board-ready。 实操只覆盖所列项目，其他判断为推演。最有帮助的是API 标题没错，为什么内容是 Web？ 优先改「同一优先级的任务按接收顺序排列」要撤掉5章排序习惯。标新产品规则，倒序输入复核。"
+  },
+  "figures": [
+    "第12章 冻结PDF p195–210 图12.1起依序见p197/199/204 main验HEAD，标题API取数Web，计时等两端退出。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第12章 冻结PDF p195–210 独立预期由原始工单和规则算出。墙钟时间从共同起点量到最后一项完成。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第12章 冻结PDF p195–210 另建完成分支，不能沿用11章提交号。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第12章 冻结PDF p195–210 合并两树后 API 标题下实见 T5、T8 waits for T5。改参数为 project 后 T8 T9、T10 waits for T9。补 evaluate.py 得 PASS evaluator；双端漏 T9 检出cli与board-ready。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第12章 冻结PDF p195–210 图12.1起依序见p197/199/204 main验HEAD，标题API取数Web，计时等两端退出。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第12章 冻结PDF p195–210 两端都漏同一卡，独立期望仍能抓。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第12章 冻结PDF p195–210 盲答6/6，逐题引文见beginner-trial.md。12.2字体边框太好排除，改为页头与数据两处传参。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第12章 冻结PDF p195–210 章末复述：反转顺序和把批准改为字符串可分开验输出与记录。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "第12章 冻结PDF p195–210 另建完成分支，不能沿用11章提交号。 反转顺序和把批准改为字符串可分开验输出与记录。要撤掉5章排序习惯。标新产品规则，倒序输入复核。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第12章 冻结PDF p195–210 API 标题没错，为什么内容是 Web？"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第12章 冻结PDF p195–210 两端都漏同一卡，独立期望仍能抓。 据此改输入后逐项比对。"
+    }
+  }
+}

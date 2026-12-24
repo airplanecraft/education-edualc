@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "05-skills": "p78–93。先错关另一张 T8 再写检查卡。推演改正文后重载看 /context。卡片提醒引到工具钩子。MINOR p79 “API：T8，等待”。易带入首章状态，标本节样本后重问哪卡已关。"
+  },
+  "figures": [
+    "图5.1 p79 两 T8",
+    "图5.2 p84 选择后读",
+    "图5.3 p88 项目版查缺项"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第5章 p78–93。技能是可重用步骤，技能发现只建目录，按需加载到选中时才读正文。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第5章 p78–93。先错关另一张 T8 再写检查卡。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第5章 p78–93。推演改正文后重载看 /context。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第5章 p78–93。79 两 T8，84 选择后读，88 项目版查缺项。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第5章 p78–93。标题相同也会错项目。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第5章 p78–93。练5.2 保留旧版检验选择。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第5章 p78–93。能从缺项目判停。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "第5章 p78–93。卡片提醒引到工具钩子。p79 “API：T8，等待”。易带入首章状态，标本节样本后重问哪卡已关。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第5章 p78–93。错关一张也能通过计数。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第5章 p78–93。调换来源顺序仍指定 project。"
+    }
+  }
+}

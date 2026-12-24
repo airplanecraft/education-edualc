@@ -1,0 +1,15 @@
+{
+  "title": "Why did it stop?",
+  "a0": "Same action",
+  "b0": "A → A",
+  "c0": "Repeated result",
+  "a1": "Same action",
+  "b1": "A → B",
+  "c1": "Continue or budget",
+  "a2": "Direct answer",
+  "b2": "Zero reads",
+  "c2": "Unverified",
+  "a3": "Missing ID",
+  "b3": "Reject batch",
+  "c3": "Zero reads"
+}

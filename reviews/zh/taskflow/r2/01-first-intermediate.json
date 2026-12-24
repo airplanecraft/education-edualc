@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "tfintermediate",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "01-first": "代理试读，p4–5跳读路线，盲答封存 r1/intermediate.md，p75–76核对全对。私有副本OFFLINE=1，四个起点检查及仓库8项测试通过。未做现场调用、下载、逐字重录或真人试读。p7–19，start 改数据复跑并恢复。最有用是输入与输出一起看，优先改图1.1的箭头。"
+  },
+  "figures": [
+    "p9 图1.1 能读请求与原文，箭头未写具体路径",
+    "p13 图1.2 两条命令缩小仍可辨",
+    "p16 图1.3 仅T2保留",
+    "p17 图1.4 数据与两次运行顺序清楚"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p8–9 替身能请求，本机才打开文件，tags无源码支持。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p10–12 从解释器到章根检查，实际能单独定位数据副本。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p19 sync两次均X Y，恢复原文件后可再检查起点。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p9 图注问文件名，图中仅“请求读文件”，需猜载荷。标search.py，再遮正文辨认去返。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p15 export 首次正确，变状态才能反驳标题已足够。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p18–19 ACACC，另造sync，预测Y变空，实测两次均多X，第二次也多Y。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p16–17 按卡可重建输入、Matches和筛选行。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p7、17 保留错误实现才有下一章的任务，恢复卡片步骤明确。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p8 tags让我想打开源码找证据。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p19 另造X done Y open，Y改done后依旧返回两个编号，独立定位漏筛。"
+    }
+  }
+}

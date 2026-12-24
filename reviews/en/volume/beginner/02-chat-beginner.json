@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "02-chat": "p23–40 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p27 实测 T10 T11 留在首问，those 未重复它们，改首问后 replay 拒绝。仅改追问应在第二轮拒绝。远端 error 单独报错。p28 离线指向 Listing 2.3，要翻页查位置。加 p29 页码再从离线入口查找。"
+  },
+  "figures": [
+    "图 2.1–2.4，p26,28,32,38 缩略可辨主干。p32 第二次比第一次多回复和追问"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p23–40 我能解释追问的记忆来自发送列表。改首问即本地停止，不能据此诊断账户。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p26 至 p38 先看图再核对动作。p27 实测 T10 T11 留在首问，those 未重复它们，改首问后 replay 拒绝。仅改追问应在第二轮拒绝。远端 error 单独报错。p28 离线指向 Listing 2.3，要翻页查位置。加 p29 页码再从离线入口查找。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p27 实测 T10 T11 留在首问，those 未重复它们，改首问后 replay 拒绝。仅改追问应在第二轮拒绝。远端 error 单独报错。p28 离线指向 Listing 2.3，要翻页查位置。加 p29 页码再从离线入口查找。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 2.1–2.4，p26,28,32,38 缩略可辨主干。p32 第二次比第一次多回复和追问"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p23–40 能用反例判断，改首问即本地停止，不能据此诊断账户。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p39–40 独答六题见 blind.md。p27 实测 T10 T11 留在首问，those 未重复它们，改首问后 replay 拒绝。仅改追问应在第二轮拒绝。远端 error 单独报错。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p38 回顾能复述“追问的记忆来自发送列表”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p23 起点到 p40 的练习，p27 实测 T10 T11 留在首问，those 未重复它们，改首问后 replay 拒绝。仅改追问应在第二轮拒绝。远端 error 单独报错。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p32 第二次比第一次多回复和追问。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "改首问即本地停止，不能据此诊断账户。p27 实测 T10 T11 留在首问，those 未重复它们，改首问后 replay 拒绝。仅改追问应在第二轮拒绝。远端 error 单独报错。"
+    }
+  }
+}

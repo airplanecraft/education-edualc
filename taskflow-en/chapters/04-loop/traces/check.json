@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "lesson": "04-loop",
+  "recordedAt": "2026-12-22T11:13:18.505725+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "test"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch04/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run from the chapter directory.\nBook: Chapter 4, section 4.2\nRun: python lab.py test\n\"\"\"\nimport json\nimport sys\nfrom pathlib import Path\nfrom unittest.mock import patch\n\n\ndef call(identifier, arguments, name=\"read_line\"):\n    return {\"id\": identifier, \"type\": \"function\",\n            \"function\": {\"name\": name, \"arguments\": arguments}}\n\n\ndef check_tools():\n    from edualc.tools import dispatch\n    good = call(\"task-A\", '{\"key\":\"line\"}')\n    other = call(\"task-B\", '{\"key\":\"line\"}')\n    results = dispatch([good, other])\n    assert [item[\"tool_call_id\"] for item in results] == [\"task-A\", \"task-B\"]\n    assert all(item[\"content\"] == Path(\"taskflow/search.py\").read_text() for item in results)\n    with patch(\"pathlib.Path.read_text\") as read:\n        for bad in [call(\"b\", \"{\"), call(\"b\", \"{}\"), call(\"b\", '{\"key\":\"rules\"}'),\n                    call(\"b\", '{\"key\":\"line\",\"extra\":1}'), call(\"b\", \"{}\", \"write\")]:\n            assert dispatch([bad])[0][\"content\"].startswith(\"Error:\")\n        for bad_id in [\"task-A\", \"\", None]:\n            try:\n                dispatch([good, call(bad_id, \"{}\")])\n            except ValueError:\n                pass\n            else:\n                raise AssertionError(\"Expected invalid id.\")\n        read.assert_not_called()\n    with patch(\"pathlib.Path.read_text\", side_effect=FileNotFoundError):\n        assert \"missing\" in dispatch([good])[0][\"content\"]\n    print(\"PASS: local reads, call IDs, missing file, and zero reads on rejected calls.\")\n\n\nif __name__ == \"__main__\":\n    command = sys.argv[1:]\n    if command == [\"test\"]:\n        check_tools()\n        from check_loop import check\n        check()\n    elif command == [\"demo\"]:\n        print(json.dumps(json.loads(Path(\"edualc/probe.json\").read_text()), indent=2))\n    elif command == [\"check-start\"]:\n        from edualc.chat import build_messages\n        assert build_messages(\"Ready?\")[-1][\"content\"] == \"Ready?\"\n        assert Path(\"taskflow/search.py\").is_file()\n        print(\"Ready: chat messages and taskflow/search.py.\")\n    elif command == [\"check-config\"]:\n        from edualc import gateway\n        raise SystemExit(0 if gateway.check() else 1)\n    else:\n        raise SystemExit(\"Choose check-start, check-config, demo, or test.\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "PASS: local reads, call IDs, missing file, and zero reads on rejected calls.\nPASS: repeated result, changed result, missing file, unverified answer.\n"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "stage": "book",
+  "reviewer": "/root/pubfix_book",
+  "model": "gpt-6.3-astra",
+  "hashes": {
+    "outline": "b681a9f0e9d103b90f2416f2fdeb938a84251f6dba1b8e85d6c7e72981010a4c",
+    "pdf": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+    "epub": "1f48e1eedbba7ba65a895d4610a9332a6a7907436eeaedc66c8f5686bc44576d",
+    "samplePdf": "035c216c6d1ae1ea06fd4084523735c33ba4f4aa5628855bbf082fa9a47dff75",
+    "sampleEpub": "cd9c310fdfdb0fa8d9c165f8ce5a6d4ea8352fc63f80aedcc0ababcfcbe9f448",
+    "code": "dc24f293228f6f2c5a8721b8dbeae7accb73bb9b3e5a7dbe7d9592f3f9c65f3a"
+  },
+  "firstLook": "盲读封存。深绿封面上 Web 的 T8 正等 T5，试读 PDF 第 4 页却说 API 也在等，愿先翻第 12 章查项目名。在完整 14 章目录中选 4、11、12 很好，三段分别能查 58 字节边界、重启后审批归属、合并后数据走错路。EPUB 中的练习、命令和对应问答可以单读。假设 19.99 美元，会为两轮模型原稿和一次错误合并的可复现实验买单。若只是替预制脚本填空、到末章仍用作者给好的分支，或“从零”实际要上册，倾向放弃。预测读者能自己验证两份交付、恢复半途审批，尚无把握能脱离框架搭助手。仅为模拟购买。",
+  "scores": {
+    "value": {
+      "points": 14,
+      "evidence": "第 12–14 章贯穿错误合并与重新安装，面向愿意亲手写草稿的人。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第 1 章先跑通，第 9–11 章逐层引入多目录状态，10.3 较密。"
+    },
+    "depth": {
+      "points": 14,
+      "evidence": "第 208 页八条回复独立复算一致，结论限于一次配对。"
+    },
+    "prose": {
+      "points": 13,
+      "evidence": "第 3 页悬念在 12.2 回收，第 235–239 页路径核对略重复。"
+    },
+    "project": {
+      "points": 15,
+      "evidence": "14.3 实跑审批中断、合并修复，14.4 默认和 blind 全过。"
+    },
+    "visuals": {
+      "points": 9,
+      "evidence": "第 208 页表可复核，图 7.1 流向可更清晰。"
+    },
+    "sample": {
+      "points": 9,
+      "evidence": "试读第 4 页给出矛盾，三章可独读，入口说明偏集中。"
+    },
+    "standalone": {
+      "points": 5,
+      "evidence": "第 4 页说明接手起点，原包独立安装成功。"
+    }
+  },
+  "blockers": [],
+  "verdict": "可出版。第 14 章交付包通过换题验收，第 12 章模型原始记录可复核，独立学习路径成立。",
+  "decision": "pass"
+}

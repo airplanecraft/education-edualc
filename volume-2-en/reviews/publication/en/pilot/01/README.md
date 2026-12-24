@@ -1,0 +1,1 @@
+独立任务 /root/v2pilotpub01，GPT-6.3-Astra，全新上下文。先交 opening.pdf 第 1–11 页，封存 first.md 后提供 delivery 中的双格式校样、代码 ZIP 和 START-HERE.md。主编核对首读原文、角色、分项及材料摘要，在仓库根执行本目录 check.sh。审计通过。五项可选改进写入章表，保留当前校样用于成书验收。未据此判定整书质量。

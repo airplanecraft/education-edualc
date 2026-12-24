@@ -1,0 +1,7 @@
+step0: "Inspect patch"
+step1: "Decline write"
+step2: "Propose again"
+step3: "Check new patch"
+step4: "Written, untested"
+step5: "Inspect command"
+step6: "Allow test run"

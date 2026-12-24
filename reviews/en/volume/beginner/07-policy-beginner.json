@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "07-policy": "p119–135 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p132 运行两个策略测试通过。推演无审核则 ask 且 writes=[]；按原四元组相等才批准，四种单改均拒。p135 四次试验可能把策略拒绝当成人拒绝。补 reviewer 调用记录，再检查拒绝位置。"
+  },
+  "figures": [
+    "图 7.1–7.3，p121,128,133 缩略可辨主干。p128 同一文件换成 False 需再问"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p119–135 我能解释审批针对一次具体操作。换操作不沿用旧许可。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p121 至 p133 先看图再核对动作。p132 运行两个策略测试通过。推演无审核则 ask 且 writes=[]；按原四元组相等才批准，四种单改均拒。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p132 运行两个策略测试通过。推演无审核则 ask 且 writes=[]；按原四元组相等才批准，四种单改均拒。p135 四次试验可能把策略拒绝当成人拒绝。补 reviewer 调用记录，再检查拒绝位置。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 7.1–7.3，p121,128,133 缩略可辨主干。p128 同一文件换成 False 需再问"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p119–135 能用反例判断，换操作不沿用旧许可。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p134–135 独答六题见 blind.md。p132 运行两个策略测试通过。推演无审核则 ask 且 writes=[]；按原四元组相等才批准，四种单改均拒。p135 四次试验可能把策略拒绝当成人拒绝。补 reviewer 调用记录，再检查拒绝位置。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p133 回顾能复述“审批针对一次具体操作”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p119 起点到 p135 的练习，p132 运行两个策略测试通过。推演无审核则 ask 且 writes=[]；按原四元组相等才批准，四种单改均拒。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p128 同一文件换成 False 需再问。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "换操作不沿用旧许可。p132 运行两个策略测试通过。推演无审核则 ask 且 writes=[]；按原四元组相等才批准，四种单改均拒。"
+    }
+  }
+}

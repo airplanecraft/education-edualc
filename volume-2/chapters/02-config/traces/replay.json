@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "lesson": "02-config",
+  "recordedAt": "2026-12-22T23:47:52.773920+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "replay"
+  ],
+  "env": {},
+  "entry": "ch02/start/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "source=offline-teaching-sample network=off historical_model_usage=unknown\nT5 Export report\n"
+    }
+  ]
+}

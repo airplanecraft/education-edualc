@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "10-rules",
+  "recordedAt": "2026-12-22T11:39:44.401053+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "solutions/ch10_ex1.py"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "solutions/ch10_ex1.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "2\nusers=['List tasks.']; format=count; source=reports/EDUALC.md\nTASK-104\nTASK-217\nusers=['List tasks.']; format=lines; source=archive/EDUALC.md\n"
+    }
+  ]
+}

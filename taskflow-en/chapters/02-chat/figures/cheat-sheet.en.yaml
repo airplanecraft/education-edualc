@@ -1,0 +1,15 @@
+{
+  "title": "Two-turn chat guide",
+  "a0": "inspect",
+  "b0": "Read the order",
+  "c0": "Build only",
+  "a1": "replay",
+  "b1": "Match each input",
+  "c1": "Read a record",
+  "a2": "live",
+  "b2": "Approve each call",
+  "c2": "Send a request",
+  "a3": "test",
+  "b3": "Vary first reply",
+  "c3": "Check handoff"
+}

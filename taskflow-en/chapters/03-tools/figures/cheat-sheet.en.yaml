@@ -1,0 +1,14 @@
+{
+  "banner": "Chapter 3 · Tools",
+  "title": "From request to result",
+  "goal": "Stop after the first local read.",
+  "a": "Find the tool request",
+  "b": "Check IDs and arguments",
+  "c": "Return text or error with its ID",
+  "k1": "Declare",
+  "d1": "tools lists available actions.",
+  "k2": "Run",
+  "d2": "read_line accepts only line.",
+  "k3": "Match",
+  "d3": "id pairs with tool_call_id."
+}

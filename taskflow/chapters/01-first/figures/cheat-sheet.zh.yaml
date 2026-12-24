@@ -1,0 +1,8 @@
+{
+  "code0": "taskflow/tasks.json",
+  "note0": "核对编号、标题、状态。",
+  "code1": "python lab.py demo",
+  "note1": "先读输入三行，再看 Matches。",
+  "code2": "python -m edualc demo",
+  "note2": "查看实际读取的筛选代码。"
+}

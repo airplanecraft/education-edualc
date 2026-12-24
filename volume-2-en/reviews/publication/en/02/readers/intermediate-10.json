@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "p155–171 State 更新需回翻，补序号表重放2先到。实测纯函数，未跑交互屏，建议缩窗旁给纯函数命令复验宽度。换第二次失败无删除，实测确认。实例转任务归属。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "156/159/162/166 图10.1–4 路径、丢弃1、实例变化可读，Right 在底部易误判，改左右图复验光标"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p155–171 失败观测不能推出删除。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p155–171 State 更新需回翻，补序号表重放2先到。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p155–171 实测纯函数，未跑交互屏，建议缩窗旁给纯函数命令复验宽度。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p155–171 156/159/162/166 图10.1–4 路径、丢弃1、实例变化可读，Right 在底部易误判，改左右图复验光标。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p155–171 离线错过删除无法补证。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p155–171 72/62，失败仍 success 11 历史2 stale 真。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p155–171 窄屏查 /worktrees。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p155–171 实例转任务归属。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p155–171 同路径能否继承请求值得追。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p155–171 换第二次失败无删除，实测确认。"
+    }
+  }
+}

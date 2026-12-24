@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "12-adapters": "p222–242 代理实测，相同正文回单B和A转为user块，tool_use_id仍分别B和A。26 OK。盲答CBBACB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p224 图12.1 缩页可辨，本地生成回单",
+    "p227 图12.2 缩页可辨，两家结果角色不同",
+    "p232 图12.3 缩页可辨，档案决定主机",
+    "p240 图12.4 缩页可辨，轮次与读取分计"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p222–242 协议改写保留调用身份，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p222–242 协议改写保留调用身份，先看p238相同假值掩盖错选，再独立判断12.2反向切换捕获值"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p222–242 26 OK。相同正文回单B和A转为user块，tool_use_id仍分别B和A。长命令或多参数跨页时需回看入口，建议末页补工作目录，复验单看末页重启离线练习。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p224 图12.1 缩页可辨，本地生成回单；p227 图12.2 缩页可辨，两家结果角色不同；p232 图12.3 缩页可辨，档案决定主机；p240 图12.4 缩页可辨，轮次与读取分计"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p238相同假值掩盖错选，可对照相同正文回单B和A转为user块，tool_use_id仍分别B和A"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p241–242 自测全对，12.2反向切换捕获值。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p240分开核算轮次和读数，能据此重判12.2反向切换捕获值"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p222–242 快照固定嵌套正文之后看协议改写保留调用身份。26 OK，下一章换到13-install核对安装记录绑定实际wheel"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p238相同假值掩盖错选，模拟双档案可检错配"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p222–242 相同正文回单B和A转为user块，tool_use_id仍分别B和A，据此判断协议改写保留调用身份"
+    }
+  }
+}

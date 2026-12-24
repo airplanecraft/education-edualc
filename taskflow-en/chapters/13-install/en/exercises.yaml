@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Identify which of two candidate wheels matches the installation record using its digest. Ignore the filename.",
+      "done": "A renamed identical copy matches. Changing one byte breaks the match.",
+      "solution": "solutions/ch13_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Write an independent check for the report. Swap the two IDs and verify the first output changes accordingly.",
+      "done": "An implementation that always prints T8 fails at least one case.",
+      "solution": "solutions/ch13_ex2.py"
+    }
+  ]
+}

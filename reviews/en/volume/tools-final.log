@@ -1,0 +1,13 @@
+
+> @alh/books@0.0.0 test /Users/eric/work/education/books/tools
+> vitest run
+
+
+ RUN  v5.1.0 /Users/eric/work/education/books/tools
+
+
+ Test Files  38 passed (38)
+      Tests  372 passed (372)
+   Start at  21:11:41
+   Duration  29.23s (tests 90%, import 9%, transform 1%)
+

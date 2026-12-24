@@ -1,0 +1,9 @@
+3.12.12
+Tickets: A2, A10
+Called: A10
+Tickets: A11, A3
+Called: A11
+Tickets: A1, A2
+Called: A1
+A10
+2

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "把助手装进一个干净的 Python 环境"
+  },
+  "code": "ch13",
+  "requires": [
+    "12-adapters"
+  ],
+  "introduces": [
+    "wheel",
+    "entry-point",
+    "install-record"
+  ]
+}

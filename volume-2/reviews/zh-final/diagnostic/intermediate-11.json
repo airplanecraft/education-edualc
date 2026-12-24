@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p179-195 start直接probe queue缺collect，按书end成功board先到。换条件推演或实测见迁移项。重启前编号全部作废"
+  },
+  "figures": [
+    "p179-195 缩看图按章内顺序，框内关键词可辨。181/184/192 父批准，选一核号，写后请测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p179-195 子交稿父审批"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p179-195 p184须切end再回start。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p179-195 start直接probe queue缺collect，按书end成功board先到。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p179-195 181/184/192 父批准，选一核号，写后请测。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p179-195 预算只余一次先预留"
+    },
+    "exercises": {
+      "points": 7,
+      "evidence": "p179-195 六题都有“仅比较输出长度”，可成批排除，11.5解析复述选项。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p179-195 board先中断倒转角色"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p179-195 承接实例并留下提交"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p179-195 恢复一写一测"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p179-195 重启前编号全部作废"
+    }
+  },
+  "blockers": [],
+  "best": "预算只余一次先预留",
+  "priority": "六题都有“仅比较输出长度”，可成批排除，11.5解析复述选项",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "02-chat": "p26–44 代理实测，build_messages换X8 X4，首问带两编号，测试另证首答接入。两问及异常通过。盲答CBACAB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p29 图2.1 缩页可辨，role对应说话者",
+    "p31 图2.2 缩页可辨，网关转发",
+    "p36 图2.3 缩页可辨，首答先于追问",
+    "p42 图2.4 缩页可辨，回放不产生新答"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p26–44 角色只标消息来源，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p26–44 角色只标消息来源，先看p34回放错配不涉及余额，再独立判断2.1追问省略编号需看历史"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p26–44 两问及异常通过。build_messages换X8 X4，首问带两编号，测试另证首答接入。长命令或多参数跨页时需回看入口，建议末页补工作目录，复验单看末页重启离线练习。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p29 图2.1 缩页可辨，role对应说话者；p31 图2.2 缩页可辨，网关转发；p36 图2.3 缩页可辨，首答先于追问；p42 图2.4 缩页可辨，回放不产生新答"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p34回放错配不涉及余额，可对照build_messages换X8 X4，首问带两编号，测试另证首答接入"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p43–44 自测全对，2.1追问省略编号需看历史。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p42 inspect与replay，能据此重判2.1追问省略编号需看历史"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p26–44 脚本读盘与任务筛选分开之后看角色只标消息来源。两问及异常通过，下一章换到03-tools核对声明、执行、配对分开"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p34回放错配不涉及余额，比较发出的内容可拆穿猜对"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p26–44 build_messages换X8 X4，首问带两编号，测试另证首答接入，据此判断角色只标消息来源"
+    }
+  }
+}

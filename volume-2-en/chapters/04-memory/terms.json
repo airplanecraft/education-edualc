@@ -1,0 +1,20 @@
+[
+  {
+    "id": "context",
+    "en": "Context",
+    "zh": "上下文",
+    "introducedIn": "04-memory"
+  },
+  {
+    "id": "compaction",
+    "en": "Compaction",
+    "zh": "压缩",
+    "introducedIn": "04-memory"
+  },
+  {
+    "id": "project-memory",
+    "en": "Project memory",
+    "zh": "项目记忆",
+    "introducedIn": "04-memory"
+  }
+]

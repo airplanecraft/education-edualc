@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Deliver today/main.py from a fresh start. Include its version, run instructions, and an independent verdict.",
+      "done": "All external checks pass and the recipient reproduces the sealed sample.",
+      "solution": "solutions/ch14_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Create two inputs with the same first result and reversed ties. Insert a completed priority 1 task in each.",
+      "done": "The same check detects sorting by ID and failure to filter by state.",
+      "solution": "solutions/ch14_ex2.py"
+    }
+  ]
+}

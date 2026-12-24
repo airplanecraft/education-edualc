@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "p197–214 中级代理逐页浏览，实跑start check-start。207实跑两稿及209历史零调用。最有用的是208修正版并行慢937ms。变式推演，800额度不足853需停。优先改善 p214本地compare易与compare.py混，写全命令并对照两个计时终点。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p198/200/205 图12.1起依次缩读可辨 验main、API误走Web、两端退出停表"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p208重叠不保证提速"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p207明确换integration输入"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p207实跑两稿及209历史零调用"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p198/200/205 图12.1起依次缩读可辨 验main、API误走Web、两端退出停表"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p208修正版并行慢937ms"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p214漏T9两边同错仍被识破。p214本地compare易与compare.py混，写全命令并对照两个计时终点"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p213能造颠倒和字符串批准"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p207两稿成为13验收输入"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p200页头正确行错"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p197–214 换题判断，800额度不足853需停"
+    }
+  }
+}

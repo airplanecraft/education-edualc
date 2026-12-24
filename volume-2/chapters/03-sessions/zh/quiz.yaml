@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "写入前后要用什么串起记录？",
+      "options": [
+        "同一个动作编号",
+        "相同的时钟秒数",
+        "文件行数"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "相同的一秒可能有多件事，动作编号随一次提议走。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "checkpoint"
+      ],
+      "prompt": "检查点后的第一条记录从哪里读？",
+      "options": [
+        "最后一行开头",
+        "上一条完整记录末尾的字节位置",
+        "文件末尾"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "偏移指向下一条尚未处理的记录。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "日志缺少 written，但文件已经是目标版，应怎样继续？",
+      "options": [
+        "再写一次",
+        "直接宣布通过",
+        "重新请求测试"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "实际内容已到目标，缺的是独立测试证据。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "现场文件出现第三种内容，下一步是什么？",
+      "options": [
+        "重新申请覆盖",
+        "停下来核对差异",
+        "恢复上次授权"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "两份已知摘要都不匹配，旧提议无法说明现在的改动。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "session-fork"
+      ],
+      "prompt": "子计划追加一步会改变什么？",
+      "options": [
+        "父目录",
+        "父计划",
+        "子计划"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "复制步骤清单后各自编辑，目标文件仍共享。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "旧记录以 rejected 结束，新操作者待批几项？",
+      "options": [
+        "零",
+        "一",
+        "两项"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "拒绝关闭了请求，接班人要重新提议。"
+    }
+  ]
+}

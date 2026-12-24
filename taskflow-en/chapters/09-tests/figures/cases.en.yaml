@@ -1,0 +1,15 @@
+{
+  "title": "One query, two results",
+  "a0": "Input",
+  "b0": "Old",
+  "c0": "Fixed",
+  "a1": "T1 done",
+  "b1": "Include",
+  "c1": "Exclude",
+  "a2": "T2 open",
+  "b2": "Include",
+  "c2": "Include",
+  "a3": "Result",
+  "b3": "T1, T2",
+  "c3": "T2"
+}

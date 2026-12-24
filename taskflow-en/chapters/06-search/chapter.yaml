@@ -1,0 +1,15 @@
+{
+  "title": {
+    "zh": "在一堆文件里找到真正运行的那一行",
+    "en": "Find the line TaskFlow runs"
+  },
+  "code": "ch06",
+  "requires": [
+    "05-cli"
+  ],
+  "introduces": [
+    "source-hit",
+    "entry-import",
+    "symlink"
+  ]
+}

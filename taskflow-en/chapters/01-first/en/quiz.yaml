@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "tool",
+        "agent"
+      ],
+      "prompt": "Who opens search.py?",
+      "options": [
+        "The local file-reading tool",
+        "The remote model",
+        "The chat window"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The request names a file. The local tool reads its contents."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "stand-in",
+        "llm"
+      ],
+      "prompt": "Why does the offline stand-in always request the same path?",
+      "options": [
+        "The model remembers the answer",
+        "The script specifies the read request",
+        "The task status stays the same"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The stand-in follows a script with a fixed request."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [],
+      "prompt": "Which observation shows that this search read the status you just saved?",
+      "options": [
+        "You closed the editor",
+        "This run lists T2 done",
+        "The script printed a diagnosis"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The input lines show the data this run read from disk."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [],
+      "prompt": "What excludes T3 when you search for login?",
+      "options": [
+        "Its title lacks login",
+        "Its status is done",
+        "It comes third"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "T3 is open, but its title is Export report."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "Which input exposes a search that checks only the title?",
+      "options": [
+        "An open task with an unrelated title",
+        "A completed task with a matching title",
+        "An empty list"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Only the completed match gives different results under the two rules."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "stand-in"
+      ],
+      "prompt": "After you change text in the search file, the offline script displays the new text. What does that establish?",
+      "options": [
+        "The local program read the file again",
+        "A remote service received a new request",
+        "The search bug is fixed"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The stand-in makes a fixed request. The local reader supplies the current text."
+    }
+  ]
+}

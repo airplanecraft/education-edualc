@@ -1,0 +1,17 @@
+[
+  {
+    "id": "assertion",
+    "en": "Assertion",
+    "zh": "断言"
+  },
+  {
+    "id": "subprocess",
+    "en": "Subprocess",
+    "zh": "子进程"
+  },
+  {
+    "id": "test-evidence",
+    "en": "Test evidence",
+    "zh": "测试证据"
+  }
+]

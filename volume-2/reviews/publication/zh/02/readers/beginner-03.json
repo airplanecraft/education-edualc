@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "p42–59。先追加再续读最后恢复。推演半行不移位，第三版停。完整日志为压缩保留出处。MINOR p58 “python ../../solutions/ch03_ex1.py”。题面入口像答案，注明只出现场再盲做。"
+  },
+  "figures": [
+    "图3.1 p43 W1 缺测试",
+    "图3.2 p49 三路",
+    "图3.3 p53 共卡",
+    "图3.4 p56 拒绝清零"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第3章 p42–59。会话日志逐行记动作，检查点保存进度及状态，会话分叉只复制计划。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第3章 p42–59。先追加再续读最后恢复。"
+    },
+    "practice": {
+      "points": 12,
+      "evidence": "第3章 p42–59。推演半行不移位，第三版停。p58 “python ../../solutions/ch03_ex1.py”。题面入口像答案，注明只出现场再盲做。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第3章 p42–59。43 W1 缺测试，49 三路，53 共卡，56 拒绝清零。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第3章 p42–59。同编号可能在不同会话。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第3章 p42–59。练3.2 重放拒绝能关闭提议。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第3章 p42–59。可按摘要重建下一步。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第3章 p42–59。完整日志为压缩保留出处。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第3章 p42–59。停电时到底写没写。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第3章 p42–59。便签多一行也不能覆盖。"
+    }
+  }
+}

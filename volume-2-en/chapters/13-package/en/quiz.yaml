@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "build-manifest"
+      ],
+      "prompt": "Your Chapter 6 module is missing. How can you produce a self-built record for it?",
+      "options": [
+        "Copy the end directory",
+        "Test and save your work in ch06/start",
+        "Change the chapter number in another manifest"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Section 13.1 follows a numbered save back to its source. Saving tests the chapter files in a separate copy and records where they came from."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "distribution-wheel"
+      ],
+      "prompt": "You edit an assembled source file after building the wheel. What happens to the wheel you already built?",
+      "options": [
+        "Its contents change with the source file",
+        "The installed command upgrades itself",
+        "The wheel retains its original bytes"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Section 13.2 builds a separate file. Test and save the source change, assemble again and build a new wheel to include it."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "import-origin"
+      ],
+      "prompt": "How can you confirm where the delivered environment imports Edualc from?",
+      "options": [
+        "Read the name of the current directory",
+        "Use that environment’s interpreter to report the imported module path",
+        "Look at the color of the terminal prompt"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Section 13.2 asks the running interpreter which file it loaded and checks its resolved location inside the intended environment."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "build-manifest"
+      ],
+      "prompt": "After refusing a recorded read request, which result should you check?",
+      "options": [
+        "The local replay declined execution of the request",
+        "The original recording was deleted",
+        "A later read receives automatic approval"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Section 13.3 checks the current decision. The tool result visible in the recording belongs to the historical call."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "distribution-wheel"
+      ],
+      "prompt": "What should a recipient receive to rebuild the environment?",
+      "options": [
+        "The developer’s package cache",
+        "The entire temporary worktree",
+        "The handoff items, including the wheel, local support files and acceptance entry point"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Sections 13.4–13.6 install from the delivery, then check the receiver’s actual import path."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "build-manifest"
+      ],
+      "prompt": "Why calculate the expected board for another project before running the check?",
+      "options": [
+        "It helps predict the build identifier",
+        "It can expose wiring that always uses a fixed project",
+        "It changes the digest of the delivery"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Section 13.3 shows how the default project can pass by coincidence when the board always reads Web."
+    }
+  ]
+}

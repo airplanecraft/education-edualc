@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Load the long session. Choose a compaction budget that fits the required original lines exactly and record the omitted action. Reload the same session and reduce the budget by one byte.",
+      "done": "Submit both budgets, both results and the reason the smaller budget paused the operation.",
+      "solution": "solutions/ch04_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Complete the independent task at the end of the chapter. Save a login preference for each project and refer to W7/A2 in a fresh Web session.",
+      "done": "Show a request under 90 bytes with the Web source and the specified error. Exclude the API convention and A3. The card list should contain only preferences.",
+      "solution": "solutions/ch04_ex2.py"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "From proposal to diff",
+  "a0": "Old fragment",
+  "b0": "Count matches",
+  "c0": "Zero or several: stop",
+  "a1": "Source patch",
+  "b1": "Replace one match",
+  "c1": "Prepare full new text",
+  "a2": "Diff",
+  "b2": "Minus: old, plus: new",
+  "c2": "Disk still holds original"
+}

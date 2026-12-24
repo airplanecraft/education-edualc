@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "p139–154 单树暂存再拆同级路径。init-repo --pair 双视图 PASS，main b5b3940。实加注释仅 board 标 M，只可移除 cli。未提交变化进入侧栏。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "142/145/148/151 图9.1–4 三名同基线、目录树、cli 单改、移除后 rev-parse 清晰"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p139–154 同 HEAD 不共享工作改动。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p139–154 单树暂存再拆同级路径。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p139–154 init-repo --pair 双视图 PASS，main b5b3940。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p139–154 142/145/148/151 图9.1–4 三名同基线、目录树、cli 单改、移除后 rev-parse 清晰。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p139–154 标题通过仍漏等待对。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p139–154 6358b95 与 6285d85 各改一文件。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p139–154 按状态决定清理。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p139–154 未提交变化进入侧栏。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p139–154 暂存演练熟手会跳，给9.3入口再试。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p139–154 实加注释仅 board 标 M，只可移除 cli。"
+    }
+  }
+}

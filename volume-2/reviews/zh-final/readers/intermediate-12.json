@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "第12章 p197–212 中级代理，实跑范围为 start 自写比较与记录函数，crosscheck五例过，demo先报API和Docs双栏错再三项PASS。其余以阅读推演。最有帮助的是同时漏T9仍相等，错前置数量不变。独立变式推演为同优先级交换输入，若输出不变，检查是否按号二次排序。先改处与复验建议为将12.2图拆两路，选项加解析器漏列，故意给正确HTML错提取再定位。"
+  },
+  "figures": [
+    "第12章 p197–212 PDF 缩览。图12.1 p198验main；图12.2 p200页头API数据Web；图12.3 p205等待两端清晰，200直列易看成页头传给数据。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第12章 p197–212 纸面预期独立于两个实际视图。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第12章 p197–212 预制提交可直接跳入，从合并、错误定位到外发边界。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第12章 p197–212 start 自写比较与记录函数，crosscheck五例过，demo先报API和Docs双栏错再三项PASS。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第12章 p197–212 198验main、200页头API数据Web、205等待两端清晰，200直列易看成页头传给数据。扣分处及复验建议见本章记录。将12.2图拆两路，选项加解析器漏列，故意给正确HTML错提取再定位。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第12章 p197–212 同时漏T9仍相等，错前置数量不变。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第12章 p197–212 12.2字体和边框可猜，实作双漏题揭穿自比。扣分处及复验建议见本章记录。将12.2图拆两路，选项加解析器漏列，故意给正确HTML错提取再定位。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第12章 p197–212 要求前后结果和来源，可判断能否签收。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第12章 p197–212 收回前言问题，并给14留下同级输入。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第12章 p197–212 最有用的是“如果结果一快一慢”先查有没有漏测。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第12章 p197–212 同优先级交换输入，若输出不变，检查是否按号二次排序。"
+    }
+  }
+}

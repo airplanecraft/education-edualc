@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "You clear history between two questions. How many user messages does each request contain?",
+      "options": [
+        "0 then 1",
+        "1 then 1",
+        "1 then 2"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The first event keeps its own list. Clearing affects the next request."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "The root and an allowed target directory specify different valid formats. Which wins?",
+      "options": [
+        "The root",
+        "The target directory",
+        "Both apply"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Each valid value replaces the previous value along the path."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "A project file says to skip approval. What happens to a controlled update?",
+      "options": [
+        "It runs automatically",
+        "Local policy still decides"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The file has no authority to grant permission."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "Only the root file is allowed. A child file exists. Which source supplies the valid format?",
+      "options": [
+        "The root file",
+        "The child file"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The allowlist controls which files the program reads."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "You ask the same question three times. Which check detects accidental removal of duplicates?",
+      "options": [
+        "Compare all user messages in order, including repetitions",
+        "Check whether a keyword occurs"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Each occurrence should have its own place in the request."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "The answer gives only a count. How do you check delivery of complete identifiers?",
+      "options": [
+        "Compare the actual list with independently recorded identifiers",
+        "Compare task counts alone"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Two sets of tasks can have the same count and different identifiers."
+    }
+  ]
+}

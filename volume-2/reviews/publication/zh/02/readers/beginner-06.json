@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "p94–110。写前、复核、另批写后。推演换目录摘要相同也拒绝。本地规则转向团队服务。MINOR p103 “importlib.reload(h)”。持续解释器易丢变量，列出前置变量再从新窗口复做。"
+  },
+  "figures": [
+    "图6.1 p95 两批",
+    "图6.2 p104 三秒两出口",
+    "图6.3 p105 不同即过期"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第6章 p94–110。工具钩子在约定位置检查，检查报告把结果和输入版本绑在一起。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第6章 p94–110。写前、复核、另批写后。"
+    },
+    "practice": {
+      "points": 12,
+      "evidence": "第6章 p94–110。推演换目录摘要相同也拒绝。p103 “importlib.reload(h)”。持续解释器易丢变量，列出前置变量再从新窗口复做。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第6章 p94–110。95 两批，104 三秒两出口，105 不同即过期。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第6章 p94–110。超时仍保留已写内容。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第6章 p94–110。练6.2 改规则使证据过期。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第6章 p94–110。分开判断写入与检查。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第6章 p94–110。本地规则转向团队服务。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第6章 p94–110。旧 passed 还管用吗。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第6章 p94–110。改期望后需新报告。"
+    }
+  }
+}

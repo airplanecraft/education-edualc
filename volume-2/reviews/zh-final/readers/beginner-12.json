@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "p197–212。先验main入口再写比较逻辑。实跑 crosscheck 五组全过，共漏T9时报cli和board-ready。独立判断 同级先给T9再T8才能揭穿编号排序。 MINOR “少做了一件事”段可压短。把计时范围放表头，重判少验一端能否比较。"
+  },
+  "figures": [
+    "图12.1 p198验合并后HEAD",
+    "图12.2 p200 API标题下却是Web T5",
+    "图12.3 p205两端退出才停表"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p197–212 独立预期从题面推导，绕开两个待验实现。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p197–212 先验main入口再写比较逻辑。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p197–212 crosscheck 五组全过，共漏T9时报cli和board-ready。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p197–212 缩页可辨。图12.1 p198验合并后HEAD。图12.2 p200 API标题下却是Web T5。图12.3 p205两端退出才停表"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p197–212 顺序、重复、错误等待分别造错。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p197–212 共同漏项题能拆穿两边互比。 需回查步骤。将字体、边框换成更像真实原因的干扰项，再遮选项答参数。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p197–212 交卷必须有一次失败和修正证据。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p197–212 比较器进入安装验收。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p197–212 “少做了一件事”段可压短。把计时范围放表头，重判少验一端能否比较。 需回查步骤。将字体、边框换成更像真实原因的干扰项，再遮选项答参数。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p197–212 同级先给T9再T8才能揭穿编号排序。"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "lesson": "02-config",
+  "recordedAt": "2026-12-23T02:58:33.378522+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "replay"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch02/start/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Exercise chapter 2 configuration (lab).\nBook: Chapter 2, section 2.1\nRun: python lab.py test all\n\"\"\"\n\nif __name__ == \"__main__\":\n    import sys as _sys\n    from pathlib import Path as _Path\n    if _sys.argv[1:2] in ([\"save-part\"], [\"import-part\"], [\"clone-lab\"]):\n        _here = _Path(__file__).resolve().parent\n        _sys.path.insert(0, str(_here.parents[1]))\n        from parts import dispatch as _parts\n        _parts(_here, _sys.argv[1:])\nimport argparse\nimport json\nimport subprocess\nimport sys\nfrom console import ROOT, session\nfrom project import choose_project\nfrom views import groups, labels, TASKS\n\nparser = argparse.ArgumentParser()\nparser.add_argument(\"action\", choices=[\"check-start\", \"demo\", \"replay\", \"test\"])\nparser.add_argument(\"item\", nargs=\"?\")\nparser.add_argument(\"--project\")\nargs = parser.parse_args()\ntry:\n    if args.action == \"check-start\":\n        print(\"Python\", sys.version.split()[0], \"|\", ROOT)\n    elif args.action == \"test\":\n        sys.exit(subprocess.call([sys.executable, \"-m\", \"unittest\", \"-v\"], cwd=ROOT))\n    elif args.action == \"replay\" and args.item == \"history\":\n        record = json.loads((ROOT / \"historical.json\").read_text())\n        print(\"source=historical-replay network=off new_model_calls=0\")\n        print(record[\"steps\"][0][\"text\"])\n    elif args.action == \"replay\" or args.item == \"2.4\":\n        sample = json.loads((ROOT / \"sample.json\").read_text())\n        if args.action == \"replay\" and args.item not in (None, sample[\"input\"]):\n            raise ValueError(\"Replay mismatch: no matching input\")\n        print(\"source=offline-teaching-sample network=off historical_model_usage=unknown\")\n        print(sample[\"output\"])\n    elif args.item == \"2.1\":\n        name = choose_project(ROOT)\n        print(name, \"ready:\", labels(groups(TASKS, name)[1]))\n    elif args.item in (\"2.2\", \"2.3\"):\n        session(args.project)\n    else:\n        parser.error(\"Choose demo 2.1 through 2.4\")\nexcept (ValueError, NotImplementedError) as error:\n    parser.exit(1, str(error) + \"\\n\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "source=offline-teaching-sample network=off historical_model_usage=unknown\nT5 Export report\n"
+    }
+  ]
+}

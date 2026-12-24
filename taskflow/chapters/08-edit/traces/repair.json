@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "08-edit",
+  "recordedAt": "2026-12-22T11:39:48.950301+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-u",
+    "-B",
+    "-c",
+    "from edualc.edit_menu import GOAL, handle_line\nimport subprocess, sys\ndef demo():\n    subprocess.run([sys.executable, \"-B\", \"-c\", \"from taskflow.main import demo; demo()\"], check=True)\ns = {}\ndemo()\nprint(handle_line(GOAL,s))\nprint(handle_line(\"/approve\",s))\ndemo()\nprint(handle_line(\"/undo\",s))\nprint(handle_line(\"/approve\",s))\ndemo()"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch08/end/edualc/edit_menu.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "called | taskflow/search.py\nmatches | T1, T2\n--- before/search.py\n+++ after/search.py\n@@ -5,7 +5,7 @@\n def search(tasks, query):\n     matches = []\n     for task in tasks:\n-        if query.lower() in task[\"title\"].lower():\n+        if query.lower() in task[\"title\"].lower() and task[\"status\"] == \"open\":\n             matches.append(task[\"id\"])\n     return matches\n \n\nApplied\ncalled | taskflow/search.py\nmatches | T2\n--- before/search.py\n+++ after/search.py\n@@ -5,7 +5,7 @@\n def search(tasks, query):\n     matches = []\n     for task in tasks:\n-        if query.lower() in task[\"title\"].lower() and task[\"status\"] == \"open\":\n+        if query.lower() in task[\"title\"].lower():\n             matches.append(task[\"id\"])\n     return matches\n \nType /approve to undo.\nApplied\ncalled | taskflow/search.py\nmatches | T1, T2\n"
+    }
+  ]
+}

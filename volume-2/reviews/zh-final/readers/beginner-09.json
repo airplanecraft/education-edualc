@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "p146–162。从README两句入手再建双树。实跑 路径测试通过，coverage 接线过而内容缺T8等T5。独立判断 新草稿未入库就保留目录。 MINOR “再运行一次 init-repo”容易停在旧main。建议命名甲乙，重做时检查两条根路径。"
+  },
+  "figures": [
+    "图9.1 p149三个名字同基线",
+    "图9.2 p152三处同名文件",
+    "图9.3 p155只有cli改动",
+    "图9.4 p159移除后查分支"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p146–162 工作树是可编辑检出目录，分支指向提交，各树各有暂存区。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p146–162 从README两句入手再建双树。 需回查步骤。把两份练习根写在命令旁，再核基线号。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p146–162 路径测试通过，coverage 接线过而内容缺T8等T5。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p146–162 缩页可辨。图9.1 p149三个名字同基线。图9.2 p152三处同名文件。图9.3 p155只有cli改动。图9.4 p159移除后查分支"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p146–162 未跟踪文件普通diff看不见。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p146–162 分支各一文件须用提交查。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p146–162 交接三笔号可追两处改动。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p146–162 脏树收起判断承接侧栏。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p146–162 “再运行一次 init-repo”容易停在旧main。建议命名甲乙，重做时检查两条根路径。 需回查步骤。把两份练习根写在命令旁，再核基线号。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p146–162 新草稿未入库就保留目录。"
+    }
+  }
+}

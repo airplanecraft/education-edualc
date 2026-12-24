@@ -1,0 +1,15 @@
+{
+  "title": "Trace the last line",
+  "a0": "Path",
+  "b0": "context_log.txt",
+  "c0": "Approved sample",
+  "a1": "Location",
+  "b1": "Last line",
+  "c1": "Find failed case",
+  "a2": "Version",
+  "b2": "Marker",
+  "c2": "Check source",
+  "a3": "Change",
+  "b3": "Reread",
+  "c3": "Record new marker"
+}

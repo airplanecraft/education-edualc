@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "第10章 p163–179 中级代理，实跑范围为 end 实见 accepted frame 2 dirty True、old instance 1 new instance 4，未实测curses缩窗。其余以阅读推演。最有帮助的是失败7后迟到6不能抹掉过期标记。独立变式推演为不重建只改非标题注释，路径提交实例不动，摘要变应拒。先改处与复验建议为优先把图10.2画成真实左右栏并标列宽，按72/96列用ac中插b验证。"
+  },
+  "figures": [
+    "第10章 p163–179 PDF 缩览。图10.1 p164逐树status；图10.2 p167四块描述位置；图10.3 p170旧1丢弃；图10.4 p174同路径换实例。167上下堆叠难以看出左右宽度。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第10章 p163–179 观察到的实例与目录地址分开，断档不能补历史。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第10章 p163–179 序号、最近成功、实例三套变量需来回读清单。扣分处及复验建议见本章记录。优先把图10.2画成真实左右栏并标列宽，按72/96列用ac中插b验证。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第10章 p163–179 end 实见 accepted frame 2 dirty True、old instance 1 new instance 4，未实测curses缩窗。扣分处及复验建议见本章记录。优先把图10.2画成真实左右栏并标列宽，按72/96列用ac中插b验证。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "第10章 p163–179 164逐树status、167四块描述位置、170旧1丢弃、174同路径换实例。167上下堆叠难以看出左右宽度。扣分处及复验建议见本章记录。优先把图10.2画成真实左右栏并标列宽，按72/96列用ac中插b验证。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第10章 p163–179 失败7后迟到6不能抹掉过期标记。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第10章 p163–179 72和96列加失败采样，要求核历史。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第10章 p163–179 文件摘要和实例两种拒绝能分别定位。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第10章 p163–179 实例用于下一章返修核验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第10章 p163–179 “前一轮漏看的变化保持未知”交代观察边界。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第10章 p163–179 不重建只改非标题注释，路径提交实例不动，摘要变应拒。"
+    }
+  }
+}

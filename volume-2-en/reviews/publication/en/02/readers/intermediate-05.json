@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "stage": "chapter",
+  "chapters": {
+    "05-skills": "p77–91 先错改再补来源。probe 仅 API done，卡检查只看字面，加入缺项目验拒绝。改正文重载测试 latest body。数字排序易带到14，限定该技能再测 Ops。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "78/83/87 图5.1–3 同号和按需读清楚，未示全名，补 project:isolation 试输入"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p77–91 索引只存用途路径。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p77–91 先错改再补来源。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p77–91 probe 仅 API done，卡检查只看字面，加入缺项目验拒绝。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p77–91 78/83/87 图5.1–3 同号和按需读清楚，未示全名，补 project:isolation 试输入。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p77–91 总数正确仍改错。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p77–91 两次 T2 T9 T1 要专用并列规则。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p77–91 project 有 Stop for an empty project。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p77–91 数字排序易带到14，限定该技能再测 Ops。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p77–91 故意改错能引人查索引。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p77–91 改正文重载测试 latest body。"
+    }
+  }
+}

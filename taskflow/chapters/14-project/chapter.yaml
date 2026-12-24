@@ -1,0 +1,13 @@
+{
+  "title": {
+    "zh": "毕业项目：让助手从空目录交付 TaskFlow 今日清单"
+  },
+  "code": "ch14",
+  "requires": [
+    "13-install"
+  ],
+  "introduces": [
+    "handoff",
+    "stable-order"
+  ]
+}

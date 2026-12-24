@@ -1,0 +1,9 @@
+{
+  "title": "Inside one message",
+  "a0": "role",
+  "b0": "user",
+  "c0": "Who spoke?",
+  "a1": "content",
+  "b1": "Why T1?",
+  "c1": "What did they say?"
+}

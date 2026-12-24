@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "04-memory",
+  "recordedAt": "2026-12-23T03:31:18.819327+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "4.2"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch04/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run the offline project memory lab.\nBook: Chapter 4, section 4.1\nRun: python lab.py demo 4.1\n\"\"\"\nimport sys\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nimport memory as m\n\nfrom session import MESSAGES, setup, session\n\ndef demo(section, root):\n    store = setup(root)\n    if section == \"4.1\":\n        for message in MESSAGES:\n            print(message[\"kind\"], len(message[\"text\"].encode()), message[\"text\"][:24])\n    elif section == \"4.2\":\n        print(\"Recent only:\", MESSAGES[-1][\"text\"])\n        print(*m.compact(MESSAGES, 90), sep=\"\\n\")\n    else:\n        for project in (\"API\", \"Web\"):\n            m.remember(store, project, \"login\", root / (project + \".txt\"), True)\n        if section == \"4.3\":\n            c = m.cards(store)[1]\n            print(c[\"project\"], c[\"text\"], Path(c[\"source\"]).name, c[\"version\"][:8])\n        elif section == \"4.4\":\n            print(\"Stored:\", [c[\"project\"] for c in m.cards(store)])\n            print(\"Request:\", [c[\"text\"] for c in m.find(store, \"Web\", \"login\")])\n        elif section == \"4.5\":\n            (root / \"Web.txt\").write_text(\"Use full login labels\", encoding=\"utf-8\")\n            print(\"Current matches:\", len(m.find(store, \"Web\", \"login\")))\n            print(\"Stored cards:\", len(m.cards(store)))\n        else:\n            raise ValueError(\"Choose 4.1 through 4.5\")\n\n\ndef test(root):\n    assert m.size([\"\\u20ac\", \"x\"]) == 5\n    lines = m.compact(MESSAGES, 90)\n    assert \"Keep Web labels short\" in lines and MESSAGES[-1][\"text\"] in lines\n    assert \"Completed [W7/A1]\" in lines and m.size(lines) <= 90\n    try:\n        m.compact(MESSAGES, 8)\n    except ValueError:\n        pass\n    else:\n        raise AssertionError(\"Required text exceeded budget\")\n    store = setup(root)\n    for confirmed in (False, True):\n        m.remember(store, \"Web\", \"login\", root/\"Web.txt\", confirmed)\n        assert bool(m.cards(store)) == confirmed\n    m.remember(store, \"API\", \"login\", root/\"API.txt\", True)\n    assert [c[\"project\"] for c in m.find(store, \"Web\", \"LOGIN\")] == [\"Web\"]\n    (root/\"Web.txt\").write_text(\"New preference\", encoding=\"utf-8\")\n    assert not m.find(store, \"Web\", \"login\")\n    m.remember(store, \"Web\", \"login\", root/\"Web.txt\", True)\n    assert m.find(store, \"Web\", \"login\")[0][\"text\"] == \"New preference\"\n    m.forget(store, \"Web\", \"login\")\n    assert [c[\"project\"] for c in m.cards(store)] == [\"API\"]\n    print(\"PASS memory\")\n\n\nif __name__ == \"__main__\":\n    args = sys.argv[1:]\n    if args == [\"session\"]:\n        session(Path(\".practice\"))\n    elif args == [\"check-start\"]:\n        print(\"Memory lab ready\", Path.cwd())\n    elif args == [\"preflight\"]:\n        print(\"Offline sample 4: inspect the long session with python lab.py demo 4.1\")\n    else:\n        with TemporaryDirectory() as temp:\n            if args == [\"test\", \"all\"]:\n                test(Path(temp))\n            elif args[:1] == [\"demo\"]:\n                demo(args[1] if len(args) > 1 else input(\"Section 4.1-4.5: \"), Path(temp))\n            else:\n                sys.exit(\"Use check-start, session, demo 4.1-4.5, or test all\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "Recent only: W7/A3: empty label\nFix login display\nKeep Web labels short\nW7/A3: empty label\nCompleted [W7/A1]\n"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "第2章 p27–41 中级代理，实跑范围为 end 的 test_layers、test_projects 过，手动恢复三层配置需回翻p35。其余以阅读推演。最有帮助的是Wbe和Docs分别触发错误与空清单。独立变式推演为API参数正确但项目文件缺引号，仍在解析阶段失败。先改处与复验建议为将原配置备份与复原放同框，换坏引号后重启检验；自测加写出来源。"
+  },
+  "figures": [
+    "第2章 p27–41 PDF 缩览。图2.1 p30三层数字；图2.2 p33三行交集；图2.3 p36离线与联网清楚，能直接剔除单边写。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第2章 p27–41 参数覆盖项目选择，写权限却要双方都给。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第2章 p27–41 先有TOML解析才谈已登记项目，再区别权限与审批。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第2章 p27–41 end 的 test_layers、test_projects 过，手动恢复三层配置需回翻p35。扣分处及复验建议见本章记录。将原配置备份与复原放同框，换坏引号后重启检验；自测加写出来源。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第2章 p27–41 30三层数字、33三行交集、36离线与联网清楚，能直接剔除单边写。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第2章 p27–41 Wbe和Docs分别触发错误与空清单。"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "第2章 p27–41 2.1–6全为二选一，只有重启独做能证明会排查。扣分处及复验建议见本章记录。将原配置备份与复原放同框，换坏引号后重启检验；自测加写出来源。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第2章 p27–41 从启动命令和/config show找来源，再查笔记是否已存在。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第2章 p27–41 从一次选择到下次恢复，要留会话记录。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "第2章 p27–41 “每次”选择项目的重复启动过程可略。扣分处及复验建议见本章记录。将原配置备份与复原放同框，换坏引号后重启检验；自测加写出来源。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第2章 p27–41 API参数正确但项目文件缺引号，仍在解析阶段失败。"
+    }
+  }
+}

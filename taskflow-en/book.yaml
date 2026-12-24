@@ -1,0 +1,59 @@
+{
+  "slug": "edualc",
+  "title": {
+    "zh": "从零构建编程智能体（上册）",
+    "en": "Building a Coding Agent from Scratch, Volume I"
+  },
+  "subtitle": {
+    "zh": "用 Python 写出 Edualc，从第一次模型调用到能接受检验的命令行助手",
+    "en": "From One Model Call to a Working CLI"
+  },
+  "author": "Eric W",
+  "edition": "2026-12",
+  "editionNumber": 1,
+  "writtenOn": "2026-12-22",
+  "verifiedOn": "2026-12-22",
+  "license": "MIT",
+  "repo": "https://github.com/airplanecraft/books-edualc",
+  "repoBranch": "taskflow",
+  "officialDocs": [
+    "api-docs.deepseek.com",
+    "build.pypa.io",
+    "docs.anthropic.com",
+    "docs.python.org",
+    "flit.pypa.io",
+    "github.com/SWE-agent",
+    "packaging.python.org",
+    "platform.claude.com",
+    "platform.deepseek.com",
+    "pypi.org",
+    "www.python.org"
+  ],
+  "verified": {
+    "framework": "Edualc",
+    "version": "book-v1-taskflow-ch14",
+    "python": "3.12.12",
+    "model": "deepseek-flash",
+    "modelZh": "DeepSeek（deepseek-flash，关闭思考模式），macOS。脚本与回放另标。"
+  },
+  "chapters": [
+    "01-first",
+    "02-chat",
+    "03-tools",
+    "04-loop",
+    "05-cli",
+    "06-search",
+    "07-policy",
+    "08-edit",
+    "09-tests",
+    "10-rules",
+    "11-context",
+    "12-adapters",
+    "13-install",
+    "14-project"
+  ],
+  "plannedChapters": [],
+  "zhPrintFontSizePt": 12.5,
+  "figureBounds": "error",
+  "chineseEpub": true
+}

@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "From the companion root run python solutions/ch11_ex1.py to create an interrupted pair. Read its event log, then run python lab.py from ch11/end and enter /resume to recover the work.",
+      "done": "Identify the next permission for cli before granting it. Finish both tasks and show both passing content checks.",
+      "solution": "solutions/ch11_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "From the companion root run python solutions/ch11_ex2.py to create an interrupted pair. Read its event log, then run python lab.py from ch11/end and enter /resume to recover the work.",
+      "done": "Identify the next permission for board before granting it. Finish both tasks and show both passing content checks.",
+      "solution": "solutions/ch11_ex2.py"
+    }
+  ]
+}

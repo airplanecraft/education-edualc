@@ -1,0 +1,11 @@
+T1 done Login timeout
+T2 done Login button
+T3 open Export report
+Query: login
+Matches: T1 T2
+T1 done Login timeout
+T2 open Login button
+T3 open Export report
+Query: export
+Matches: T3
+PASS: reproduced the known bug. No repair attempted.

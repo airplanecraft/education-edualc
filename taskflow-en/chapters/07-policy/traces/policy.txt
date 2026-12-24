@@ -1,0 +1,4 @@
+tasks.json: deny; writes=0; value=done
+search.py: ask; writes=0; value=title
+search.py: deny; writes=0; value=title
+search.py: allow; writes=1; value=title and open

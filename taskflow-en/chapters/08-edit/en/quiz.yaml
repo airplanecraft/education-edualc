@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "terms": [
+        "diff"
+      ],
+      "type": "single",
+      "prompt": "Where does a code line marked with a plus come from?",
+      "options": [
+        "Proposed new text",
+        "Previously saved text"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The preview uses text held in memory."
+    },
+    {
+      "id": "q2",
+      "terms": [
+        "patch"
+      ],
+      "type": "single",
+      "prompt": "What should happen if the old fragment occurs twice?",
+      "options": [
+        "Replace the first occurrence",
+        "Stop and locate the intended occurrence"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Guessing could change a different part of the program."
+    },
+    {
+      "id": "q3",
+      "terms": [
+        "base"
+      ],
+      "type": "single",
+      "prompt": "Preview reads A and approval reads C. Which version should remain?",
+      "options": [
+        "Version C on disk",
+        "Version A from the preview"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The saved file has changed since the preview."
+    },
+    {
+      "id": "q4",
+      "terms": [
+        "undo"
+      ],
+      "type": "single",
+      "prompt": "Can a new process undo the previous process’s update?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Only the previous process held the old text."
+    },
+    {
+      "id": "q5",
+      "terms": [
+        "patch"
+      ],
+      "type": "single",
+      "prompt": "What follows permission to propose updates?",
+      "options": [
+        "Review the diff and approve that change",
+        "Write the file immediately"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Changing permissions approves no particular content."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "base"
+      ],
+      "prompt": "A colleague changes a footer during review. The target line stays the same. What do you do?",
+      "options": [
+        "Read the whole file and preview again",
+        "Write the original preview",
+        "Check only the target line"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Checking the complete base version preserves the footer."
+    }
+  ]
+}

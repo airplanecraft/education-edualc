@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "p111-128 start识别mcp 2.3.0，end本地测试OK，未走完整服务重连。换条件推演或实测见迁移项。新版本旧归档不能替代团队回复"
+  },
+  "figures": [
+    "p111-128 缩看图按章内顺序，框内关键词可辨。113/117/121/125 客户端启动，team限定，回包核项目，超时重连"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p111-128 登记与空条件正交"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p111-128 stdio方向从服务看。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p111-128 start识别mcp 2.3.0，end本地测试OK，未走完整服务重连。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p111-128 113/117/121/125 客户端启动，team限定，回包核项目，超时重连。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p111-128 同名工具不同来源"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p111-128 7.4 found必须独查。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p111-128 p126明确固定输入不能证明发现"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p111-128 工具命名接8章"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p111-128 超时能否沿用值得追问"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p111-128 新版本旧归档不能替代团队回复"
+    }
+  },
+  "blockers": [],
+  "best": "同名工具不同来源",
+  "priority": "113/117/121/125 客户端启动，team限定，回包核项目，超时重连",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "en2beginner",
+  "sha256": "d74a0f98954ab1fe21a680c820d8082f03203449e7dfccc352e6b02c663647c2",
+  "chapters": {
+    "02-config": "pp.27–40、42 纸推，跳过 p.38 Advanced。首次成功是无提示且保留 Web T5。独立得到项目 API 配用户 read，便笺不变，恢复 Web/read。未运行。最有帮助为交换权限两侧，优先补退回终端。"
+  },
+  "figures": [
+    "p.31 图2.1 遮首行得 Web",
+    "p.33 图2.2 只有双 write 可写",
+    "p.36 图2.3 只有 live 发新请求。三图缩至页高650像素可辨"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "p.37 gateway 初见需猜，解释它转交请求，再区分本次离线和历史费用未知。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "pp.28–33 先读文件再排顺序，能解释有效 API 参数救不了损坏的引号。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p.31 检查 Web 后仍在助手，可能输错提示符。补 /exit，从 Web 再启动 API 验证。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "pp.31、33、36 遮行后可选项目，交换权限可判断能否写，重放不能产生新决定。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "pp.34–35 先移走便笺再试同名冲突，能排除权限不足。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p.40 题干给出了两条响应，容易复述通过，先遮住验收句预测，再核对原文件。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "pp.38–39 交接可据来源、权限、提案和占位排查无新文件。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "pp.27、38–39 T5 重置有说明，跳过选读仍从根目录返回 start 保存。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p.33 他人项目能否自行授权让我主动交换设置验证。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p.35 用户写而项目省略权限会继承，要求共享项目只读时会显式填 read。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+def search(tasks, query):
+    matches = []
+    query_lower = query.lower()
+    for task in tasks:
+        if task.get("status") != "open":
+            continue
+        if query_lower in task["title"].lower():
+            matches.append(task["id"])
+    return matches

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "05-cli",
+  "recordedAt": "2026-12-22T11:33:06.556567+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-m",
+    "edualc",
+    "--learn"
+  ],
+  "stdin": "/step\nRead twice\n/next\n/next\n/next\n/next\n/next\n/stop\n/status\n/inspect 3\n/exit\n",
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch05/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Learning terminal. Type /help.\nlearn> Step mode.\nlearn> Paused before model request.\nlearn> 1 1 1 model - script\nlearn> 2 1 1 request read-1-1 tool proposed\nlearn> 3 1 1 execute read-1-1 read\nlearn> 4 1 1 return read-1-1 receipt\nlearn> 5 1 1 request read-1-2 tool proposed\nlearn> 6 1 1 stop - cancelled; total reads=1\nlearn> cancelled | reads=1 requests=1 history=0\nlearn> (3, 1, 1, 'execute', 'read-1-1', 'read')\nlearn> "
+    }
+  ]
+}

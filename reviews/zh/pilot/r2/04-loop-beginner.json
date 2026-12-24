@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_r2beg",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "04-loop": "代理盲读及离线临时副本实跑，非真人。未联网。p54–73 重点读循环、退出与重建。start 检查 Ready，end test 通过，换标记和错号实跑。未从空白重写，AA/AB 使用章测。最有用是换短语，优先拆解签名。"
+  },
+  "figures": [
+    "图4.1 缩图 p56 四条含同号工具回单",
+    "图4.2 缩图 p60 零余量不再请求",
+    "图4.3 缩图 p65 AA 停，AB 继续或耗尽",
+    "图4.4 缩图 p71 能读出预算与读取证据"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p59–60 一轮可有多次读取，零预算实测 budget、0。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "p62 首次遇 zip 配 tuple 生成式，难从基础列表推到签名。建议并列普通循环，复验写出双调用签名。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p67 改 Snowfall，回单与 answer 同步，读一次。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p56、60、65、71 缩图能区分直接回答与缺号都零读的两个原因。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p65–67 章测区分重复与变化，拒发实测 withheld、1。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p72–73 五题全对，错号实测 Missing matching receipt。二选一易猜，建议要求写返回三元组，复验零预算。"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p71 退出行没列拒发和坏编号，需翻页，建议补两项，复验遮正文解释 withheld。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p54–56 延续第三章编号，能将请求和回单一起带入次轮。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p67 问题里不写短语，让我想试新标记。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p73 自造 z 号回单，脚本立即拒绝，没重发。"
+    }
+  }
+}

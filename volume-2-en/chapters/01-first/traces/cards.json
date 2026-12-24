@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "lesson": "01-first",
+  "recordedAt": "2026-12-23T02:52:32.062926+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "try",
+    "--finish",
+    "Web:T5"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch01/start/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Open the chapter exercises.\nBook: Chapter 1, section 1.2\nRun: python lab.py check-start\n\"\"\"\nimport sys\nimport tempfile\nimport unittest\nfrom pathlib import Path\n\nfrom views import preview\nfrom workshop import Session, prepare\n\nROOT = Path(__file__).resolve().parent\nBINDING = ROOT / \".binding\"\n\n\ndef main(args: list[str]) -> None:\n    from training import dispatch\n    if dispatch(ROOT, args):\n        return\n    if args == [\"check-start\"]:\n        print(f\"Python {sys.version.split()[0]} | {ROOT}\")\n        print(\"Target:\", BINDING.read_text() if BINDING.exists() else \"not prepared\")\n    elif args in ([\"prepare\", \"search\"], [\"prepare\", \"independent\"]):\n        print(prepare(BINDING, args[1]))\n    elif args == [\"try\", \"--finish\", \"Web:T5\"]:\n        preview(True)\n    elif args and args[0] == \"demo\":\n        section = args[1] if len(args) > 1 else input(\"Section [1.2/1.3/1.4/1.5]: \").strip() or \"1.2\"\n        if section not in {\"1.2\", \"1.3\", \"1.4\", \"1.5\"}:\n            raise SystemExit(\"Unknown section\")\n        if section in {\"1.2\", \"1.3\"}:\n            preview(section == \"1.3\")\n            return\n        with tempfile.TemporaryDirectory() as folder:\n            target = prepare(Path(folder) / \"binding\", \"search\", Path(folder))\n            session = Session(target)\n            for command in (\"/status\", \"/diff\", \"/approve\", \"/verify\", \"/approve-tests\"):\n                print(command, session.run(command), sep=\"\\n\")\n    elif args and args[0] == \"test\":\n        section = args[1] if len(args) > 1 else input(\"Section [1.4/1.5/all]: \").strip() or \"all\"\n        names = {\"1.4\": \"test_lab.EntryTests\", \"1.5\": \"test_lab.ApprovalTests\", \"all\": \"test_lab\"}\n        if section not in names:\n            raise SystemExit(\"Unknown section\")\n        suite = unittest.defaultTestLoader.loadTestsFromName(names[section])\n        raise SystemExit(not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful())\n    else:\n        raise SystemExit(\"Choose check-start, demo, try, prepare or test\")\n\n\nif __name__ == \"__main__\":\n    main(sys.argv[1:])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "mode=script target=<temp>/edualc-board-h8xqhmrc\nbefore Web today: T5 Export report, T8 Login button\nbefore Web ready: T5 Export report\nbefore API today: T8 Login token\nbefore API ready: T8 Login token\nafter Web today: T8 Login button\nafter Web ready: T8 Login button\nafter API today: T8 Login token\nafter API ready: T8 Login token\n<temp>/edualc-board-h8xqhmrc/Web-board.html\n"
+    }
+  ]
+}

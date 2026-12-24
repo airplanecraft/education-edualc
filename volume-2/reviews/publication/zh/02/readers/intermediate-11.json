@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p180–196 中级代理逐页浏览，实跑start check-start。181实跑init获三树，13联验见两阶段恢复。最有用的是190单名额竞争。变式推演，两个任务都需改core先串行。优先改善 p187管道异常时难推演，补早退说明并模拟只回一份。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p182/186/193 图11.1起依次缩读可辨 父批写、请求配对、已写只测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p182子只交候选"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p185先定任务再收管道"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p181实跑init获三树，13联验见两阶段恢复。手动恢复需翻193查任务日志，给独做题加日志路径并调换先写者"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p182/186/193 图11.1起依次缩读可辨 父批写、请求配对、已写只测"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p190单名额竞争"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p196互换先写者判断待测方"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p195可按日志提交两分支"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p194留提交号供整合"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p191返修不碰另一树"
+    },
+    "transfer": {
+      "points": 4,
+      "evidence": "p180–196 换题判断，两个任务都需改core先串行。p187管道异常时难推演，补早退说明并模拟只回一份"
+    }
+  }
+}

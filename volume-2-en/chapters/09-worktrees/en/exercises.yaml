@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Build two worktrees, commit a view in each, and inspect the files changed by each commit.",
+      "done": "Each commit changes one assigned view and main still points to the starting commit.",
+      "solution": "solutions/ch09_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Leave an unstaged file in one practice worktree. Determine which worktree you can remove.",
+      "done": "Identify the clean directory and the directory with changes, and preserve the uncommitted work.",
+      "solution": "solutions/ch09_ex2.py"
+    }
+  ]
+}

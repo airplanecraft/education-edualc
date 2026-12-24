@@ -1,0 +1,15 @@
+{
+  "title": "Stop before the second read",
+  "a0": "Start",
+  "b0": "Copy history",
+  "c0": "Add the question",
+  "a1": "Read",
+  "b1": "First execution",
+  "c1": "Count one read",
+  "a2": "Pending",
+  "b2": "Second request",
+  "c2": "File still closed",
+  "a3": "Cancel",
+  "b3": "Drop draft messages",
+  "c3": "Keep events and counts"
+}

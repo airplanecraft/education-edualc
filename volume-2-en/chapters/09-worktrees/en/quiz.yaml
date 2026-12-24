@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "Two worktrees show the same HEAD ID. What do they share?",
+      "options": [
+        "Their directory",
+        "Their current commit",
+        "Their staging area"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Two worktrees can start at one commit and then develop independently."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "Plain git diff is empty. Where can you see the line you staged?",
+      "options": [
+        "git branch",
+        "git log",
+        "git diff --cached"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The cached comparison shows what changed between the current commit and the staged selection."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "From main, which path creates cli as a sibling?",
+      "options": [
+        "../cli",
+        "./cli",
+        "main/cli"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Go up to the common parent before entering cli."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "The board passes the title check but drops a waiting pair. Which check catches it?",
+      "options": [
+        "Checking the commit ID",
+        "The board content check",
+        "Listing the worktrees"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The content check compares the ticket and prerequisite pairs for each project."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "The cli worktree has uncommitted files. What should you do before removal?",
+      "options": [
+        "Force the removal",
+        "Delete the branch",
+        "Inspect the changes"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The files may contain work that has yet to enter branch history."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "Which command checks out an existing cli branch again from main?",
+      "options": [
+        "git worktree add ../cli cli",
+        "git init cli",
+        "git add cli"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The last argument selects the existing branch for the new checkout."
+    }
+  ]
+}

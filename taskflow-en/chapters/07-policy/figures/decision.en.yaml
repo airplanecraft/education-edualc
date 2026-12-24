@@ -1,0 +1,11 @@
+{
+  "title": "How the policy decides",
+  "a0": "Unknown target",
+  "b0": "Deny",
+  "a1": "Listed target, read",
+  "b1": "Allow",
+  "a2": "Plan mode, update",
+  "b2": "Deny",
+  "a3": "Review mode, update",
+  "b3": "Ask"
+}

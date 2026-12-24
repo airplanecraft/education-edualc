@@ -1,0 +1,100 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "source-hit"
+      ],
+      "prompt": "What can you conclude when only the first hit is visible?",
+      "options": [
+        "There is exactly one hit.",
+        "Display order alone cannot identify the running file."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The limit controls how many hits appear. Follow the entry point to see which file it uses."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "entry-import"
+      ],
+      "prompt": "What does the dot in from . import search refer to?",
+      "options": [
+        "The current package",
+        "The current terminal directory"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Python resolves this relative import from the package containing the entry module."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "symlink"
+      ],
+      "prompt": "If legacy is a symbolic link, how far should the reader go?",
+      "options": [
+        "Read the text before deciding.",
+        "Stop at the directory itself."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The next component could already lie outside the exercise directory."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "symlink"
+      ],
+      "prompt": "Why check the root directory itself?",
+      "options": [
+        "The loop over the relative name skips the starting point.",
+        "To add one to each line number."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Check the starting point before joining the first component."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "source-hit"
+      ],
+      "prompt": "How many addresses does a line containing lower twice contribute?",
+      "options": [
+        "Two",
+        "One"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The reader checks each line once and saves its address once."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "entry-import"
+      ],
+      "prompt": "Two files have identical contents. What can confirm which one this call used?",
+      "options": [
+        "The first search hit",
+        "Print the module’s __file__ after the call."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The module object records where Python loaded it from."
+    }
+  ]
+}

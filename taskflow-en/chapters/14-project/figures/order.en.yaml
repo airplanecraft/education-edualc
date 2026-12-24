@@ -1,0 +1,15 @@
+{
+  "title": "Same head, new tail",
+  "a0": "Input A",
+  "b0": "T8 → T3",
+  "c0": "Both priority 2",
+  "a1": "Output A",
+  "b1": "T5 · T8 · T3",
+  "c1": "T5 has priority 1",
+  "a2": "Input B",
+  "b2": "T3 → T8",
+  "c2": "Swap tied tasks",
+  "a3": "Output B",
+  "b3": "T5 · T3 · T8",
+  "c3": "Compare every ID"
+}

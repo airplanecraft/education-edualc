@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "第4章 p60–77 中级代理，实跑范围为 独立补compact，重载W7后58字节保三行、57提示Pause，end PASS memory。其余以阅读推演。最有帮助的是挪走文件且不重启才看得见来源丢失。独立变式推演为将短标签替换成中文后按编码重算，字符数相同不能沿用预算。先改处与复验建议为换一条中文限制再验边界，保留原题供入门者。"
+  },
+  "figures": [
+    "第4章 p60–77 PDF 缩览。图4.1 p62动作与错误；图4.2 p65短标签；图4.3 p68来源版本；图4.4 p71排API；图4.5 p73跳旧卡均能缩读。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第4章 p60–77 字节预算只管压缩段，卡片另验来源。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第4章 p60–77 只读跳入不需旧会话，从长日志到持久卡再到忘记。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第4章 p60–77 独立补compact，重载W7后58字节保三行、57提示Pause，end PASS memory。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第4章 p60–77 62动作与错误、65短标签、68来源版本、71排API、73跳旧卡均能缩读。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第4章 p60–77 挪走文件且不重启才看得见来源丢失。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第4章 p60–77 4.1预算在p66已经给出，4.2点名A2才需主动选择。扣分处及复验建议见本章记录。换一条中文限制再验边界，保留原题供入门者。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第4章 p60–77 context、trace、list能分辨三类证据。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第4章 p60–77 偏好回答什么，技能接上怎么做。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "第4章 p60–77 会略过“请在纸上分别量长度”。扣分处及复验建议见本章记录。换一条中文限制再验边界，保留原题供入门者。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第4章 p60–77 将短标签替换成中文后按编码重算，字符数相同不能沿用预算。"
+    }
+  }
+}

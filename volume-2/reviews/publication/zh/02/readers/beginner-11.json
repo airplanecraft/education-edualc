@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p180–196。先单任务再管道并发最后恢复。推演 cli 已写只请测，board 另请写。交接纸保留，下一章另建故障树。MINOR p186 “选中一个 → 核对请求号”。未画另一项仍待批，补旁支再交换返回顺序复问。"
+  },
+  "figures": [
+    "图11.1 p182 父批",
+    "图11.2 p186 两路等待",
+    "图11.3 p193 三种处置"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第11章 p180–196。子代理接任务交草稿，任务单固定角色与基线，预算预留先扣可用名额。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第11章 p180–196。先单任务再管道并发最后恢复。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第11章 p180–196。推演 cli 已写只请测，board 另请写。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第11章 p180–196。182 父批，186 两路等待，193 三种处置。p186 “选中一个 → 核对请求号”。未画另一项仍待批，补旁支再交换返回顺序复问。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第11章 p180–196。修改草稿不改已交候选。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第11章 p180–196。练11.2 看现场再选审批。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第11章 p180–196。能列两项各自缺证据。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第11章 p180–196。交接纸保留，下一章另建故障树。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第11章 p180–196。先返回就先获批吗。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第11章 p180–196。共享函数要先稳定约定。"
+    }
+  }
+}

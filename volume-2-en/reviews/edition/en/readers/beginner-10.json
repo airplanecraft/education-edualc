@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "p155–171 初学者代理，未注明实跑处为推演。快照关联路径与 Git 状态，刷新序号按启动发放，实例是一次可观察的路径生命周期。72、62，窄窗用 /worktrees，失败不会删历史。实跑起了三棵树，未实测 curses。实建同提交三树。MINOR p159 “Left: conversation” 图却是上下排列，改左右实景再找光标。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p156 图10.1 缩页可辨 路径关联",
+    "p159 图10.2 缩页可辨 草稿光标",
+    "p162 图10.3 缩页可辨 丢晚到",
+    "p166 图10.4 缩页可辨 同路径新实例"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p155–171 失败和空结果不同。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p155–171 屏幕测试延后至10.3需回翻，建议附测试指针再试。p159 “Left: conversation” 图却是上下排列，改左右实景再找光标。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p155–171 实建同提交三树。p159 “Left: conversation” 图却是上下排列，改左右实景再找光标。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p155–171 p156 图10.1 缩页可辨 路径关联、p159 图10.2 缩页可辨 草稿光标、p162 图10.3 缩页可辨 丢晚到、p166 图10.4 缩页可辨 同路径新实例。p159 “Left: conversation” 图却是上下排列，改左右实景再找光标。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p155–171 7失败后6迟到。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p155–171 72和96可独算。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p155–171 能交接脏树与草稿。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p155–171 实例延伸到派单。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p155–171 同路径能否冒用旧审批。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p155–171 离线重建无法断定。"
+    }
+  }
+}

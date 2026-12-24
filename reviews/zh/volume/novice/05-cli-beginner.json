@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "volume_novice",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "05-cli": "p86–105 第一次得回翻命令才能准确停在请求之后。上轮离线实跑 invalid两回单，reads=1。复核上轮盲答 BBABAB，6/6。练习推演 第二次执行前停止另问,invalid只计第一次。缺完整手写与现场验证。"
+  },
+  "figures": [
+    "p88 图5.1 缩读可辨，请求执行回单",
+    "p91 图5.2 缩读可辨，外层等输入",
+    "p95 图5.3 缩读可辨，第二次执行前停",
+    "p103 图5.4 缩读可辨，next推进"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p86–105 回单含错误,调用号配对,保留实际计数,next触发,切换清空,停也留事件"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p95–98 单步要回翻命令。建议在请求框旁添停步命令，复验时停在第二次执行以前。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p86–105 invalid两回单，reads=1。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p88 图5.1 缩读可辨，请求执行回单；p91 图5.2 缩读可辨，外层等输入；p95 图5.3 缩读可辨，第二次执行前停；p103 图5.4 缩读可辨，next推进"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p86–105 第一次得回翻命令才能准确停在请求之后，停也留事件"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p104–105 第二次执行前停止另问,invalid只计第一次。选择题单看选项可排除部分干扰项，容易高估掌握程度。建议先遮选项并写反例，复验时换一组输入再判。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p103 图5.4 缩读可辨，next推进，能据此复述。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p86–105 p88 图5.1 缩读可辨，请求执行回单，可从对应副本进入。p95–98 单步要回翻命令。建议在请求框旁添停步命令，复验时停在第二次执行以前。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p86–105 第一次得回翻命令才能准确停在请求之后"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p104–105 换条件推演 第二次执行前停止另问,invalid只计第一次，依据 回单含错误,调用号配对,保留实际计数,next触发,切换清空,停也留事件"
+    }
+  }
+}

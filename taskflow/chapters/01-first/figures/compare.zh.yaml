@@ -1,0 +1,8 @@
+{
+  "code0": "T1  Login timeout    done",
+  "note0": "标题符合，状态排除。",
+  "code1": "T2  Login button     open",
+  "note1": "标题和状态都符合，留下 T2。",
+  "code2": "T3  Export report    open",
+  "note2": "标题不含 login，排除。"
+}

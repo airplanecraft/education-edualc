@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p172–189 初学者代理，未注明实跑处为推演。子代理交候选，任务卡绑定起点、目标和检查，预留占住共享额度。谁先写完谁只需测试，另一方先写。实跑 start 目录检查。启动定位及末章双任务演练。MINOR p177 “Register only cli” 与 --draft 混用，宜说明默认也取草稿，再测带注释版本。自测 6/6，逐题见 beginner-trial.md。 p179–180 根据双行示意独立在临时 start 实现 collect，test all 返回 PASS queue，两进程号不同。11.6 依据移至 p186。"
+  },
+  "figures": [
+    "p175 图11.1 缩页可辨 父写子提",
+    "p178 图11.2 缩页可辨 双方待批",
+    "p186 图11.3 缩页可辨 写后测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p172–189 角色区别于进程号。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p179–180 圈出先到的 board 读端，先 recv 再 join，只剩 cli。能把进程配对与候选归属分别写进函数。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p180 自写 collect 实跑 PASS queue。p177 “Register only cli” 与 --draft 混用，未明说默认读取草稿，宜补一句后用带注释版本核对。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p175、178、186 责任与恢复路径清楚。图11.2 两个框只有角色，未展示各自的 ID，宜标两例再反序审批。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p172–189 额度未知要冻结。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p189 两个恢复题只换角色，第二题可加入目标被改，验能否选择停止。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p172–189 交换先写方可独判。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p172–189 下一章另建分支有声明。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p172–189 最后额度谁能用。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p172–189 board先写只余测试。"
+    }
+  }
+}

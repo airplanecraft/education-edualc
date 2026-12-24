@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "p163–179 中级代理逐页浏览，实跑start check-start。172失败七后舍弃六可手算。最有用的是176同提交换实例仍失效。变式推演，断线间重建不能断言仍是原树。优先改善 p167竖排难预见左右布局，改并列框后用72列重画。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p164/167/170/174 图10.1起依次缩读可辨 逐树查、ac光标、丢1、重建换号"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p175采样间隙不可知"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p165先读机器格式再渲染"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p172失败七后舍弃六可手算。未亲验curses，缩屏步骤须翻168找备用命令，图加/worktrees并缩窄核验"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p164/167/170/174 图10.1起依次缩读可辨 逐树查、ac光标、丢1、重建换号。p167竖排难预见左右布局，改并列框后用72列重画"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p176同提交换实例仍失效"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p179失败不能制造移除事件"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p177可从历史辨认重建"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p178从位置接任务身份"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p170乱序返回"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p163–179 换题判断，断线间重建不能断言仍是原树"
+    }
+  }
+}

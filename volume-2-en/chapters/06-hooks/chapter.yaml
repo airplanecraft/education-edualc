@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "Hooks，让检查随工具调用自动运行",
+    "en": "Run checks before and after a tool call"
+  },
+  "code": "ch06",
+  "requires": [
+    "02-config"
+  ],
+  "introduces": [
+    "tool-hook",
+    "check-report"
+  ]
+}

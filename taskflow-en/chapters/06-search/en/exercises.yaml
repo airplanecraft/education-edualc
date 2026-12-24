@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Create a sample directory containing search.py and notes.txt. Write one line containing lower in each. Use sample as the root and register only these two names. List both hits and explain what evidence of execution you still need.",
+      "done": "Both relative paths have line numbers. The extension alone cannot identify the entry point.",
+      "solution": "solutions/ch06_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "In a practice copy, give the legacy example exactly the same contents as the running file. Swap the candidate order and choose using the path of the module actually called.",
+      "done": "Both orders identify the file Python loaded.",
+      "solution": "solutions/ch06_ex2.py"
+    }
+  ]
+}

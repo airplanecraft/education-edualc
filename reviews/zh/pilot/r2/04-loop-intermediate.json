@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_r2int",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "04-loop": "p54–73。实跑带模拟文件的循环、错号与拒发，未从空白重写两模块。最有帮助的是 A/A 与 A/B，优先在速查卡补充退出原因。代理独立试读，非真人。盲答见 intermediate.md，核对 p74–75 全对。OFFLINE=1，逐章 start 验入口、end 验测试与变体，未逐行重抄全章、未联网或试装。"
+  },
+  "figures": [
+    "p56 图4.1 追加助手和同号回单",
+    "p60 图4.2 轮数耗尽仍可执行本轮读取",
+    "p65 图4.3 重复、变化和两种零读取可区分",
+    "p71 图4.4 四行定位请求、回单、退出、证据"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p59–63 能独立区分模型轮次和成功读取数，拒绝发送仍读取一次"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p62 签名同时用 tuple、zip、生成式，读者需回看 p65–66 推导。加一组双调用配对展开，复验第二项改变时的签名"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p63–69 实跑单标记 blue-cat、双标记依据不足及坏编号 Missing matching receipt，可区分读取与提取失败"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p56/60/65/71 缩页箭头清楚，可沿预算图判断不允许第三问，按对照图辨 AA 与 AB"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p65–67 实得 no-progress 与 budget，均两读，拒发返回 withheld 一读"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p70/73 已明示两组预期，单报标签也能猜中。要求提交三轮变体的事件记录，再查实际读取数"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p71 退出行未覆盖拒发和无读取直答，需回翻 p67。添两种状态和次数，遮正文复验"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p54–58 从 start 直接重放探针得到当前文件和同号回单，能重建四条历史"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p67 换隐藏短语后两处必须一起变，促使我再试重复注释"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p65–66 自拟 A/B/A 三轮，签名集合跨轮保留，实测第三次 no-progress，读取三次"
+    }
+  }
+}

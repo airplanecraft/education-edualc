@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "p42–59 中级代理逐页浏览，实跑start check-start。57双会话须带会话号查W1。最有用的是52末尾便签构成第三态。变式推演，拒绝后即使仍是原卡也不重提。优先改善 p49图省拒绝优先，容易误批，加前置条件并用56拒绝题验。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p43/49/53/56 图3.1起依次缩读可辨 W1缺测试、三态、共用卡、拒绝清零"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p52历史次数与当前内容分开"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p46按字节续读先于恢复"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p57双会话须带会话号查W1。双W1容易串会话，给交接条加会话全号，交换编号重查"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p43/49/53/56 图3.1起依次缩读可辨 W1缺测试、三态、共用卡、拒绝清零。p49图省拒绝优先，容易误批，加前置条件并用56拒绝题验"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p52末尾便签构成第三态"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p59只续读两行即可关闭待批"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p57能交编号和缺失证据"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p58增长日志引出上下文"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p47残行应从头重读"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p42–59 换题判断，拒绝后即使仍是原卡也不重提"
+    }
+  }
+}

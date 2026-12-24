@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_final_b",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "02-chat": "代理初学者，按顺序读盲稿，核对74–75页全对。Python 3.12.12临时副本离线实操，未测联网、其他平台或真人体验。借用end对应模块验证关键操作，未逐行手敲全章。20–35页。首次成功是看到回放的首问。首次回翻为30页找首问逐字输入。盲答 ABACAB。最有帮助的是32页文件名不同、消息相同，能排除请求提供了路径。优先改进见27页strip和isinstance一起出现，要靠下文猜各自用途。补空白输入的两个中间值，复验能预测空格结果。"
+  },
+  "figures": [
+    "PDF缩图第23 图2.1 role对应发言人",
+    "PDF缩图第25 图2.2 网关转交并返回",
+    "PDF缩图第30 图2.3 第二次增加两条",
+    "PDF缩图第33 图2.4 test验证交接"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "23页，能把身份标签与读取权限分开。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "27页strip和isinstance一起出现，要靠下文猜各自用途。补空白输入的两个中间值，复验能预测空格结果。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "24、28–31页inspect自选票成功，回放Input为28、177。首问要回翻找原文，建议30页附28页定位并复试双问。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "30页缩图可从右侧虚框独立读出首答、追问及先后。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "32页文件名不同、消息相同，能排除请求提供了路径。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "35页实测改首问立即失配，改追问首答后失配，错误字典按message诊断。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "33页用卡选inspect查组装、test查真实首答交接，后者PASS。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "20、32页从票号省略到文件名缺席，能解释下一章要补的动作。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "20页“那按数字比呢”让我想找票号怎么跟过去。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "35页自选A8/A62和“这两张?”，inspect仍见号码，不能用旧录制取新答。"
+    }
+  }
+}

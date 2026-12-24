@@ -1,0 +1,137 @@
+{
+  "01-first": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "02-chat": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      98
+    ],
+    "average": 97.5
+  },
+  "03-tools": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      96,
+      99
+    ],
+    "average": 97.5
+  },
+  "04-loop": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "05-cli": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      99
+    ],
+    "average": 98
+  },
+  "06-search": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      99
+    ],
+    "average": 98
+  },
+  "07-policy": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      99
+    ],
+    "average": 98
+  },
+  "08-edit": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      99
+    ],
+    "average": 98
+  },
+  "09-tests": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      96,
+      99
+    ],
+    "average": 97.5
+  },
+  "10-rules": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      99
+    ],
+    "average": 98
+  },
+  "11-context": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      96,
+      99
+    ],
+    "average": 97.5
+  },
+  "12-adapters": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      96,
+      98
+    ],
+    "average": 97
+  },
+  "13-install": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      99,
+      99
+    ],
+    "average": 99
+  },
+  "14-project": {
+    "stage": "chapter",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "book": {
+    "stage": "book",
+    "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+    "totals": [
+      97,
+      98
+    ],
+    "average": 97.5
+  }
+}

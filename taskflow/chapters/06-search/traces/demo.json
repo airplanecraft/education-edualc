@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "lesson": "06-search",
+  "recordedAt": "2026-12-22T11:34:11.446676+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-c",
+    "from taskflow.main import demo; demo()"
+  ],
+  "env": {},
+  "entry": "ch06/end/taskflow/main.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "called | taskflow/search.py\nmatches | T1, T2\n"
+    }
+  ]
+}

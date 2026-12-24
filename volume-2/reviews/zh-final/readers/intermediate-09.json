@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "第9章 p146–162 中级代理，实跑范围为 start 独立实现target后 PASS assigned paths and rejected edits，end同过。其余以阅读推演。最有帮助的是两句分次暂存能指出提交实际包含哪句。独立变式推演为新增未跟踪文件即使diff空仍保留工作树先查状态。先改处与复验建议为图9.2加粗分叉，9.4加入仅验页头的干扰项，拿只有等待项的项目复测。"
+  },
+  "figures": [
+    "第9章 p146–162 PDF 缩览。图9.1 p149同基线；图9.2 p152同名文件；图9.3 p155只cli脏；图9.4 p159移除后查提交，152树枝较细。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第9章 p146–162 提交、索引、工作区可分别观察。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第9章 p146–162 从空仓库练提交再独立起双树，跳读无需自建包。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第9章 p146–162 start 独立实现target后 PASS assigned paths and rejected edits，end同过。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第9章 p146–162 149同基线、152同名文件、155只cli脏、159移除后查提交，152树枝较细。扣分处及复验建议见本章记录。图9.2加粗分叉，9.4加入仅验页头的干扰项，拿只有等待项的项目复测。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第9章 p146–162 两句分次暂存能指出提交实际包含哪句。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第9章 p146–162 建树交两笔提交可验，9.4备选项易排。扣分处及复验建议见本章记录。图9.2加粗分叉，9.4加入仅验页头的干扰项，拿只有等待项的项目复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第9章 p146–162 看交付路径再收树，能分清保留项。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第9章 p146–162 下一章把三次手查变侧栏。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "第9章 p146–162 熟悉Git时会略过README暂存演示。扣分处及复验建议见本章记录。图9.2加粗分叉，9.4加入仅验页头的干扰项，拿只有等待项的项目复测。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第9章 p146–162 新增未跟踪文件即使diff空仍保留工作树先查状态。"
+    }
+  }
+}

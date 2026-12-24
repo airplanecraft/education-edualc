@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "13-package": "p208–224 跨目录易混，给 cwd 对照再复装。缺 ch02 后补齐 mine-ujk55cdh 安装 acceptance 成功。副本只改 entry.py 实际仅它不匹配。14 继续选同一构建。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "209/211/212/216/220 图13.1–5 模块、构建器、隔离导入、拒绝和四件套可辨，缺示例目录，补路径复核"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p208–224 保存模块、wheel 和导入来源可验。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p208–224 跨目录易混，给 cwd 对照再复装。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p208–224 缺 ch02 后补齐 mine-ujk55cdh 安装 acceptance 成功。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p208–224 209/211/212/216/220 图13.1–5 模块、构建器、隔离导入、拒绝和四件套可辨，缺示例目录，补路径复核。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p208–224 历史结果不算新执行。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p208–224 摘要原件 [] 副本 entry.py，另环境 -I 查包。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p208–224 交接可从四件套重做。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p208–224 14 继续选同一构建。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p208–224 安装到底载入谁有价值。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p208–224 副本只改 entry.py 实际仅它不匹配。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "a": "Parent starts checker",
+  "b": "Wait up to three seconds",
+  "c": "Exit first: inspect code",
+  "d": "Deadline first: kill and reap"
+}

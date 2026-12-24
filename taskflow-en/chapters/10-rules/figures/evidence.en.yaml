@@ -1,0 +1,15 @@
+{
+  "title": "What survives a clear?",
+  "a0": "Ask",
+  "b0": "Save Q1",
+  "c0": "Event 1: [Q1]",
+  "a1": "Clear",
+  "b1": "Empty history",
+  "c1": "Event 1 stays",
+  "a2": "Ask again",
+  "b2": "Save Q2",
+  "c2": "Event 2: [Q2]",
+  "a3": "Inspect",
+  "b3": "Open 1 and 2",
+  "c3": "One user each"
+}

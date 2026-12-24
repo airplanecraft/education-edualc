@@ -1,0 +1,15 @@
+{
+  "title": {
+    "zh": "工作树侧栏，怎样拦住发往旧目录的修改？",
+    "en": "A worktree sidebar that catches requests for an old directory"
+  },
+  "code": "ch10",
+  "requires": [],
+  "introduces": [
+    "tree-snapshot",
+    "refresh-sequence",
+    "tree-instance"
+  ],
+  "requiresNoteZh": "第 9 章的工作树、测试和提交。",
+  "requiresNote": "Chapter 9 on worktrees, tests and commits."
+}

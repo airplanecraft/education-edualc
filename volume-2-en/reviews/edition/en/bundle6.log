@@ -1,0 +1,13 @@
+HEAD is now at d0de976 Separate the model request lesson from the integration runner
+Switched to a new branch 'my-edualc'
+d0de97601b721b68cfa4152a72e5d67bcbef6eee
+..................................                                       [100%]
+34 passed in 13.56s
+Python 3.12.12 | /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/tmp.DhVw6B0SWC/books-edualc-2/ch01/start
+Target: not prepared
+mode=script target=/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/edualc-board-j36v6d18
+before Web today: T5 Export report, T8 Login button
+before Web ready: T5 Export report
+before API today: T8 Login token
+before API ready: T8 Login token
+/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/edualc-board-j36v6d18/Web-board.html

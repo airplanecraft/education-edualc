@@ -1,0 +1,15 @@
+{
+  "title": "Who runs the checks?",
+  "a0": "Parent",
+  "b0": "Arguments",
+  "c0": "Child",
+  "a1": "Review",
+  "b1": "Approve",
+  "c1": "Read tests",
+  "a2": "Wait",
+  "b2": "Set limits",
+  "c2": "Report",
+  "a3": "Check IDs",
+  "b3": "Check version",
+  "c3": "Decide"
+}

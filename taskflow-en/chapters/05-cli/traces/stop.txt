@@ -1,0 +1,12 @@
+Learning terminal. Type /help.
+learn> Step mode.
+learn> Paused before model request.
+learn> 1 1 1 model - script
+learn> 2 1 1 request read-1-1 tool proposed
+learn> 3 1 1 execute read-1-1 read
+learn> 4 1 1 return read-1-1 receipt
+learn> 5 1 1 request read-1-2 tool proposed
+learn> 6 1 1 stop - cancelled; total reads=1
+learn> cancelled | reads=1 requests=1 history=0
+learn> (3, 1, 1, 'execute', 'read-1-1', 'read')
+learn> 

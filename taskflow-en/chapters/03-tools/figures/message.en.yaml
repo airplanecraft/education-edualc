@@ -1,0 +1,13 @@
+{
+  "title": "Inspect the assistant message",
+  "a": "Check tool_calls",
+  "b": "Any requests?",
+  "c": "Request present",
+  "d": "Read call fields",
+  "e": "No requests",
+  "f": "Check content",
+  "g": "Blank or absent",
+  "h": "Report error",
+  "i": "Text present",
+  "j": "Display in chat"
+}

@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "05-cli": "p81–101 中级代理阅读。实测沿用上轮，终版复核页面和题解。p84 先看 invalid 再试 p93 暂停。推演在 read-1-2 请求后停只读一次；invalid 第二回执无读取。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是执行与回执隔一个暂停点。优先改进 p100 只有两选的计数题可猜；要求写事件号和累计数，复验三次与四次推进"
+  },
+  "figures": [
+    "图5.1–4，页 83, 87, 91, 99，缩小后标签和方向可辨。p83 可沿 read-1-1 找到执行事件 3，p91 第二次尚未读，可舍弃草稿"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p81–101 取消会留已执行记录"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p84 先看 invalid 再试 p93 暂停"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p81–101 推演在 read-1-2 请求后停只读一次；invalid 第二回执无读取。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图5.1–4，页 83, 87, 91, 99，缩小后标签和方向可辨。p83 可沿 read-1-1 找到执行事件 3，p91 第二次尚未读，可舍弃草稿"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p81–101 执行与回执隔一个暂停点"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p100 只有两选的计数题可猜；要求写事件号和累计数，复验三次与四次推进"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p99 依据末图可重新判断，取消会留已执行记录"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p81–101 p96 清历史后便于重新追查文件"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p81–101 值得继续追查，执行与回执隔一个暂停点"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p81–101 推演在 read-1-2 请求后停只读一次；invalid 第二回执无读取。"
+    }
+  }
+}

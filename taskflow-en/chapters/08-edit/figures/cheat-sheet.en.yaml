@@ -1,0 +1,12 @@
+{
+  "title": "Registration and approval",
+  "a0": "Location",
+  "b0": "work/report.py",
+  "c0": "You choose the file",
+  "a1": "Permission",
+  "b1": "Allow update proposals",
+  "c1": "File stays unchanged",
+  "a2": "Approval",
+  "b2": "Review this diff",
+  "c2": "Write this change"
+}

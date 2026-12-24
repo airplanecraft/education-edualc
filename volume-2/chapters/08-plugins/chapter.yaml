@@ -1,0 +1,13 @@
+{
+  "title": {
+    "zh": "把技能、Hooks 和 MCP 装成一个插件"
+  },
+  "code": "ch08",
+  "requires": [],
+  "introduces": [
+    "plugin",
+    "plugin-manifest",
+    "activation-transaction"
+  ],
+  "requiresNoteZh": "第 7 章的本地服务和第 5、6 章的技能、钩子。"
+}

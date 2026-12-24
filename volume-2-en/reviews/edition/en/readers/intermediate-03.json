@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "p41–58 先写 JSONL 后按行末字节偏移读。实见 request a new test 和 no pending request。第三种内容即使曾批准也停。日志转请求引向压缩。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "42/47/51/54 图3.1–4 Test? 和三路可辨，共享卡纵排易误会复制，加汇合箭头数文件"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "p41–58 按动作恢复，next 无提案会怎样不清楚，注明前提再试空日志。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p41–58 先写 JSONL 后按行末字节偏移读。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p41–58 实见 request a new test 和 no pending request。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p41–58 42/47/51/54 图3.1–4 Test? 和三路可辨，共享卡纵排易误会复制，加汇合箭头数文件。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p41–58 断尾与中间坏行不同。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p41–58 拒绝后待办归零，第二题缺待办表，补前后计数再比。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p41–58 三列交接能决定重写与否。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p41–58 日志转请求引向压缩。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p41–58 有写无记录的窗口值得查。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p41–58 第三种内容即使曾批准也停。"
+    }
+  }
+}

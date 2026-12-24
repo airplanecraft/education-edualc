@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "03-tools": "p41–60 中级代理阅读。实测沿用上轮，终版复核页面和题解。p45 登记后 p48 检查错误和空选项，再到 p52 先校验整批再执行。推演 rules 登记后按 A/B 索引重排 B/A，空对象保留原 ID 且无读取。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是两次同名读取以 ID 对应。优先改进 p59–60 重复 ID 与缺失 ID 可套同一个答案；增加一组合法 ID 坏参数，检查是否仍能配回执"
+  },
+  "figures": [
+    "图3.1–3，页 44, 47, 58，缩小后标签和方向可辨。p47 有调用就绕开空文本分支"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p41–60 声明只告诉模型可请求什么"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p45 登记后 p48 检查错误和空选项，再到 p52 先校验整批再执行"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p41–60 推演 rules 登记后按 A/B 索引重排 B/A，空对象保留原 ID 且无读取。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图3.1–3，页 44, 47, 58，缩小后标签和方向可辨。p47 有调用就绕开空文本分支"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p41–60 两次同名读取以 ID 对应"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p59–60 重复 ID 与缺失 ID 可套同一个答案；增加一组合法 ID 坏参数，检查是否仍能配回执"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p58 依据末图可重新判断，声明只告诉模型可请求什么"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p41–60 p59 提醒保留下一章的新标记和回调"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p41–60 值得继续追查，两次同名读取以 ID 对应"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p41–60 推演 rules 登记后按 A/B 索引重排 B/A，空对象保留原 ID 且无读取。"
+    }
+  }
+}

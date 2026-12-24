@@ -1,0 +1,6 @@
+{
+  "a": "Main directory",
+  "b": "Read worktree path",
+  "c": "Query status at path",
+  "d": "Combine path, HEAD, status"
+}

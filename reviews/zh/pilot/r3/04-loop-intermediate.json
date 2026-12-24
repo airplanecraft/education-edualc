@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_final_i",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "04-loop": "代理盲读 p3–5、54–73 ABAAB，从 probe 回单切入，实跑变值、拒发、错号。未从空文件重写两模块。 p74–75核对全对。Python3.12 离线临时副本，2–4章使用配套成品模块验证行为，未逐行录入、联网或真人试读。优先改第一处扣分项。"
+  },
+  "figures": [
+    "图4.1 缩至445像素高 p56 箭头明确，模型的请求应归 assistant",
+    "图4.2 缩至445像素高 p60 零剩余仍能执行",
+    "图4.3 缩至445像素高 p65 AA 与 AB 分支清晰",
+    "图4.4 缩至445像素高 p71 三列可辨但退出信息略少"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p59、67 两轮预算与成功读数可分离，拒发实测 withheld 仍读一次"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p54–58 起点已有探针，编号2427可核对，能推演 append 与 extend 的差别"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p66–69 test 两项 PASS，错号报 Missing matching receipt"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p56 初问框写模型提出读取，易将动作归入用户消息，建议移到 assistant 框，复验遮图复写四角色"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p64–66 独立替换读取值，AA 得 no-progress，AB 得 budget，均读两次"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p69–73 题前已给停止对照，容易照填，建议追加未示范的双标记，复验同时解释读数和回答"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p71 卡片难还原拒发与坏编号，建议加两种退出及读数，复验仅看卡分辨零与一"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p54、67 同号回单接到第二轮，换 orange-63 后回单与回答同步改变"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p67 最有帮助是问题里禁止泄露标记，必须检查证据"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p59、67 再添一个标记实得 Insufficient evidence. 仍读一次，说明 answer 状态本身不保证答案充分"
+    }
+  }
+}

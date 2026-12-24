@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "lesson": "06-search",
+  "recordedAt": "2026-12-22T11:34:11.469045+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-c",
+    "from pathlib import Path; from edualc.search import locate; locate(Path(\"taskflow\"), 1)"
+  ],
+  "env": {},
+  "entry": "ch06/end/edualc/search.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "search | lower\nhit | legacy/search.py:6\nhidden | 2\nselect | main.py:8 -> search.py\nread | search.py:8 | if query.lower() in task[\"title\"].lower():\nanswer | search.py\n"
+    }
+  ]
+}

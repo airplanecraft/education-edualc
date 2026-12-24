@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_final_b",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "01-first": "代理初学者，按顺序读盲稿，核对74–75页全对。Python 3.12.12临时副本离线实操，未测联网、其他平台或真人体验。7–19页。首次成功为第10页 Chapter 01 files present 和 Called A10。主线无需猜。未试新装解释器。盲答 BAACB。最有帮助的是13页反转顺序排除永远取首行，是最有用的对照。优先改进见13页两命令可辨，但箭头像自动串联。改并列框，遮正文复测能否单独挑出票号入口。"
+  },
+  "figures": [
+    "PDF缩图第8 图1.1 本机开文件",
+    "PDF缩图第13 图1.2 叫号入口查票",
+    "PDF缩图第16 图1.3 第二位分胜负",
+    "PDF缩图第17 图1.4 换票再查证"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "7–8页，能解释when提前提供了条件，工具才读原文。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "9–12页，先找lab.py再运行，能区分目录错和解释器错。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "10–14页，临时start调两个入口，调查只返回源码，交换成A3、A11仍叫A11。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "13页两命令可辨，但箭头像自动串联。改并列框，遮正文复测能否单独挑出票号入口。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "13页反转顺序排除永远取首行，是最有用的对照。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "19页实测A5/A6叫A5、A8/A62叫A62，能指出6小于8。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "17页按卡片重做换票、复现、调查。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "7、18页能把现场卡的问题带到第2章首问。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "13页“程序总叫文件里的第一张”让我想立刻交换。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "16页若按到达先后，需要时间记录才能重判A62。"
+    }
+  }
+}

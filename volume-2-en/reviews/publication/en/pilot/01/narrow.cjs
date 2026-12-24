@@ -1,0 +1,7 @@
+const cp=require('node:child_process'), fs=require('node:fs');
+const c=cp.spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless','--disable-background-networking','--no-first-run','--remote-debugging-pipe','--user-data-dir='+process.cwd()+'/tmp/profile'],{stdio:['ignore','ignore','ignore','pipe','pipe']})
+let i=0,s='',m=new Map(),sid;
+c.stdio[4].on('data',b=>{s+=b;while(s.includes('\0')){let j=s.indexOf('\0'), x=JSON.parse(s.slice(0,j));s=s.slice(j+1);m.get(x.id)?.(x.result)}})
+function call(method,params={}){return new Promise(r=>{m.set(++i,r);c.stdio[3].write(JSON.stringify({id:i,method,params,sessionId:sid})+'\0')})}
+;(async()=>{let {targetId}=await call('Target.createTarget',{url:'about:blank'});sid=(await call('Target.attachToTarget',{targetId,flatten:true})).sessionId; await call('Emulation.setDeviceMetricsOverride',{width:320,height:720,deviceScaleFactor:1,mobile:false});for(let file of fs.readdirSync('epub/OEBPS/text')){
+await call('Page.navigate',{url:'file://'+process.cwd()+'/epub/OEBPS/text/'+file});await new Promise(r=>setTimeout(r,220));let res=await call('Runtime.evaluate',{expression:'JSON.stringify([document.documentElement.scrollWidth,[...document.querySelectorAll("table,pre,.table,figure,code")].filter(e=>e.scrollWidth>e.clientWidth+3&&e.clientWidth).map(e=>[e.tagName,e.scrollWidth,e.clientWidth,e.innerText.slice(0,20)]),document.querySelectorAll("figure").length,document.querySelectorAll(".q").length])'});console.log(file,res.result.value)}await call('Browser.close')})()

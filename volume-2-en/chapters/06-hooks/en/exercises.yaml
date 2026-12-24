@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Submit a write with a blank project name, then submit it for the correct project. After the write, deliberately give the checker a wrong expectation, then repair the request.",
+      "done": "Show the original card, the write entry and both separately approved test results.",
+      "solution": "solutions/ch06_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Leave the card alone, change the rule number from one to two and verify the old report.",
+      "done": "Identify the file whose digest changed and explain why the report expired.",
+      "solution": "solutions/ch06_ex2.py"
+    }
+  ]
+}

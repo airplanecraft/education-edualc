@@ -1,0 +1,8 @@
+{
+  "code0": "T1  Login timeout    done",
+  "note0": "Title matches. Status excludes T1.",
+  "code1": "T2  Login button     open",
+  "note1": "Both checks pass. Keep T2.",
+  "code2": "T3  Export report    open",
+  "note2": "Title lacks login. Skip T3."
+}

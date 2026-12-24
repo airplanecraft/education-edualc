@@ -1,0 +1,15 @@
+{
+  "title": "Trace a decision",
+  "a0": "Read result",
+  "b0": "Test",
+  "c0": "Full output",
+  "a1": "Match file",
+  "b1": "Version",
+  "c1": "File under test",
+  "a2": "Find decision",
+  "b2": "Approval",
+  "c2": "Approved write",
+  "a3": "Read source",
+  "b3": "Proposal",
+  "c3": "Target and diff"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Follow the entry point",
+  "a0": "Entry",
+  "b0": "taskflow/main.py",
+  "c0": "Run demo",
+  "a1": "Import",
+  "b1": "from . import search",
+  "c1": "Dot means current package",
+  "a2": "Call",
+  "b2": "search.search(\u2026)",
+  "c2": "Module, then function",
+  "a3": "Check",
+  "b3": "search.__file__",
+  "c3": "Record the loaded path"
+}

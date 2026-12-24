@@ -1,0 +1,102 @@
+{
+  "turns": [
+    {
+      "request": {
+        "model": "deepseek-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Explain ticket ordering in plain English."
+          },
+          {
+            "role": "user",
+            "content": "Why does A10 come before A2 when the tickets are sorted as text?"
+          }
+        ],
+        "stream": false,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "response": {
+        "object": "chat.completion",
+        "created": 1797932605,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Because text sorting compares characters from left to right, not whole numbers.\n\nFor `\"A10\"` and `\"A2\"`:\n\n- First character: `A` vs `A` — tie.\n- Second character: `1` vs `2`.\n\nSince `\"1\"` comes before `\"2\"` in text order, `\"A10\"` is placed before `\"A2\"`.\n\nThe key point is that `\"10\"` is treated as the characters `\"1\"` then `\"0\"`, not as the number ten. So text sorting does not understand that 2 is less than 10."
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 28,
+          "completion_tokens": 133,
+          "total_tokens": 161,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 28
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "deepseek-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Explain ticket ordering in plain English."
+          },
+          {
+            "role": "user",
+            "content": "Why does A10 come before A2 when the tickets are sorted as text?"
+          },
+          {
+            "role": "assistant",
+            "content": "Because text sorting compares characters from left to right, not whole numbers.\n\nFor `\"A10\"` and `\"A2\"`:\n\n- First character: `A` vs `A` — tie.\n- Second character: `1` vs `2`.\n\nSince `\"1\"` comes before `\"2\"` in text order, `\"A10\"` is placed before `\"A2\"`.\n\nThe key point is that `\"10\"` is treated as the characters `\"1\"` then `\"0\"`, not as the number ten. So text sorting does not understand that 2 is less than 10."
+          },
+          {
+            "role": "user",
+            "content": "What if we compare the numbers on those same two tickets?"
+          }
+        ],
+        "stream": false,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "response": {
+        "object": "chat.completion",
+        "created": 1797932608,
+        "model": "deepseek-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "If we compare the **numbers** on those two tickets, then **2 comes before 10**, so the ticket with **2** would come first.\n\nIn other words:\n\n- **Text sort:** `\"A10\"` before `\"A2\"` (because `\"1\"` comes before `\"2\"`)\n- **Numeric sort:** `\"A2\"` before `\"A10\"` (because 2 < 10)\n\nThis is why tickets like `A2`, `A10`, etc. often need a “natural sort” that treats the numeric part as an actual number rather than as text characters."
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 131,
+          "total_tokens": 308,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 177
+        }
+      }
+    }
+  ]
+}

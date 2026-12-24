@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "08-plugins",
+  "recordedAt": "2026-12-23T03:24:57.418645+00:00",
+  "model": "none",
+  "framework": "MCP Python SDK",
+  "frameworkVersion": "2.3.0",
+  "command": [
+    "python",
+    "lab.py",
+    "test",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch08/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Exercise the bundled extension in a local project.\nBook: Chapter 8, section 8.3\nRun: python lab.py test all\n\"\"\"\nimport asyncio\nimport json\nimport shutil\nimport sys\nimport tempfile\nfrom pathlib import Path\n\nfrom edualc import plugin\nfrom edualc.client import validate\n\nROOT = Path(__file__).resolve().parent\n\ndef connect(path):\n    from mcp import Client, StdioServerParameters\n    return Client(StdioServerParameters(command=sys.executable, args=[str(path), \"team\"]))\n\n\nasync def run(commands=None):\n    root = ROOT if commands is None else Path(tempfile.mkdtemp())\n    target = root / \".installed\" / \"team-kit\"\n    source = ROOT / \"team-kit\"\n    registry = {\"skill:base\": \"original\"}\n    handle = None\n    try:\n        while True:\n            cmd = input(\"> \") if commands is None else next(commands, \"/quit\")\n            if cmd == \"/quit\":\n                break\n            if cmd == \"/status\":\n                print(plugin.__file__, source)\n            elif cmd == \"/plugins inspect\":\n                print(source, plugin.inspect(source))\n            elif cmd == \"/plugins install team-kit\":\n                plugin.install(source, target)\n                print(\"installed\")\n            elif cmd == \"/plugins enable team-kit\" and handle is None:\n                print(plugin.inspect(target))\n                if (input(\"Allow local service and hook? \") if commands is None else next(commands)) == \"yes\":\n                    try:\n                        handle = await plugin.enable(target, registry, connect)\n                    except Exception as error:\n                        if commands is not None:\n                            raise\n                        print(\"enable failed:\", type(error).__name__)\n                    else:\n                        assert registry[\"hook:require-title\"](\"\") is False\n                        assert registry[\"hook:require-title\"](\"Task\") is True\n                        assert registry[\"skill:review\"] == (source / \"review.md\").read_text()\n                        print(\"enabled\")\n            elif cmd == \"/plugins disable team-kit\" and handle:\n                await handle.aclose()\n                handle = None\n                assert registry == {\"skill:base\": \"original\"}\n            elif cmd == \"/plugins remove team-kit\" and handle is None:\n                shutil.rmtree(target)\n            elif cmd.startswith(\"/remember \"):\n                (root / \"memory.txt\").write_text(cmd[10:])\n            elif cmd == \"/memory\":\n                print((root / \"memory.txt\").read_text())\n            elif cmd in (\"/skills\", \"/mcp list\"):\n                prefix = \"skill:\" if cmd == \"/skills\" else \"tool:\"\n                print(sorted(k for k in registry if k.startswith(prefix)))\n            elif cmd == \"/probe\":\n                print(\"empty title accepted:\", registry[\"hook:require-title\"](\"\"))\n            elif cmd == \"/rules Docs\":\n                reply = await registry[\"tool:rules\"].call_tool(\"rules\", {\"project\": \"Docs\"})\n                conditions = validate(json.loads(reply.content[0].text), \"Docs\")\n                assert conditions == ()\n                print(\"Docs conditions:\", conditions)\n            else:\n                print(\"unavailable\")\n    finally:\n        if handle:\n            await handle.aclose()\n        if commands is not None:\n            shutil.rmtree(root)\n\n\nif __name__ == \"__main__\":\n    args = sys.argv[1:]\n    if args == [\"sandbox\", \"plugin\"]:\n        dest = Path(tempfile.mkdtemp()) / \"project\"\n        shutil.copytree(ROOT, dest, ignore=shutil.ignore_patterns(\"env\", \".venv\", \".installed\", \"__pycache__\", \"memory.txt\"))\n        print(dest)\n    elif args == [\"test\", \"all\"]:\n        asyncio.run(run(iter([\"/remember keep\", \"/plugins install team-kit\", \"/plugins enable team-kit\",\n                              \"yes\", \"/skills\", \"/mcp list\", \"/probe\", \"/rules Docs\",\n                              \"/plugins disable team-kit\", \"/plugins remove team-kit\", \"/memory\"])))\n    elif args == [\"check-start\"]:\n        print(plugin.inspect(ROOT / \"team-kit\"))\n    else:\n        asyncio.run(run())\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "installed\n{'name': 'team-kit', 'version': '1.0', 'skill': 'review.md', 'hook': 'require-title', 'service': 'server.py'}\nenabled\n['skill:base', 'skill:review']\n['tool:rules']\nempty title accepted: False\nDocs conditions: ()\nkeep\n"
+    }
+  ]
+}

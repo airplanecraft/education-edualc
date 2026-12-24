@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "model"
+      ],
+      "prompt": "模型只收到了故障描述，此刻能做什么？",
+      "options": [
+        "报告实际文件内容",
+        "建议读取相关文件",
+        "证明测试通过"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "文件内容要由工具读取，测试也要另行执行。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "tool"
+      ],
+      "prompt": "谁按已核对的路径打开 search.py？",
+      "options": [
+        "请求字典",
+        "经理",
+        "读取工具"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "字典描述请求，经理提出业务要求，读取工具才接触文件。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "agent-loop"
+      ],
+      "prompt": "读完文件，把什么送回下一轮？",
+      "options": [
+        "实际读到的内容",
+        "下一次写入的许可",
+        "工单的标准答案"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "读操作返回文件内容。写入需要审批，业务预期要从工单独立判断。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "approval"
+      ],
+      "prompt": "写入成功，尚未批准测试，能确认什么？",
+      "options": [
+        "所有测试已通过",
+        "所有匹配工单都已完成",
+        "从磁盘能看到改动"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "写文件和测试各自审批。写入也不会把工单改成完成。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "Web 的 T5 完成，哪张卡刚获得开工资格？",
+      "options": [
+        "API 的 Login token",
+        "Web 的 Login button",
+        "Web 的 Export report"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "只有按钮在等这项前置工作。令牌原先就能开工，报表已经完成。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "怎样查证拒绝之后文件仍是原样？",
+      "options": [
+        "在目标目录重读 search.py",
+        "数清单条数",
+        "重看旧看板"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "目标文件能显示筛选条件。相同条数可能含不同卡片，旧页面也不记录本次写入。"
+    }
+  ]
+}

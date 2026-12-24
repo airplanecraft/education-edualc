@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_int",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "01-first": "中级代理，非真人。OFFLINE=1 临时副本，已读成品代码，未试现场、安装及跨平台。核对正文关键操作段及全部教学图，未逐字校勘。起点检查和成品测试均经 Python 3.12 通过，预答见 intermediate.md。p7–19，按 p5 十分钟路线在 3.11.9 实换三组票，输出 A72、A32、A101。p74 对答 5/5。最有用的是先遮 Called。优先澄清图1.2两个入口的独立性。"
+  },
+  "figures": [
+    "p8 图1.1 许可后 LOCAL 读盘，箭头可辨",
+    "p13 图1.2 两命令能辨，向下箭头像依赖",
+    "p16 图1.3 1与2已分胜负",
+    "p17 图1.4 换票再看两类输出"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p8–9 可区分固定请求与本地读盘，换票不会改请求"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–10 先定位 lab.py 再看实际输入，按此前缀换章成功"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p10–13 据 Tickets 核实三组输入，Called 可直接验收"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p13 缩图仍清晰，向下箭头易让人多跑调查才能验证换票。改并列，再让读者只选复现命令"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p16 遮末位仍能判 A72 在 A8 前"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p19 两题重叠，可沿用第一题作为反例。第二题要求交换行序再验，排除总选首行"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p17 按卡能独立定位文件、调用与调查"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p8 录制路径到 p20 demo 可找到同一比较问题"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p13 首行假说让我愿意倒序检验"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p19 换成三位 A101 与 A99，首位1先于9，实测吻合"
+    }
+  }
+}

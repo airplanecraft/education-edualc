@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "lesson": "02-chat",
+  "recordedAt": "2026-12-22T11:12:02+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "model": "deepseek-flash",
+  "command": [
+    "python -m edualc.chat --replay"
+  ],
+  "entry": "ch02/end/edualc/chat.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Model: deepseek-flash\nInput: 89  Output: 29  Total: 118\nT2 (Login button) — it's open. T1 is done, so it belongs in your completed list, not your open list."
+    }
+  ]
+}

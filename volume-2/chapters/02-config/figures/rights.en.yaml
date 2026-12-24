@@ -1,0 +1,5 @@
+{
+  "a": "User read + project write = read",
+  "b": "User write + project read = read",
+  "c": "User write + project write = write"
+}

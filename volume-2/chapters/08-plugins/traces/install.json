@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "08-plugins",
+  "recordedAt": "2026-12-22T23:54:24.760349+00:00",
+  "model": "none",
+  "framework": "MCP Python SDK",
+  "frameworkVersion": "2.3.0",
+  "command": [
+    "python",
+    "lab.py",
+    "test",
+    "all"
+  ],
+  "env": {},
+  "entry": "ch08/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "installed\n{'name': 'team-kit', 'version': '1.0', 'skill': 'review.md', 'hook': 'require-title', 'service': 'server.py'}\nenabled\n['skill:base', 'skill:review']\n['tool:rules']\nempty title accepted: False\nDocs conditions: ()\nkeep\n"
+    }
+  ]
+}

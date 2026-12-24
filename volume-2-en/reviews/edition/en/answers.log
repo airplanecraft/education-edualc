@@ -1,0 +1,152 @@
+R4: open match. R7: done. X2: title does not match.
+/status
+mode=script target=<temp>/tmpwwi8s6rw/edualc-independent-3jcrw1ai
+/diff
+--- before/search.py
++++ after/search.py
+@@ -1,3 +1,3 @@
+ def search(tasks, query):
+     return [task["id"] for task in tasks
+-            if query.casefold() in task["title"].casefold()]
++            if task["status"] == "open" and query.casefold() in task["title"].casefold()]
+
+/reject
+Rejected
+/propose
+Proposed search.py repair
+/diff
+--- before/search.py
++++ after/search.py
+@@ -1,3 +1,3 @@
+ def search(tasks, query):
+     return [task["id"] for task in tasks
+-            if query.casefold() in task["title"].casefold()]
++            if task["status"] == "open" and query.casefold() in task["title"].casefold()]
+
+/approve
+Applied search.py (untested)
+/verify
+Requested test: python -I -B check.py
+/approve-tests
+PASS R4
+PASS solutions/ch01_ex1.py
+--- before/search.py
++++ after/search.py
+@@ -1,3 +1,3 @@
+ def search(tasks, query):
+     return [task["id"] for task in tasks
+-            if query.casefold() in task["title"].casefold()]
++            if task["status"] == "open" and query.casefold() in task["title"].casefold()]
+
+Expired write request
+Local edit preserved
+PASS solutions/ch01_ex2.py
+API project.toml user=read project=read effective=read
+PASS solutions/ch02_ex1.py
+API project.toml user=read project=write effective=read
+PASS solutions/ch02_ex2.py
+<temp>/tmpu6029q3y/1
+<temp>/tmpu6029q3y/2
+<temp>/tmpu6029q3y/3
+Inspect one directory. Choose 1, 2 or 3: request a new test recorded writes: 1
+PASS solutions/ch03_ex1.py
+no pending request
+PASS solutions/ch03_ex2.py
+58 ['Fix login display', 'Keep Web labels short', 'W7/A3: empty label']
+57 Pause: narrow the task
+PASS solutions/ch04_ex1.py
+Web> API> .practice/API.txt Return login codes 87c0bfddc75600fd562dcac3e4641085d8fc0586d93388e03be4ad047a46f6f3
+Save? yes/no: API> Web> .practice/Web.txt Use short login labels 1a6bf2c27138cda0c617e9cb45a37a97b4a1a634c9fc6293255148916bcebf50
+Save? yes/no: Web> Web> W7/A2: missing title
+Web> Web> Use short login labels <temp>/tmpr8bjpez4/.practice/Web.txt
+Web> Why W7/A2: missing title?
+Use short login labels [Web.txt]
+bytes: 58
+Web> login Use short login labels <temp>/tmpr8bjpez4/.practice/Web.txt 1a6bf2c27138cda0c617e9cb45a37a97b4a1a634c9fc6293255148916bcebf50
+Web> 
+PASS solutions/ch04_ex2.py
+1 T2
+1 T9
+2 T1
+PASS solutions/ch05_ex1.py
+user:isolation Check both projects.
+project:isolation Stop for an empty project.
+PASS solutions/ch05_ex2.py
+wrong project or target waiting
+written
+wrong failed
+ready passed
+PASS solutions/ch06_ex1.py
+card.txt unchanged
+project.toml changed
+passed expired
+PASS solutions/ch06_ex2.py
+('Check the screen',)
+PASS solutions/ch07_ex1.py
+project mismatch
+PASS solutions/ch07_ex2.py
+installed
+{'name': 'team-kit', 'version': '1.0', 'skill': 'review.md', 'hook': 'require-title', 'service': 'server.py'}
+enabled
+['skill:base', 'skill:review']
+['tool:rules']
+empty title accepted: False
+Docs conditions: ()
+keep
+PASS solutions/ch08_ex1.py
+PASS solutions/ch08_ex2.py
+5e8996a Start TaskFlow
+ .gitignore    |  1 +
+ README.md     |  1 +
+ board_view.py |  7 +++++++
+ check.py      | 22 ++++++++++++++++++++++
+ cli_view.py   |  7 +++++++
+ core.py       | 30 ++++++++++++++++++++++++++++++
+ main.py       | 45 +++++++++++++++++++++++++++++++++++++++++++++
+ tasks.json    | 31 +++++++++++++++++++++++++++++++
+ 8 files changed, 144 insertions(+)
+a5787dc Implement cli
+ cli_view.py | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+feb6425 Implement board
+ board_view.py | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+cli <temp>/taskflow-1pg00mlh/cli
+board <temp>/taskflow-1pg00mlh/board
+main <temp>/taskflow-1pg00mlh/main 5e8996a1798967009f3e0e801badbae63a24b373
+PASS solutions/ch09_ex1.py
+cli <temp>/taskflow-kkv4gd2v/cli
+board <temp>/taskflow-kkv4gd2v/board
+main <temp>/taskflow-kkv4gd2v/main 5e8996a1798967009f3e0e801badbae63a24b373
+cli clean
+board ?? notes.txt
+PASS solutions/ch09_ex2.py
+72 72
+96 62
+PASS solutions/ch10_ex1.py
+True 14:00 ['earlier history unknown', ('observed', 'cli', 'a')]
+PASS solutions/ch10_ex2.py
+cli <temp>/taskflow-g3adblyf/cli
+board <temp>/taskflow-g3adblyf/board
+main <temp>/taskflow-g3adblyf/main f5f14951a6861e71239de2a63386a66e9444a64f
+cli write W1
+board write W2
+cli test W3
+PASS solutions/ch11_ex1.py
+cli <temp>/taskflow-nhrugcum/cli
+board <temp>/taskflow-nhrugcum/board
+main <temp>/taskflow-nhrugcum/main f5f14951a6861e71239de2a63386a66e9444a64f
+cli write W1
+board write W2
+board test W3
+PASS solutions/ch11_ex2.py
+['cli', 'board-ready']
+PASS solutions/ch12_ex1.py
+{'source': 'local', 'request_id': 'A', 'approved': False}
+{'source': 'local', 'request_id': 'B', 'approved': True}
+PASS solutions/ch12_ex2.py
+All listed files match.
+Environment: <temp>/edualc-installed-qeo22zs7 
+Imported: <temp>/edualc-installed-qeo22zs7/lib/python3.12/site-packages/edualc/__init__.py
+Mobile M3 [['M3'], []]
+Archive EMPTY [[], []]

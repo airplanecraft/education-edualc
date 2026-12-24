@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "skill"
+      ],
+      "prompt": "What can you identify from T8 alone?",
+      "options": [
+        "The number within a project",
+        "The intended project",
+        "Whether the change was approved"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Both projects have a T8. Check the project name as well as the number."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "skill"
+      ],
+      "prompt": "The instructions call for changing a ticket. What do you need before the change?",
+      "options": [
+        "An immediate tool call",
+        "Separate approval",
+        "Another round of discovery"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Instructions describe an action. Approval for the change comes separately."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "skill-discovery"
+      ],
+      "prompt": "What does the startup index record?",
+      "options": [
+        "Every step in the body",
+        "The result of running the steps",
+        "Source, name, purpose and path"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The first line supplies the purpose for the list. The path lets the assistant open the file later."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "lazy-loading"
+      ],
+      "prompt": "You edit the body after discovery. When can the assistant read the revision?",
+      "options": [
+        "The next time you request that skill",
+        "When you display the list",
+        "Only after reinstalling the program"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Each successful load opens the stored path again."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "skill-discovery"
+      ],
+      "prompt": "Both sources contain isolation. How do you select the project copy?",
+      "options": [
+        "Use the first entry listed",
+        "Request project:isolation",
+        "Enter only isolation"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The full name identifies the source even when the short names match."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "lazy-loading"
+      ],
+      "prompt": "Which observation shows the steps have entered this session?",
+      "options": [
+        "The file exists on disk",
+        "The list displays its purpose",
+        "The body appears in /context"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The index and the session's collection of loaded instructions are separate. Inspect the collection to verify the load."
+    }
+  ]
+}

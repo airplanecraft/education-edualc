@@ -1,0 +1,59 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "13-package": "p208–224 初学者代理，未注明实跑处为推演。构建清单记录来源摘要，wheel 是安装档案，导入来源是解释器实际读的文件。复制后改模块应报摘要变化，隔离导入应指新环境。实跑 --mine 找到 ch01/1 后按预期提示缺 ch02，因仅实际保存一章。缺章被识别，参考安装成功。MINOR p210 “Label that result reference.” 易类推 acceptance --reference，实试额外命令报 .binding，补注明直接 select-build --reference 复验。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p209 图13.1 缩页可辨 保存来源",
+    "p211 图13.2 缩页可辨 两种轮子",
+    "p212 图13.3 缩页可辨 隔离导入",
+    "p216 图13.4 缩页可辨 拒绝不执行",
+    "p220 图13.5 缩页可辨 四件套"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p208–224 来源与摘要分离。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p208–224 两解释器来回切换。p210 “Label that result reference.” 易类推 acceptance --reference，实试额外命令报 .binding，补注明直接 select-build --reference 复验。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p208–224 缺章被识别，参考安装成功。p210 “Label that result reference.” 易类推 acceptance --reference，实试额外命令报 .binding，补注明直接 select-build --reference 复验。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p208–224 p209 图13.1 缩页可辨 保存来源、p211 图13.2 缩页可辨 两种轮子、p212 图13.3 缩页可辨 隔离导入、p216 图13.4 缩页可辨 拒绝不执行、p220 图13.5 缩页可辨 四件套。p210 “Label that result reference.” 易类推 acceptance --reference，实试额外命令报 .binding，补注明直接 select-build --reference 复验。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p208–224 本地同名包干扰。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p208–224 改副本核摘要。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p208–224 四件套能重建。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p208–224 交接路径接毕业。p210 “Label that result reference.” 易类推 acceptance --reference，实试额外命令报 .binding，补注明直接 select-build --reference 复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p208–224 哪一份实际导入。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p208–224 只改注释也会失验。"
+    }
+  }
+}

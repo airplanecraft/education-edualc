@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "03-sessions",
+  "recordedAt": "2026-12-23T03:24:54.875481+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch03/start/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Offline session recovery workshop.\nBook: Chapter 3, section 3.1\nRun: python lab.py test all\n\"\"\"\n\nif __name__ == \"__main__\":\n    import sys as _sys\n    from pathlib import Path as _Path\n    if _sys.argv[1:2] in ([\"save-part\"], [\"import-part\"], [\"clone-lab\"]):\n        _here = _Path(__file__).resolve().parent\n        _sys.path.insert(0, str(_here.parents[1]))\n        from parts import dispatch as _parts\n        _parts(_here, _sys.argv[1:])\nimport shutil\nimport sys\nimport tempfile\nfrom pathlib import Path\nfrom uuid import uuid4\n\nimport session as s\n\nHERE = Path(__file__).resolve().parent\nfrom workshop import emit, exercise, prepare, record_failure, status, write\n\n\ndef main(args):\n    cmd = args[0] if args else \"shell\"\n    if cmd == \"check-start\":\n        print(sys.version.split()[0], HERE, \"edit session.py; target: recover W1\")\n    elif cmd in (\"demo\", \"test\"):\n        section = args[1] if len(args) > 1 else input(\"Section (3.1-3.5 or all): \")\n        if cmd == \"demo\" and HERE.name == \"start\":\n            import subprocess\n            subprocess.run([sys.executable, HERE.parent / \"end/lab.py\", \"demo\", section], check=True)\n            return\n        for item in ([f\"3.{i}\" for i in range(1, 6)] if section == \"all\" else [section]):\n            with tempfile.TemporaryDirectory() as tmp:\n                exercise(Path(tmp), item)\n    elif cmd in (\"prepare\", \"preflight\"):\n        root = HERE / (\"session-\" + uuid4().hex[:10])\n        prepare(root)\n        if args[1:] == [\"failed\"]:\n            record_failure(root)\n        elif cmd == \"preflight\":\n            emit(root, \"rejected\")\n        (HERE / \".current\").write_text(root.name)\n        print(root.name, root / \"card.txt\")\n    else:\n        root = HERE / (HERE / \".current\").read_text()\n        if cmd == \"interrupt\":\n            if input(\"Approve W1 write? [yes/no] \") == \"yes\":\n                if status(root) != \"submit a new proposal\":\n                    raise ValueError(\"fresh proposal required\")\n                write(root)\n                print(root.name, \"stopped before testing\")\n            else:\n                emit(root, \"rejected\")\n        elif cmd == \"damage\":\n            copy = root / \"damaged.jsonl\"\n            shutil.copyfile(root / \"events.jsonl\", copy)\n            with copy.open(\"rb+\") as stream:\n                stream.truncate(copy.stat().st_size - 2)\n            print(\"complete rows:\", len(s.replay(copy)[1]))\n        elif cmd == \"shell\":\n            plans = {root.name: []}\n            active = root.name\n            while True:\n                words = input(\"session> \").split()\n                if not words:\n                    continue\n                command, *rest = words\n                if command == \"/exit\":\n                    return\n                if command == \"/sessions\":\n                    print(*(p.name for p in HERE.glob(\"session-*\")))\n                elif command in (\"/resume\", \"/trace\"):\n                    name = rest[0] if rest else root.name\n                    if name not in {p.name for p in HERE.glob(\"session-*\")}:\n                        print(\"unknown session\")\n                        continue\n                    selected = HERE / name\n                    if command == \"/resume\":\n                        root = selected\n                        active = name\n                        plans.setdefault(name, [])\n                        print(status(root))\n                    else:\n                        for event in s.replay(selected / \"events.jsonl\")[1]:\n                            if len(rest) < 2 or event[\"action\"] == rest[1]:\n                                print(event)\n                elif command == \"/plan\":\n                    if rest:\n                        plans[active] = [\" \".join(rest)]\n                    print(active, plans[active])\n                elif command == \"/fork\":\n                    child = s.fork(active, plans[active])\n                    active += \"-fork\"\n                    plans[active] = child[\"plan\"]\n                    print(active, \"shares\", root / \"card.txt\")\n                else:\n                    print(\"/sessions /resume ID /trace ID W1 /plan TEXT /fork /exit\")\n\n\nif __name__ == \"__main__\":\n    main(sys.argv[1:])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "W1 proposed -> approved -> written\nFileNotFoundError: No such file or directory\nrequest a new test\nparent: ['filter project', 'check status'] child: ['filter project', 'check status', 'inspect labels']\nno pending request\n"
+    }
+  ]
+}

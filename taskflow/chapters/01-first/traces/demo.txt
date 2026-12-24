@@ -1,0 +1,19 @@
+Ready: TaskFlow search and sample tasks.
+T1 done Login timeout
+T2 open Login button
+T3 open Export report
+Query: login
+Matches: T1 T2
+Offline stand-in requests: read taskflow/search.py
+Local reader returns:
+"""Return matching task IDs.
+Book: Chapter 1, section 1.1
+Run: python lab.py test
+"""
+def search(tasks, query):
+    matches = []
+    for task in tasks:
+        if query.lower() in task["title"].lower():
+            matches.append(task["id"])
+    return matches
+Script: title checked, status missing. No file changed.

@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "plugin"
+      ],
+      "prompt": "安装成功之后，哪项已经发生？",
+      "options": [
+        "复制文件",
+        "启动服务",
+        "注册技能"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "安装只把已校验的声明和成员复制到目标。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "plugin-manifest"
+      ],
+      "prompt": "清单中哪项标识检查器？",
+      "options": [
+        "version",
+        "hook",
+        "skill"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "宿主按 hook 名称查找已有实现。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "activation-transaction"
+      ],
+      "prompt": "清单的服务文件指向目录之外，应该怎样处理？",
+      "options": [
+        "复制后提醒",
+        "改用当前目录",
+        "拒绝安装"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "来源目录限定了可复制的成员。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "plugin"
+      ],
+      "prompt": "服务发现失败后，应保留哪个名称？",
+      "options": [
+        "本次新增的技能",
+        "原有技能",
+        "失败工具"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "撤销表只记录本次登记。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "plugin-manifest"
+      ],
+      "prompt": "服务连接由谁负责关闭？",
+      "options": [
+        "启用时取得连接的宿主",
+        "用户记忆",
+        "技能文档"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "宿主把连接的清理动作登记在栈上。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "activation-transaction"
+      ],
+      "prompt": "哪个操作会删除安装副本？",
+      "options": [
+        "停用",
+        "退出终端",
+        "移除"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "停用解除登记，移除才删除磁盘副本。"
+    }
+  ]
+}

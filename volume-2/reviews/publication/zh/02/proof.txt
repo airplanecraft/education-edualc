@@ -1,0 +1,6 @@
+first-attempt.json serial 351 69 24.332 0.0
+first-attempt.json parallel 351 69 3.477 2.054
+view-runs.json serial 362 71 4.439 0.0
+view-runs.json parallel 362 71 5.376 1.684
+calls 8 tokens 1706 api_usd 0
+{'rejected': 'W2', 'resubmitted': 'W3', 'approved_write': 'W6', 'approved_test': 'W7', 'unchanged_on_refusal': True, 'stale_blocked': True, 'before': '7a9034d06e3121f863d1a004d7376acaa1c6cf24e6a01fd8b5dd466e5abbf1a7', 'after': 'ee32d8365d99d19b1720facdfffa53e761728dd56b2727c02d58d1ec4dbc0457', 'recording': 'b325c78eec38e4e459e825bb52c22c43d95d793904f67269a049080426c63610', 'first_recording': 'b8381cbb54cf7bf1f0f9e19edcce7b2708c759389d49ef5fc5c63bda651386ed'}

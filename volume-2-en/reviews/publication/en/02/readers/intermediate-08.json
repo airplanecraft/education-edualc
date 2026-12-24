@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "p124–138 退出栈 pop_all 需倒读，列成功失败注销轨迹再测。Docs conditions ()，keep 仍在。同名冲突原工具 old 参考断言通过。新根重装引出目录隔离。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "125/131/134 图8.1–3 服务禁用清楚，清单缺 hook，补 require-title 再找成员"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p124–138 安装复制，激活注册，移除保记忆。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p124–138 退出栈 pop_all 需倒读，列成功失败注销轨迹再测。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p124–138 Docs conditions ()，keep 仍在。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p124–138 125/131/134 图8.1–3 服务禁用清楚，清单缺 hook，补 require-title 再找成员。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p124–138 握手失败需还原旧对象。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p124–138 首题同 demo，换记忆词重试。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p124–138 三路径核实源安装用户文件。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p124–138 新根重装引出目录隔离。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p124–138 旧文本来自已启用注册表。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p124–138 同名冲突原工具 old 参考断言通过。"
+    }
+  }
+}

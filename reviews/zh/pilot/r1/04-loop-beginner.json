@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_beg",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "04-loop": "初学者代理，非真人。盲稿顺读，先封存再核对p74–75。离线临时副本实测，未联网、未安装或试live。p54–73。使用起点工具辅助函数与配套scripted，在副本独立改写run和dispatch，通过lab.py test。未从空文件重建全部辅助函数。ABAAB全对。最有帮助的是换私有标记，优先补签名构造的小例子。"
+  },
+  "figures": [
+    "p56 图4.1 四条消息顺序明确",
+    "p60 图4.2 剩零仍可执行本轮读取",
+    "p65 图4.3 重复与变化可区分，图注行列不符",
+    "p71 图4.4 可逐项核对轮数与读取数"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "4.2–4.3 能区分轮数和读取数，但answer只说明有读取，未保证证据支持正文。补读后乱答例，复验能否拒收错误短语。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "p62 签名一口气用tuple、zip和生成式，重写需回翻。先展开一对调用和回单再组合，复验只换编号仍停。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "4.1、4.4 从check-start、probe到ask，换mint-10后回单和answer同步改变，读取1，test两行PASS。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p65 缩小可辨四格，图注前两行和后两行实际是上排和下排。改正后让读者圈出两种零读取。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "4.3 检查器实测AA和AB都读两次却分别停在no-progress和budget，解释为何先读再比较。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p70–73 动手错号实测Missing matching receipt.。自测4.2仅两项且正确项明显更长，改让补缺失消息，复验能否排出历史。"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p71 只看退出行无法重建withheld和invalid-call。补拒发和坏编号两项，复验能否独立预测1和0次。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p54 从上章编号在新目录找到同号回单，p68 换短语兑现前言承诺，p71 引出暂停。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "4.4 问句不泄露短语，必须查看回单才能验收，值得再跑。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "4.3–4.4 将回单号改X，脚本立即报错；若拒发则已经读过一次，能区分两类失败。"
+    }
+  }
+}

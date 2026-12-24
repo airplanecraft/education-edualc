@@ -1,0 +1,8 @@
+{
+  "code0": "taskflow/tasks.json",
+  "note0": "Check ID, title and status.",
+  "code1": "python lab.py demo",
+  "note1": "Read the task lines, then Matches.",
+  "code2": "python -m edualc demo",
+  "note2": "Inspect the selection code."
+}

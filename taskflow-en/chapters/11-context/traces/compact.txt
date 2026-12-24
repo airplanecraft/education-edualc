@@ -1,0 +1,4 @@
+FAIL case-17
+Compact on.
+context_log.txt:20@3cbf24f1152d FAIL case-17
+removed=[] added=['convention']

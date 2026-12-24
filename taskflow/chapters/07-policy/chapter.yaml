@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "谁允许助手修改你的电脑？"
+  },
+  "code": "ch07",
+  "requires": [
+    "06-search"
+  ],
+  "introduces": [
+    "policy",
+    "proposal",
+    "approval"
+  ]
+}

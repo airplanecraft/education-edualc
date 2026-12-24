@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "11-context": "p194–211 中级代理阅读。实测沿用上轮，终版复核页面和题解。p197 先复制再 p200 装入预算。推演压缩保留 case-17 给约定腾位，正好装下 read-7，减一全停。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是只差一个字符导致必要组放不下。优先改进 p210 可从 pinning 措辞猜优先；加入两个候选长度，复验能否判断被挤掉的组"
+  },
+  "figures": [
+    "图11.1–4，页 196, 199, 205, 209，缩小后标签和方向可辨。p205 同一路径仍需复核版本"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p194–211 快照独立保存嵌套块"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p197 先复制再 p200 装入预算"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p194–211 推演压缩保留 case-17 给约定腾位，正好装下 read-7，减一全停。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图11.1–4，页 196, 199, 205, 209，缩小后标签和方向可辨。p205 同一路径仍需复核版本"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p194–211 只差一个字符导致必要组放不下"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p210 可从 pinning 措辞猜优先；加入两个候选长度，复验能否判断被挤掉的组"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p209 依据末图可重新判断，快照独立保存嵌套块"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p194–211 p209–212 把配对问题带到新录制"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p194–211 值得继续追查，只差一个字符导致必要组放不下"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p194–211 推演压缩保留 case-17 给约定腾位，正好装下 read-7，减一全停。"
+    }
+  }
+}

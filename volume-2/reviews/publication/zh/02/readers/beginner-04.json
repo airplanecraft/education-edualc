@@ -1,0 +1,59 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "p60–77。先看长日志再组请求。手算 58 可放下，57 停。临时问题到长期技能。MINOR p66 “三行依次占 17、21、18 字节”。重复手算易照抄，另换中文串复算预算。"
+  },
+  "figures": [
+    "图4.1 p62 A3 留原文",
+    "图4.2 p65 短标签",
+    "图4.3 p68 路径版本",
+    "图4.4 p71 排 API",
+    "图4.5 p73 跳旧卡"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第4章 p60–77。上下文是本轮送出内容，压缩保必要原文，项目记忆是已确认可跨会话检索的偏好。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第4章 p60–77。先看长日志再组请求。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第4章 p60–77。手算 58 可放下，57 停。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第4章 p60–77。62 A3 留原文，65 短标签，68 路径版本，71 排 API，73 跳旧卡。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第4章 p60–77。同 login 两种含义。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第4章 p60–77。练4.2 忘一组保另一组。p66 “三行依次占 17、21、18 字节”。重复手算易照抄，另换中文串复算预算。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第4章 p60–77。按 trace 与请求交叉核验。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第4章 p60–77。临时问题到长期技能。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第4章 p60–77。为何列表有卡却查不到。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第4章 p60–77。只添换行也要重核来源。"
+    }
+  }
+}

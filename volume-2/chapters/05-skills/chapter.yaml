@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "Skills，把两张 T8 的排查步骤写进 SKILL.md"
+  },
+  "code": "ch05",
+  "requires": [
+    "01-first"
+  ],
+  "introduces": [
+    "skill",
+    "skill-discovery",
+    "lazy-loading"
+  ]
+}

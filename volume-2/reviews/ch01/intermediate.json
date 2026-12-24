@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "/root/v2write_reader_mid",
+  "sha256": "dec2e5e569334ddaee2cbf6e280eb7afc156f6494fbbc4327c9a3873f25d6261",
+  "chapters": {
+    "01-first": "代理实跑。读 p1–21、23，p5→10 入手再回看 p7–9，未见明示跳读段。Python 3.12.12 个人副本通过 7 项，修订 1→副本保存再导入修订 2。练习先预测后实测，详见 mid-trial.md。封存后对 p22 六题全对，两练习与参考代码静态对照一致。未跑参考解、未测全新安装、Windows、浏览器外观或真人。"
+  },
+  "figures": [
+    "p9 图1.1 长边540，右虚线把只读内容带回请求，左虚线从测试回到请求，箭头可辨。",
+    "p11 图1.2 同尺度上下两格能读出 Web T8 从仅 today 到同时在 ready。",
+    "p16 图1.3 同尺度沿线读出 /approve 到 /approve-tests 间尚未测试，/verify 只查看。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p8、14 能还原任务→请求→工具返回→下轮，能区别脚本直接读盘与模型接收消息。盲答 1.1–1.3 全对。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p13 “接着补齐路径检查与返回” 能照清单做，但仅凭函数、字典基础难解释 resolve 的用途。补一句区分绝对路径检查和解析实际路径，复验让读者解释含 .. 的绝对路径如何返回。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p10–18 私人副本实跑 check-start、demo、try、prepare、test 1.4、两次审批与重启。拒绝后重读旧行，重新提议后 PASS T8，复制重练和导入均成功。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p9、11、16 三图缩读可独立追踪回传、区分阻塞与完成、定位写后未测区间。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p7、12 同号异项目可推翻只数条数的判断。实看 Web HTML 有 T8 Login button，终端 API T8 Login token 不动。"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p18 test all 提前显示 test_changed_source_expires，削弱 p21 预测。独做只换编号，漏掉第二个匹配项也能通过。最优先给独做增第二条匹配卡，另把失效预测移到全测前。复验用只返回首项的实现应失败，先记预测再看测试名。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p19 三问足以重建交接单。独做锁定 829b0bmp，拒绝前后校验值相同，重提后确认 open 与标题交集并得 PASS R4。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p5、13、17–19 在 start 启动、目标重读、进程重开、保存导入衔接完整。原目标不变，副本用独立目标，导入生成修订 2。第 2 章的配置问题由核对目标自然引出。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p3 两份测试都过却少一张卡引出项目核对。p14 “Python 字典用键来取值” 我会跳过，可留给入门读者。p19 文件变化后的批准问题促使我再测测试脚本变化。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p16、21 将写入失效迁移到命令不变、check.py 变动，预测应拒绝，实际 Expired test request。再用两条大小写混合的待办匹配和两个反例，得到预期 A、C。"
+    }
+  }
+}

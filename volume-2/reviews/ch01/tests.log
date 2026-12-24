@@ -1,0 +1,14 @@
+test_changed_source_expires (test_lab.ApprovalTests.test_changed_source_expires) ... ok
+test_changed_test_expires_and_unfamiliar_checker_is_refused (test_lab.ApprovalTests.test_changed_test_expires_and_unfamiliar_checker_is_refused) ... ok
+test_practice_bytes_are_identical_across_platforms (test_lab.ApprovalTests.test_practice_bytes_are_identical_across_platforms) ... ok
+test_separate_permissions (test_lab.ApprovalTests.test_separate_permissions) ... ok
+test_unmarked_directory_is_refused (test_lab.ApprovalTests.test_unmarked_directory_is_refused) ... ok
+test_uses_bound_target (test_lab.EntryTests.test_uses_bound_target) ... ok
+test_finish_affects_only_web (test_lab.ViewTests.test_finish_affects_only_web) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.047s
+
+OK
+PASS: unfinished, clone, import, versions, modified source
+PASS: both chapter exercises

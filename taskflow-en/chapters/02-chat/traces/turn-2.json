@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lesson": "02-chat",
+  "recordedAt": "2026-12-22T11:12:02+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "model": "deepseek-flash",
+  "command": [
+    "python -m edualc.chat --replay"
+  ],
+  "entry": "ch02/end/edualc/chat.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Chapter 2. Two requests in one process.\nBook: Chapter 2, section 2.1\nRun: python lab.py test\n\"\"\"\nimport sys\nfrom . import gateway\nfrom .console import run\n\n\n# region: messages\ndef build_messages(question):\n    return [\n        {\"role\": \"system\",\n         \"content\": \"Explain TaskFlow search in one short sentence.\"},\n        {\"role\": \"user\", \"content\": question},\n    ]\n# endregion\n\n\n# region: payload\ndef make_payload(model, messages):\n    return {\"model\": model, \"messages\": messages, \"stream\": False,\n            \"thinking\": {\"type\": \"disabled\"}}\n# endregion\n\n\n# region: parse\ndef read_reply(response):\n    if \"error\" in response:\n        raise ValueError(response[\"error\"][\"message\"])\n    choices = response.get(\"choices\", [])\n    if not choices:\n        raise ValueError(\"No choices returned.\")\n    content = choices[0][\"message\"].get(\"content\")\n    if not isinstance(content, str) or not content.strip():\n        raise ValueError(\"No reply text returned.\")\n    return content\n# endregion\n\n\n# region: reply\ndef reply(messages):\n    payload = make_payload(gateway.config()[\"model\"], messages)\n    return read_reply(gateway.send(payload, feature=\"chat\"))\n# endregion\n\n\n# region: dialogue\ndef dialogue(ask):\n    messages = build_messages(input(\"First question: \"))\n    first = ask(messages)\n    print(first)\n    messages.append({\"role\": \"assistant\", \"content\": first})\n    messages.append({\"role\": \"user\", \"content\": input(\"Follow-up: \")})\n    print(ask(messages))\n# endregion\n\n\nif __name__ == \"__main__\":\n    run(sys.argv[1:], dialogue, reply, make_payload, read_reply)\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "Model: deepseek-flash\nInput: 89  Output: 29  Total: 118\nT2 (Login button) — it's open. T1 is done, so it belongs in your completed list, not your open list."
+    }
+  ],
+  "stdin": "T1 Login timeout is done. T2 Login button is open. Both match login. Why?\nWhich of those belongs in my open list?\n"
+}

@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "context"
+      ],
+      "prompt": "A log has four entries. How can you check exactly which text the next request includes?",
+      "options": [
+        "Count the log entries",
+        "Inspect /context",
+        "Read the preference source file"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The request preview shows the assembled lines. The log and preference file are possible sources."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "context"
+      ],
+      "prompt": "What can you calculate using the byte counts printed by this lab?",
+      "options": [
+        "The token total on a bill",
+        "The request size under the same encoding",
+        "The cost of model usage so far"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Section 4.1 measures UTF-8 bytes. Model services use separate tokenization and pricing rules."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "compaction"
+      ],
+      "prompt": "The required lines alone exceed the budget. What should the compactor do?",
+      "options": [
+        "Pause and ask the user to narrow the task",
+        "Drop the earliest constraint",
+        "Cut the latest error short"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Silently dropping a constraint or part of an error changes the information available for the next decision."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "project-memory"
+      ],
+      "prompt": "You want to use a redacted error just once. Where should you put it?",
+      "options": [
+        "In a card shared across projects",
+        "In a confirmed preference card",
+        "In the question you type for this request"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Include the log and action numbers in the question so a reader can check the error later."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "project-memory"
+      ],
+      "prompt": "Two teams use the topic login. Which field should narrow the candidates first?",
+      "options": [
+        "The length of the topic",
+        "The current project",
+        "The order in which cards were last read"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Different projects may use the same topic. Length and read order give no evidence of project ownership."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "project-memory"
+      ],
+      "prompt": "A preference still appears in the list but a matching search omits it. What should you check first?",
+      "options": [
+        "Whether the budget should increase",
+        "The source file and its version",
+        "Whether to erase every project’s cards"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A changed or missing source can exclude a stored card. Inspect the source to learn which rule is current."
+    }
+  ]
+}

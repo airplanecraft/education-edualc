@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "设置默认 API，用户只读。撤掉参数后核对来源。",
+      "done": "重启后选中 API，能解释默认值来自哪一层。",
+      "solution": "solutions/ch02_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "同一项目请求写，试着批准，再恢复原设置。",
+      "done": "项目保持 API，批准未创建笔记；重启后设置恢复。",
+      "solution": "solutions/ch02_ex2.py"
+    }
+  ]
+}

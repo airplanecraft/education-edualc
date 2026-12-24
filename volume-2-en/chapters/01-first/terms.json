@@ -1,0 +1,26 @@
+[
+  {
+    "id": "model",
+    "en": "Model",
+    "zh": "模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "tool",
+    "en": "Tool",
+    "zh": "工具",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "agent-loop",
+    "en": "Agent loop",
+    "zh": "智能体循环",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "approval",
+    "en": "Approval",
+    "zh": "审批",
+    "introducedIn": "01-first"
+  }
+]

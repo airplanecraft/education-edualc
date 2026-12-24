@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "lesson": "07-policy",
+  "recordedAt": "2026-12-22T11:33:02.985530+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-m",
+    "edualc.policy"
+  ],
+  "env": {},
+  "entry": "ch07/end/edualc/policy.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "tasks.json: deny; writes=0; value=done\nsearch.py: ask; writes=0; value=title\nsearch.py: deny; writes=0; value=title\nsearch.py: allow; writes=1; value=title and open\n"
+    }
+  ]
+}

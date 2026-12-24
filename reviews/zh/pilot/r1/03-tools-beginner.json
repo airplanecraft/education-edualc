@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_beg",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "03-tools": "初学者代理，非真人。盲稿顺读，先封存再核对p74–75。离线临时副本实测，未联网、未安装或试live。p37–53。实测start检查，取配套end的chat和tools置入副本验证，再独立扩展rules和反序显示。未逐行重录全部清单。BAABA全对。最有帮助的是旧编号读出新注释。优先补集合检查示例。"
+  },
+  "figures": [
+    "p39 图3.1 固定路径分成功和缺件",
+    "p42 图3.2 先看请求，普通正文成功出口未画",
+    "p50 图3.3 id对应tool_call_id清楚"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "3.2 能判定工具声明未发送文件。3.3 set(arguments)含义要推，补字典转键集合例，复验能解释多字段为何被拒。"
+    },
+    "progression": {
+      "points": 12,
+      "evidence": "3.3 从列表字典直接到集合、推导式及mock，初学者难自行写计数。先演示循环建索引与一次调用计数，再让读者合书验证零读取。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "3.3 从解释器报错直接转lab.py test，易在提示符下输系统命令。加exit()，复验故意错号后回终端运行。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p42 缩小能辨左右分支，右侧只接异常，容易以为无请求就出错。补有效文本出口，复验追踪text。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p48 实测加# teal后回单带新注释，编号仍以2427结束，清楚区分旧请求和新读取。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p51–53 反序能揭穿按位置配对，但显示函数未明确是自写，可能去找已有入口。注明自建，复验反序仍先源码后规则。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p50 能从卡片独立查声明、固定键和同号回单。"
+    },
+    "continuity": {
+      "points": 8,
+      "evidence": "p37 上章是诊室叫号却写候补系统，易误带前言的到达顺序。改回叫号台并说明离线免配置，复验无密钥从ch02切换能说出规则。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p48 回放为何能读今天的文件，让我愿意动手换注释。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p53 自加rules，反序后B仍是Serve the smallest ticket number first.，空对象Z带同号错误且读取0，扩展后test通过。"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "tfintermediate",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "03-tools": "代理试读，p4–5跳读路线，盲答封存 r1/intermediate.md，p75–76核对全对。私有副本OFFLINE=1，四个起点检查及仓库8项测试通过。未做现场调用、下载、逐字重录或真人试读。p36–53，end测试通过后在副本加rules并反转回单。最有用是读盘计数，优先提高3.2独立性。"
+  },
+  "figures": [
+    "p39 图3.1 未登记与缺件路径可辨",
+    "p42 图3.2 有请求时先提取编号",
+    "p51 图3.3 请求与回单字段可读"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p38–40 登记键决定路径，声明不含本地实现。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p41–47 从保留整条消息到整组查号，再逐项解码，能定位空对象错误。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p48、53 mock读盘，空对象返回C号错误，调用数0。正常rules返回include only open。 复核r2 p48渲染，probe回放取存档响应后本地分派，未再请求。按页实测空对象0次、line返回sample且1次。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p39、42 缩小沿箭头能分清缺件与未知键、空正文与空消息。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p46–50 不同内容才暴露错配，实测逆序仍先源码后规则。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p52–53 CAABA，3.2可直接套p46索引。增加缺号回单，复验显示函数能报告缺哪一项。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p51 三栏可复述声明、执行、配对各自责任。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p36、51 起点自带聊天，明确换章保留新marker，能从第四章再查号。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p49 同一录制可以读新注释，值得亲自追踪回单。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p53 另加固定键并逆序传入B、A，按id重排得到源码再规则。"
+    }
+  }
+}

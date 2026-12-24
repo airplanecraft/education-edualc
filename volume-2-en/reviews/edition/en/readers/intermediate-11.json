@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p172–189 p185 同页可核 .binding，能追踪中断标记。两次中断对均恢复双 PASS，错号报 Stale approval。先写 board 后 W6 测 board，W7 W8 写测 cli。保留提交或用12自带起点。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。 p180 本版参考 workers.py 在临时 start 通过 PASS queue，两个 PID 不同。"
+  },
+  "figures": [
+    "175/178/186 图11.1–3 父写子提及恢复可辨，缺新旧号，补重启换号再核"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p172–189 父掌握审批，角色与请求号不同。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p179–180 先圈 board 对应的 reader，再 recv 和 join，角色决定归属。p185 就地核 .binding。试读 p5 分清两窗。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p172–189 两次中断对均恢复双 PASS，错号报 Stale approval。 p180 本版参考 workers.py 在临时 start 通过 PASS queue，两个 PID 不同。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p172–189 175/178/186 图11.1–3 父写子提及恢复可辨，缺新旧号，补重启换号再核。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p172–189 最后一份额度区分预留费用。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p172–189 反转首写者有效，solutions 怕泄题，标为造景后盲做。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p172–189 文件与阶段决定权限。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p172–189 保留提交或用12自带起点。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p172–189 错编号实被挡。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p172–189 先写 board 后 W6 测 board，W7 W8 写测 cli。"
+    }
+  }
+}

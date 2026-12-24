@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "tool",
+        "agent"
+      ],
+      "prompt": "谁实际打开 search.py？",
+      "options": [
+        "本机读文件工具",
+        "远端模型",
+        "聊天窗口"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "请求给出文件名，本机工具读出内容。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "stand-in",
+        "llm"
+      ],
+      "prompt": "离线替身为什么每次查相同路径？",
+      "options": [
+        "模型记住了答案",
+        "脚本预设读请求",
+        "任务状态没变"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "替身只按脚本排练，不会自行规划。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [],
+      "prompt": "什么能证明刚保存的状态已被本次搜索读到？",
+      "options": [
+        "编辑器已关闭",
+        "本次输出列出 T2 done",
+        "脚本打印了诊断"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "输入行来自本次从磁盘读取的数据。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [],
+      "prompt": "搜 login 时 T3 被哪项排除？",
+      "options": [
+        "标题没有 login",
+        "状态已关闭",
+        "排在第三位"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "T3 是待办，但标题为 Export report。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "哪些数据能揭穿只查标题的实现？",
+      "options": [
+        "只有标题不匹配的待办",
+        "标题匹配的一项已完成任务",
+        "只用空列表"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "匹配但已完成的任务在两种实现中产生不同结果。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "stand-in"
+      ],
+      "prompt": "改变搜索文件中的文字后，离线脚本显示了新文字，可以确认什么？",
+      "options": [
+        "本机这次重新读了文件",
+        "远程服务接到了新请求",
+        "搜索错误已经修好"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "替身提出固定要求，真正读取的是本机程序。"
+    }
+  ]
+}

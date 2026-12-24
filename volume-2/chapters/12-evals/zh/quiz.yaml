@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "两棵树都已提交，应在哪验入口？",
+      "options": [
+        "合并后的 main",
+        "任一子树",
+        "只查分支名"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "用户入口需要同时包含两份提交。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "页头正确但行错误先查哪里？",
+      "options": [
+        "CSS 边框",
+        "看板调用参数",
+        "终端字体"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "标题与取行分别接收项目参数。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "如何验顺序？",
+      "options": [
+        "转集合",
+        "只数行数",
+        "逐项比对有序列表"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "集合会掩盖颠倒。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "history 播放了什么？",
+      "options": [
+        "本章委派",
+        "旧的读取源码调用",
+        "新计费请求"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "记录载明 read_line。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "本地 compare 的并行耗时涵盖什么？",
+      "options": [
+        "两个本地内容测试",
+        "模型排队",
+        "人工审批"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "驱动等待两个本地进程退出。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "未知费用该怎么记？",
+      "options": [
+        "零元",
+        "固定预留额",
+        "待核对"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "预留值不是实际账单。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "en2mid",
+  "sha256": "d74a0f98954ab1fe21a680c820d8082f03203449e7dfccc352e6b02c663647c2",
+  "chapters": {
+    "01-first": "代理读 p.9–26，实测临时副本 demo、切换 Web 状态、独立修复、过期、7 项测试与保存。自测 C A C C A A。未浏览 HTML 或实际克隆导入，盲稿不含解析。"
+  },
+  "figures": [
+    "p.11 图1.1 缩图可辨右虚线由读取结果回到请求，左虚线回送测试结果。",
+    "p.14 图1.2 上半 Web T8 仅在 today，下半也进入 ready。",
+    "p.21 图1.3 红字标明 /approve 写完，/verify 后仍待批准运行。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p.10–12、19 能画出请求、读工具、回填文本的顺序，能区分纸面消息和脚本直接读文件。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p.13–18 先确认 start，再区分绑定文件与目标目录，按此实现后 test 1.4 通过。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p.15 换 API:T8 只得到操作列表，无法定位值不支持。标注允许的卡号，再试同一输入判断错误。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p.11、14、21 长边600px可独立辨认虚线方向、T8 列表变化和写后未测区间。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p.22–23 纸面换例应得 B、D，首项捷径得 A，同名实验可区分大小写和过早停止。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p.26 练习1.2 加注释后旧请求过期，但照做即可通过。追问授权针对哪个版本，复做时先解释为何注释也算变更。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p.24–25 只按交接表复查目标、提案、落盘和测试，独立判断保留 R4，排除 R7 和 X2。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p.24–27 实存 ch01/1，下一章从自己的任务表进入，没用上章的演示状态。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p.17、19 函数与字典定义重复先修，读时跳过。压缩后用 binding 和请求键复述检查。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p.23、26 预测调换输入应得 D、B，并实测修改后的文件保留注释、拒绝旧写入。"
+    }
+  }
+}

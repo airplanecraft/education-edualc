@@ -1,0 +1,59 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "08-edit": "p141–161 代理实测，预览后追加尾注再批准，File changed，原条件和新注释同在。11 OK。盲答AAAAAB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p142 图8.1 缩页可辨，T3标题不符",
+    "p146 图8.2 缩页可辨，旧段须唯一",
+    "p148 图8.3 缩页可辨，左支A可写B，右支C须保留",
+    "p151 图8.4 缩页可辨，批准撤销清记录",
+    "p155 图8.5 缩页可辨，开放更新未写盘"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p141–161 预览与批准有独立基线，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p141–161 预览与批准有独立基线，先看p152撤销前冲突与写前冲突对照，再独立判断8.2冲突须验磁盘"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p141–161 11 OK。预览后追加尾注再批准，File changed，原条件和新注释同在"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p142 图8.1 缩页可辨，T3标题不符；p146 图8.2 缩页可辨，旧段须唯一；p148 图8.3 缩页可辨，左支A可写B，右支C须保留；p151 图8.4 缩页可辨，批准撤销清记录；p155 图8.5 缩页可辨，开放更新未写盘。p148已分左右两支，遮图注能判断C不可覆盖。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p152撤销前冲突与写前冲突对照，可对照预览后追加尾注再批准，File changed，原条件和新注释同在"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p159–161 自测全对，8.2冲突须验磁盘。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p155开放后另批，能据此重判8.2冲突须验磁盘"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p141–161 授权针对具体提议之后看预览与批准有独立基线。11 OK，下一章换到09-tests核对版本和轮次分别识别证据"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p152撤销前冲突与写前冲突对照，同一行没变仍会过期"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p141–161 预览后追加尾注再批准，File changed，原条件和新注释同在，据此判断预览与批准有独立基线"
+    }
+  }
+}

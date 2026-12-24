@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "01-first": "p9–25 代理实测，换Zoom同题两状态，旧程序多列Z9，保留Z2。复现已知错误。盲答ACACCC，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p11 图1.1 缩页可辨，本机才开文件",
+    "p17 图1.2 缩页可辨，两个入口查不同证据",
+    "p19 图1.3 缩页可辨，仅T2双条件满足",
+    "p23 图1.4 缩页可辨，复现需输入和两命令"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9–25 脚本读盘与任务筛选分开，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–25 脚本读盘与任务筛选分开，先看p19 T1与T3各缺一个条件，再独立判断1.2只改状态仍保留命中"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p9–25 复现已知错误。换Zoom同题两状态，旧程序多列Z9，保留Z2"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p11 图1.1 缩页可辨，本机才开文件；p17 图1.2 缩页可辨，两个入口查不同证据；p19 图1.3 缩页可辨，仅T2双条件满足；p23 图1.4 缩页可辨，复现需输入和两命令"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p19 T1与T3各缺一个条件，可对照换Zoom同题两状态，旧程序多列Z9，保留Z2"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p24–25 自测全对，1.2只改状态仍保留命中。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p23三行复现卡，能据此重判1.2只改状态仍保留命中"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p9–25 承接前言本机开文件问题。复现已知错误，下一章换到02-chat核对角色只标消息来源"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p19 T1与T3各缺一个条件，同题反例能排除关键词解释"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p9–25 换Zoom同题两状态，旧程序多列Z9，保留Z2，据此判断脚本读盘与任务筛选分开"
+    }
+  }
+}

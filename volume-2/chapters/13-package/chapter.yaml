@@ -1,0 +1,13 @@
+{
+  "title": {
+    "zh": "把你写的 Edualc 装起来，在干净环境重做中断恢复"
+  },
+  "code": "ch13",
+  "requires": [],
+  "introduces": [
+    "build-manifest",
+    "distribution-wheel",
+    "import-origin"
+  ],
+  "requiresNoteZh": "自建路线需第 1–12 章保存的模块和第 7 章的 MCP 环境。"
+}

@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "05-skills": "p78-93 start错关API实见Web未动，end提示选来源。换条件推演或实测见迁移项。新增同名技能须限定来源"
+  },
+  "figures": [
+    "p78-93 缩看图按章内顺序，框内关键词可辨。79/84/88 两张都等，按请求读，项目版查空"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p78-93 索引和正文加载分时"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p78-93 先错关再写卡。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p78-93 start错关API实见Web未动，end提示选来源"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p78-93 79/84/88 两张都等，按请求读，项目版查空"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p78-93 同号相同状态仍不能混"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p78-93 5.6看正文能辨证据。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p78-93 用途、卡身、context可交接"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p78-93 同级按号与毕业保序两种约定易混。可能错用前置，补一句适用范围，从前言重新走到本节。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p78-93 先故意关错有效"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p78-93 新增同名技能须限定来源"
+    }
+  },
+  "blockers": [],
+  "best": "同号相同状态仍不能混",
+  "priority": "同级按号与毕业保序两种约定易混",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

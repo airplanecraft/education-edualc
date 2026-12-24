@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "让两个视图一起漏掉 T9，用纸上的答案判卷。",
+      "done": "终端和左栏同时报错。",
+      "solution": "solutions/ch12_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "给同一份草稿生成拒绝和重新审批两条记录。",
+      "done": "请求号不同，可以分别追溯。",
+      "solution": "solutions/ch12_ex2.py"
+    }
+  ]
+}

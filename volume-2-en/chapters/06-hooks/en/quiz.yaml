@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "tool-hook"
+      ],
+      "prompt": "Which step first checks the project name?",
+      "options": [
+        "Completing the write",
+        "Preparing the preview in the before hook",
+        "Finishing the test"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The preview calls the before hook. A request with no project name stops there (§6.1)."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "tool-hook"
+      ],
+      "prompt": "A colleague edited the card after the preview. What should you do with the old approval?",
+      "options": [
+        "Prepare a fresh proposal for review",
+        "Overwrite the edit",
+        "Skip the version comparison"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The approved preview describes an earlier version. Prepare a new one against the edited card (§6.2)."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "tool-hook"
+      ],
+      "prompt": "The operator approved only the write. What belongs in the test box?",
+      "options": [
+        "Passed",
+        "Failed",
+        "Untested"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The checker needs separate permission. Without it, no comparison ran (§6.3)."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "check-report"
+      ],
+      "prompt": "The write succeeded and the checker returned a nonzero exit code. What goes in the record?",
+      "options": [
+        "Remove the write entry",
+        "Record the write and the test failure separately",
+        "Write the card a second time"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The write entry records the change on disk. The exit code records the outcome of the comparison (§6.3)."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "check-report"
+      ],
+      "prompt": "Who sets the waiting time for the local checker?",
+      "options": [
+        "The parent process",
+        "The card",
+        "The rules file"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The caller supplies the timeout when it starts the subprocess (§6.4)."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "check-report"
+      ],
+      "prompt": "The rule number changed and the card stayed the same. How should you handle the old report?",
+      "options": [
+        "Reuse it",
+        "Mark the test failed",
+        "Mark the report expired"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Changing the rules file changes its digest. The old report can no longer answer for the current files (§6.4)."
+    }
+  ]
+}

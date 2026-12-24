@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "01-first": "p9-26 end测试OK，目标重读看p24。换条件推演或实测见迁移项。两份编号等长换一张仍重读"
+  },
+  "figures": [
+    "p9-26 缩看图按章内顺序，框内关键词可辨。11/13/20 虚线回消息，T8移入ready，红字已写未测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9-26 读工具回传后才有事实"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p9-26 先手排再看请求。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p9-26 end测试OK，目标重读看p24。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p9-26 11/13/20 虚线回消息，T8移入ready，红字已写未测。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p9-26 T5完成只解锁同组T8"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p9-26 1.6条数相等仍可错。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p9-26 项目路径、候选与手算三证"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p9-26 p4说第三章才保存，p23前已要求保存。可能错用前置，补一句适用范围，从前言重新走到本节。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p9-26 肯先拒绝看磁盘"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p9-26 两份编号等长换一张仍重读"
+    }
+  },
+  "blockers": [],
+  "best": "T5完成只解锁同组T8",
+  "priority": "p4说第三章才保存，p23前已要求保存",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

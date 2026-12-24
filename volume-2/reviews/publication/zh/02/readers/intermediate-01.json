@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "01-first": "p8–26 中级代理逐页浏览，实跑start check-start。14实跑Web:T5后仅按钮新入ready。最有用的是21替换D标题隔离大小写。变式推演，新增第二个open匹配项可揭穿首条返回。优先改善 p练习1.1提示较多，易依样操作，遮住步骤再验两次批准。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p10/13/19 图1.1起依次缩读可辨 虚线回传、T8换列、红字未测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9 工具回传才有证据"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p12先锁工作目录再选目标"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p14实跑Web:T5后仅按钮新入ready。未操作独立目标的拒绝流程，需回翻19，给验收条加拒绝前后两格，换题重读文件"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p10/13/19 图1.1起依次缩读可辨 虚线回传、T8换列、红字未测"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p21替换D标题隔离大小写"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p26加注释后预判旧提议失效。p练习1.1提示较多，易依样操作，遮住步骤再验两次批准"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p23能重列路径、差异和实测编号"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p22保存修订供13组装"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p15同卡未改却解锁"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p8–26 换题判断，新增第二个open匹配项可揭穿首条返回"
+    }
+  }
+}

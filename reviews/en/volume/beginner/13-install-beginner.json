@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "13-install": "p234–251 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p243 实测 release 离线安装和记录导出，p254 校验成功。推演改名不改摘要，改一字节失配；T8 T3 与反序首项不同。p243 安装表格长路径集中，容易抄错。标出 release 行对应 p242，重装复验。"
+  },
+  "figures": [
+    "图 13.1–13.3，p237,240,249 缩略可辨主干。p240 构建环境产物交给运行环境"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p234–251 我能解释安装环境必须与源码分开。同名 wheel 也应看记录摘要。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p237 至 p249 先看图再核对动作。p243 实测 release 离线安装和记录导出，p254 校验成功。推演改名不改摘要，改一字节失配；T8 T3 与反序首项不同。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p243 实测 release 离线安装和记录导出，p254 校验成功。推演改名不改摘要，改一字节失配；T8 T3 与反序首项不同。p243 安装表格长路径集中，容易抄错。标出 release 行对应 p242，重装复验。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 13.1–13.3，p237,240,249 缩略可辨主干。p240 构建环境产物交给运行环境"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p234–251 能用反例判断，同名 wheel 也应看记录摘要。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p250–251 独答六题见 blind.md。p243 实测 release 离线安装和记录导出，p254 校验成功。推演改名不改摘要，改一字节失配；T8 T3 与反序首项不同。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p249 回顾能复述“安装环境必须与源码分开”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p234 起点到 p251 的练习，p243 实测 release 离线安装和记录导出，p254 校验成功。推演改名不改摘要，改一字节失配；T8 T3 与反序首项不同。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p240 构建环境产物交给运行环境。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "同名 wheel 也应看记录摘要。p243 实测 release 离线安装和记录导出，p254 校验成功。推演改名不改摘要，改一字节失配；T8 T3 与反序首项不同。"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "p163–179。先分树取状态再处理刷新和审批。推演 7 失败后拒收 6，保留 5。实例交给子任务核基线。MINOR p167 “左边：会话输出”。上下堆叠无法直接看到左右关系，改双栏后试画收起状态。"
+  },
+  "figures": [
+    "图10.1 p164 逐目录",
+    "图10.2 p167 ac 中光标",
+    "图10.3 p170 丢1",
+    "图10.4 p174 新实例"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第10章 p163–179。快照记录一轮观察，刷新序号挡迟到结果，工作树实例区分观察到的重建。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第10章 p163–179。先分树取状态再处理刷新和审批。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第10章 p163–179。推演 7 失败后拒收 6，保留 5。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "第10章 p163–179。164 逐目录，167 ac 中光标，170 丢1，174 新实例。p167 “左边：会话输出”。上下堆叠无法直接看到左右关系，改双栏后试画收起状态。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第10章 p163–179。空结果和失败不同。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第10章 p163–179。缩窗后仍能保住草稿。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第10章 p163–179。知道离线间隔不可推断。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第10章 p163–179。实例交给子任务核基线。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第10章 p163–179。同路径同提交还可批吗。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第10章 p163–179。漏看重建则标未知。"
+    }
+  }
+}

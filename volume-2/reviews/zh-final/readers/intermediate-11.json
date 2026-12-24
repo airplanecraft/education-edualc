@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "第11章 p180–196 中级代理，实跑范围为 独立实现collect，start board 26721先回、cli 26720后回，end次序相反，两次均过。其余以阅读推演。最有帮助的是先join可能堵长消息，失败后外改阻止返修。独立变式推演为把同接口改成共改ready，先定规则串行再分派。先改处与复验建议为图11.2加管道两泳道和关闭端，第二题加人工编辑再看是否停止。"
+  },
+  "figures": [
+    "第11章 p180–196 PDF 缩览。图11.1 p182父子分工；图11.2 p186双等待；图11.3 p193三恢复分支可读，186未显式画并行。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第11章 p180–196 角色归属、进程号与请求号各有用途。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第11章 p180–196 从单进程进入Pipe和wait需回查哪个端点关闭。扣分处及复验建议见本章记录。图11.2加管道两泳道和关闭端，第二题加人工编辑再看是否停止。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第11章 p180–196 独立实现collect，start board 26721先回、cli 26720后回，end次序相反，两次均过。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第11章 p180–196 182父子分工、186双等待、193三恢复分支可读，186未显式画并行。扣分处及复验建议见本章记录。图11.2加管道两泳道和关闭端，第二题加人工编辑再看是否停止。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第11章 p180–196 先join可能堵长消息，失败后外改阻止返修。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第11章 p180–196 11.1和11.2互换角色，第二次可机械套第一题。扣分处及复验建议见本章记录。图11.2加管道两泳道和关闭端，第二题加人工编辑再看是否停止。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第11章 p180–196 对照两份差异再批新号能恢复。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第11章 p180–196 给12提交号，明确新实验另起。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第11章 p180–196 愿追看只改cli如何保住board。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第11章 p180–196 把同接口改成共改ready，先定规则串行再分派。"
+    }
+  }
+}

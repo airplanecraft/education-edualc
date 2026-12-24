@@ -1,0 +1,17 @@
+[
+  {
+    "id": "wheel",
+    "en": "Wheel",
+    "zh": "安装包"
+  },
+  {
+    "id": "entry-point",
+    "en": "Entry point",
+    "zh": "命令入口"
+  },
+  {
+    "id": "install-record",
+    "en": "Installation record",
+    "zh": "安装记录"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "title": {
+    "zh": "\u7528 EDUALC.md \u5199\u4e0b\u9879\u76ee\u7ea6\u5b9a",
+    "en": "Write project rules in EDUALC.md"
+  },
+  "code": "ch10",
+  "requires": [
+    "09-tests"
+  ],
+  "introduces": [
+    "project-rule"
+  ]
+}

@@ -1,0 +1,1 @@
+{"exercises":[{"id":"e1","prompt":"从空白模块重写 run 与 dispatch。让替身每轮都请求读取同一文件，不使用第二轮直接作答的默认脚本。让读取连续返回 A、A，再返回 A、B；限制为两轮。","done":"前者停在 no-progress，后者停在 budget。两次测量都恰好读取两次。","solution":"solutions/ch04_ex1.py"},{"id":"e2","prompt":"把脚本收到的回单编号改错，检查它会不会重新请求读取。","done":"脚本报告缺少配对的回单，立即停止。","solution":"solutions/ch04_ex2.py"}]}

@@ -1,0 +1,15 @@
+{
+  "title": "Choose a terminal action",
+  "a0": "Inspect",
+  "b0": "/trace",
+  "c0": "/inspect 3 for details",
+  "a1": "Advance",
+  "b1": "/next",
+  "c1": "Take one step",
+  "a2": "Cancel",
+  "b2": "/stop",
+  "c2": "Check total reads",
+  "a3": "Switch",
+  "b3": "/model replay",
+  "c3": "Finish the question first"
+}

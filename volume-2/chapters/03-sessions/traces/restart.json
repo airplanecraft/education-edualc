@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "03-sessions",
+  "recordedAt": "2026-12-22T23:48:03.495061+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch03/start/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "W1 proposed -> approved -> written\nFileNotFoundError: No such file or directory\nrequest a new test\nparent: ['filter project', 'check status'] child: ['filter project', 'check status', 'inspect labels']\nno pending request\n"
+    }
+  ]
+}

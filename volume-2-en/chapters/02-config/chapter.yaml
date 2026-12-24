@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "配置文件与权限，谁决定助手能做什么？",
+    "en": "Configuration and permissions: Who decides what the assistant can do?"
+  },
+  "code": "ch02",
+  "requires": [
+    "01-first"
+  ],
+  "introduces": [
+    "config-precedence",
+    "permission-intersection"
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "source-hit",
+    "en": "Source hit",
+    "zh": "源码命中"
+  },
+  {
+    "id": "entry-import",
+    "en": "Entry import",
+    "zh": "入口导入"
+  },
+  {
+    "id": "symlink",
+    "en": "Symbolic link",
+    "zh": "符号链接"
+  }
+]

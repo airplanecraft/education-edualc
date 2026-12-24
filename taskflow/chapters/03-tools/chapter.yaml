@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "实现 Function Calling，让模型请求读取文件"
+  },
+  "code": "ch03",
+  "requires": [
+    "02-chat"
+  ],
+  "introduces": [
+    "schema",
+    "validation",
+    "call-id"
+  ]
+}

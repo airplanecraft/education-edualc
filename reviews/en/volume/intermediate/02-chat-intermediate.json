@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "02-chat": "p23–40 中级代理阅读。实测沿用上轮，终版复核页面和题解。p27 inspect 先于付费配置，p30 换问触发失配。推演把两个 ID 换成 X6 X9，those 仅能回指第一问；改首问首轮失配，改次问次轮失配，拒绝回复不入历史。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是浅复制仍共享内部字典。优先改进 p39–40 账户余额作干扰太弱；改用系统规则与首问两处差异，复验能否找到首个偏差"
+  },
+  "figures": [
+    "图2.1–4，页 26, 28, 32, 38，缩小后标签和方向可辨。p32 第二列四个角色含旧回复"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p23–40 对话取决于发送时列表"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p27 inspect 先于付费配置，p30 换问触发失配"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p23–40 推演把两个 ID 换成 X6 X9，those 仅能回指第一问；改首问首轮失配，改次问次轮失配，拒绝回复不入历史。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图2.1–4，页 26, 28, 32, 38，缩小后标签和方向可辨。p32 第二列四个角色含旧回复"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p23–40 浅复制仍共享内部字典"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p39–40 账户余额作干扰太弱；改用系统规则与首问两处差异，复验能否找到首个偏差"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p38 依据末图可重新判断，对话取决于发送时列表"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p23–40 文本为空时是否还要开文件引出工具。p5 允许跳入但章首 Read first 指向前章，容易退回；标出可直接做的离线小节，再从新目录复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p23–40 值得继续追查，浅复制仍共享内部字典"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p23–40 推演把两个 ID 换成 X6 X9，those 仅能回指第一问；改首问首轮失配，改次问次轮失配，拒绝回复不入历史。"
+    }
+  }
+}

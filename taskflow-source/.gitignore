@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.edualc/
+.DS_Store
+build-env/
+run-env/
+install-record.json
+practice-record.json
+dist/

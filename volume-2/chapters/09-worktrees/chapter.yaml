@@ -1,0 +1,10 @@
+{
+  "title": {
+    "zh": "Git Worktree，为两项开发任务准备独立目录"
+  },
+  "code": "ch09",
+  "requires": [],
+  "introduces": [
+    "git-worktree"
+  ]
+}

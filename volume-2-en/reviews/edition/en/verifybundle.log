@@ -1,0 +1,25 @@
+/Users/eric/work/education/books/edualc/volume-2-en/delivery/books-edualc-2.bundle is okay
+The bundle contains these 21 refs:
+d0de97601b721b68cfa4152a72e5d67bcbef6eee refs/heads/main
+d3057333db6337c4d368ef4014de0ff05d54f2ef refs/tags/book-v2-ch01
+06b7bd392390be1883c0c509596e8182c8f1094c refs/tags/book-v2-ch02
+cffe22ac2c76ff7df921233b379634dc0edc4c5e refs/tags/book-v2-ch03
+eaf8200b986f24a9df3d7fe36452e68bd0de5fdb refs/tags/book-v2-ch04
+902ef60a0667cb15de04f15c24835b0563d76b6c refs/tags/book-v2-ch05
+d7c9fd46cc54d5fb9d1f93f213fa74dd109e9d02 refs/tags/book-v2-ch06
+cc6ddd9f9a77d3baf90cfbf9eeed96c8590d8b05 refs/tags/book-v2-ch07
+870f949068c4c7e3d6b9dc65af8cad03b913f1c6 refs/tags/book-v2-ch08
+400bb777baad7f8bb3d872e9f8292a9ba9d06866 refs/tags/book-v2-ch09
+3c1694e05fd56ae77e49e9c142245b4919925cea refs/tags/book-v2-ch10
+0266ebb545c55f31fe68380b2eb4969f7a0e1b4c refs/tags/book-v2-ch11
+1051cd52b6dd2b9a266eb0ad1f797b2d9c0b071d refs/tags/book-v2-ch12
+4afbdc091025f6e77a6159df661bbde3743cd839 refs/tags/book-v2-ch13
+55f175212c258b1d689f817e6d0d1349aa0b4284 refs/tags/book-v2-ch14
+1c0e12deae4b8e39dd7b4b3b655b2a95e32b64e1 refs/tags/book-v2-ch14.1
+995261521829fb3d622264de7625170185a872ca refs/tags/book-v2-ch14.2
+061bfb1b0f91e3555a25025cc7724ab05238019a refs/tags/book-v2-ch14.3
+99636f1d84edc3fcccd6a6173604554540aa90e2 refs/tags/book-v2-ch14.4
+0b7222668b80921015826dcb1ec111393f5e7b8a refs/tags/book-v2-ch14.5
+d0de97601b721b68cfa4152a72e5d67bcbef6eee refs/tags/book-v2-ch14.6
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1

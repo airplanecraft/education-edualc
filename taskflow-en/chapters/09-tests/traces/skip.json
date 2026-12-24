@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "09-tests",
+  "recordedAt": "2026-12-22T11:40:33.188728+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-B",
+    "probe_tests.py",
+    "skip"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch09/end/probe_tests.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Record reviewed TaskFlow verification examples.\nBook: Chapter 9, section 9.1\nRun: python -B probe_tests.py old\n\"\"\"\nfrom pathlib import Path\nimport shutil\nimport subprocess\nimport sys\nfrom tempfile import TemporaryDirectory\nimport unittest\n\nfrom edualc.runner import verify\nfrom test_runner import REQUIRED\n\nROOT = Path(__file__).resolve().parent\n\n\ndef probe(mode):\n    with TemporaryDirectory() as name:\n        root = Path(name)\n        source = ROOT / (\"old\" if mode == \"old\" else \"fixed\")\n        for file in (\"checks/test_search.py\", \"taskflow/search.py\", \"taskflow/tasks.json\"):\n            target = root / file\n            target.parent.mkdir(exist_ok=True)\n            shutil.copyfile(source / file, target)\n        test = root / \"checks/test_search.py\"\n        if mode == \"count\":\n            path = root / \"taskflow/search.py\"\n            path.write_text(path.read_text().replace(\"return matches\", \"return len(matches)\"))\n        if mode == \"skip\":\n            test.write_text('import unittest\\nclass Only(unittest.TestCase):\\n'\n                            '    @unittest.skip(\"pending\")\\n    def test_required(self): pass\\n')\n        if mode == \"empty\":\n            test.unlink()\n            py = [sys.executable, \"-B\", \"-X\", \"pycache_prefix=\" + str(root.parent / (root.name + \"-empty\"))]\n            print(\"discover exit:\", subprocess.run(py + [\"-m\", \"unittest\", \"discover\", \"-s\", \"checks\"],\n                  cwd=root, capture_output=True).returncode)\n            print(\"wrapper exit:\", subprocess.run(py + [\"-c\", \"import unittest as u; \"\n                  \"u.TextTestRunner().run(u.TestSuite())\"], cwd=root, capture_output=True).returncode)\n        if mode == \"timeout\":\n            test.write_text(\"import time\\ntime.sleep(20)\\n\")\n        required = [\"test_search.Only.test_required\"] if mode == \"skip\" else REQUIRED\n        report = verify(root, required, timeout=.5 if mode == \"timeout\" else 5)\n        print(\"status:\", report[\"status\"], \"exit:\", report[\"code\"], \"ran:\", report[\"count\"])\n        print(\"passed:\", \", \".join(sorted(report[\"passed\"])) or \"(none)\")\n        print(\"missing:\", \", \".join(sorted(set(required) - set(report[\"passed\"]))) or \"(none)\")\n        print(\"decision:\", \"PASS\" if report[\"ok\"] else \"HOLD\")\n\n\nif __name__ == \"__main__\":\n    probe(sys.argv[1])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "status: finished exit: 0 ran: 1\npassed: (none)\nmissing: test_search.Only.test_required\ndecision: HOLD\n"
+    }
+  ]
+}

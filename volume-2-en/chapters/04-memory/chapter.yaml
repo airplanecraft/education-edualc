@@ -1,0 +1,13 @@
+{
+  "title": {
+    "zh": "Context 与 Memory，怎样记住项目又不塞满对话？",
+    "en": "How can an agent remember a project without filling the conversation?"
+  },
+  "code": "ch04",
+  "requires": [],
+  "introduces": [
+    "context",
+    "compaction",
+    "project-memory"
+  ]
+}

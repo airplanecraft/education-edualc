@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_beg",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "02-chat": "初学者代理，非真人。盲稿顺读，先封存再核对p74–75。离线临时副本实测，未联网、未安装或试live。p20–36。首次固定回复实验亲做，两轮用配套end函数置入私有start实测，未逐行手敲或实测改名迁移。ABACAB全对。最有帮助的是两份请求并排，优先明确回放读者如何学配置题。"
+  },
+  "figures": [
+    "p23 图2.1 role和content分别对应身份与正文",
+    "p25 图2.2 去程实线和回程虚线可辨",
+    "p30 图2.3 虚框新增实际首答和追问",
+    "p33 图2.4 test可离线验交接"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "2.2–2.4 能指出inspect的示例答复与回放首答来源不同，角色名不能证明来源。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "p25 跳至清单2.3会略过check-config含义，自测2.3需猜或回翻。把本机检查边界移至跳转前，复验跳读者能否解释A。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p22 要改chat.py而清单标题是end/steps.py，初学者容易打开另一份。注明标题为参考出处，复验只改start后两问均得到固定回复。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p23/25/30/33 缩小能沿箭头找返回字典，遮下半列可复原两次请求差别。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "2.4 实测Input 28与177，能指出差额含首答；新问触发Recording mismatch。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p36 2.1能从四条消息实证。2.2完成标准直接给出故障分类，可抄。改要写下一条验证动作，复验能分别指出首问差异及error.message。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 能从卡上独立选inspect查新题、test验首答交接。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p32–34 交接插在题目前，需先跳后返。移至题后，复验留在ch02做完再换目录。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "2.5 改本机名字还能猜对吗，让我转查实际输入。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p36 自选A8/A42，追问只写这两张按号码呢，inspect首问仍在，回放拒绝，证明两种检查有别。"
+    }
+  }
+}

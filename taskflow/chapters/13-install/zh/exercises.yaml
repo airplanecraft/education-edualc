@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "从两个候选 wheel 中找出与安装记录摘要相同的文件。不要依据文件名。",
+      "done": "同内容改名仍匹配，改动一个字节后不再匹配。",
+      "solution": "solutions/ch13_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "独立给报告程序写一个检查：交换两个编号，首项应随之改变。",
+      "done": "固定打印 T8 的实现至少在一项失败。",
+      "solution": "solutions/ch13_ex2.py"
+    }
+  ]
+}

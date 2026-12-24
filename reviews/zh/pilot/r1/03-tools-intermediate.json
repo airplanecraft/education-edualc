@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_int",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "03-tools": "中级代理，非真人。OFFLINE=1 临时副本，已读成品代码，未试现场、安装及跨平台。核对正文关键操作段及全部教学图，未逐字校勘。起点检查和成品测试均经 Python 3.12 通过，预答见 intermediate.md。p37–53，在 end 内存扩展 rules，模拟空参数，反序建立索引，执行 probe 回放。未改源文件。p74 对答 5/5。最有用的是同号实录配新文件。优先补图3.2正常正文出口。"
+  },
+  "figures": [
+    "p39 图3.1 固定路径分出成功与缺件",
+    "p42 图3.2 请求优先可辨，正常文本无终点",
+    "p50 图3.3 id 对 tool_call_id 可读"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p38–39 能将缺件与空文本、未知键分开，空参数实测零读"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p42–46 先解析再校验编号，能手工重建反序索引"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p47–48 实见尾号2427配源码，p51 扩展后 C 空参数仍原号零读"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p42 无请求仅画向异常，易漏掉有效正文。加返回正文格，再用纯文本跟图"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p46 不同正文能识破错配，反序后 B 仍是规则"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p51 已给出 p53 两题做法，弱化独立判断。先出题再给提示，换第三个键复验"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p50 据卡可从请求编号追到回单并判谁执行"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p37 候补系统与叫号台用语不一，短暂疑似换案例。统一叫号台，再从 p36 连读"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p48 固定编号为何读到新注释可由下一章回放检验"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p51 另用 C 代表损坏请求，A/B 反序仍辨明两文件，C 不读盘"
+    }
+  }
+}

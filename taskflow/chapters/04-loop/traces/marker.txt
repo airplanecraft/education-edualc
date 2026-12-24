@@ -1,0 +1,2 @@
+{'role': 'tool', 'tool_call_id': 'local-1', 'content': '"""Return matching task IDs.\nBook: Chapter 4, section 4.1\nRun: python lab.py test\n"""\ndef search(tasks, query):\n    matches = []\n    for task in tasks:\n        if query.lower() in task["title"].lower():\n            matches.append(task["id"])\n    return matches\n\n# marker: amber-kite-47\n'}
+answer | amber-kite-47 | 1

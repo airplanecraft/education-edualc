@@ -1,0 +1,19 @@
+{"stage":"outline","total":97,"hashes":{"outline":"b681a9f0e9d103b90f2416f2fdeb938a84251f6dba1b8e85d6c7e72981010a4c"}}
+check: ok (2 chapters, en, 0 warning(s))
+check: ok (14 chapters, zh, 0 warning(s))
+edualc-volume-2-en-ch01-02 poppler 19 blocks 30 lines 0 differences
+edualc-volume-2-en-ch01-02 pdfkit 19 blocks 30 lines 0 differences
+edualc-volume-2-en-ch01-02 epub 19 blocks 30 lines 0 differences
+.................................                                        [100%]
+33 passed in 11.53s
+PASS graduation, blind sample and tampered-file rejection
+FAILED (errors=1)
+OK
+Complete choose_project in section 2.1
+Project [Web/API/Docs]: Web ready: T5 Export report
+Project [Web/API/Docs]: Web ready: T5 Export report
+Web ready: T5 Export report
+Unknown project: choose Web, API or Docs
+Web ready: T5 Export report
+OK
+/Users/eric/work/education/.work/edualc/en2/verify/books-edualc-2/my-build/ch02/1

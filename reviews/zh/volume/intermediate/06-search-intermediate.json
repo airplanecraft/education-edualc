@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "06-search": "p106–122 代理实测，p122明确只登记两个文件，按首轮复验将本进程FILES限为两项，双lower仍只计一行。6 OK。盲答AABBAA，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p108 图6.1 缩页可辨，调用点找模块",
+    "p111 图6.2 缩页可辨，链接目录就停",
+    "p120 图6.3 缩页可辨，命中不等于执行"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p106–122 命中地址不能确定执行关系，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p106–122 命中地址不能确定执行关系，先看p108改旧例不改变入口，再独立判断6.1依题意缩名单"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p106–122 6 OK。p122明确只登记两个文件，按首轮复验将本进程FILES限为两项，双lower仍只计一行。复验两条均在第1行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p108 图6.1 缩页可辨，调用点找模块；p111 图6.2 缩页可辨，链接目录就停；p120 图6.3 缩页可辨，命中不等于执行"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p108改旧例不改变入口，可对照p122明确只登记两个文件，按首轮复验将本进程FILES限为两项，双lower仍只计一行"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p121–122 自测全对，6.1依题意缩名单。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p120四项证据，能据此重判6.1依题意缩名单"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p106–122 事件、请求和实际读取分计之后看命中地址不能确定执行关系。6 OK，下一章换到07-policy核对授权针对具体提议"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p108改旧例不改变入口，扩展名也会误导"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p106–122 p122明确只登记两个文件，按首轮复验将本进程FILES限为两项，双lower仍只计一行，据此判断命中地址不能确定执行关系"
+    }
+  }
+}

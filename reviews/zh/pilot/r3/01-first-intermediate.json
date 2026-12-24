@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_final_i",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "01-first": "代理盲读 p3–5、7–19 BAACB，改票换序并检查源码。未测安装。 p74–75核对全对。Python3.12 离线临时副本，2–4章使用配套成品模块验证行为，未逐行录入、联网或真人试读。优先改第一处扣分项。"
+  },
+  "figures": [
+    "图1.1 缩至445像素高 p8 请求和返回可辨，停止与允许相邻",
+    "图1.2 缩至445像素高 p13 两命令清楚，向下箭头像依赖",
+    "图1.3 缩至445像素高 p16 遮0仍能比1与2",
+    "图1.4 缩至445像素高 p17 换票、复现、调查三步可读"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p7–9 能区分提示中给的条件与磁盘证据"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–12 先确认目录再查两个入口，独立找到源码"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p10–13 check-start 成功，调查读回 return min(tickets)"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p13 两入口间箭头像自动串行，建议并列，复验只换票能否独立选第一条命令"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p13 交换 A5/A41 仍叫 A41，排除了总取首行"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p19 A4/A5 正例与 A5/A41 反例均实跑，4 比 5 小"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p17 按卡能复原输入、实叫和源码三证"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p8、18 先限定按文字，再转向询问条件来源"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p13 最有帮助是倒序实验，比重复运行更能辨因"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p16 改到达优先就要另取登记时间"
+    }
+  }
+}

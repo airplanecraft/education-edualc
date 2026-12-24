@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "06-search": "p102–118 中级代理阅读。实测沿用上轮，终版复核页面和题解。p104 从导入到运行路径，再 p111 限制显示。推演 sample 的 py 和 txt 各一命中，缺入口；倒序仍按 __file__ 取实际模块。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是一行两次 lower 仍只有一个地址。优先改进 p117 根目录题的行号干扰项过弱；换成只验路径尾部，再检查根本身为链接时是否停下"
+  },
+  "figures": [
+    "图6.1–3，页 104, 108, 116，缩小后标签和方向可辨。p108 根与目录分别查链接"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p102–118 命中地址无法证明实际调用"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p104 从导入到运行路径，再 p111 限制显示"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p102–118 推演 sample 的 py 和 txt 各一命中，缺入口；倒序仍按 __file__ 取实际模块。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图6.1–3，页 104, 108, 116，缩小后标签和方向可辨。p108 根与目录分别查链接"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p102–118 一行两次 lower 仍只有一个地址"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p117 根目录题的行号干扰项过弱；换成只验路径尾部，再检查根本身为链接时是否停下"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p116 依据末图可重新判断，命中地址无法证明实际调用"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p102–118 p117 用已确认路径提出更改"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p102–118 值得继续追查，一行两次 lower 仍只有一个地址"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p102–118 推演 sample 的 py 和 txt 各一命中，缺入口；倒序仍按 __file__ 取实际模块。"
+    }
+  }
+}

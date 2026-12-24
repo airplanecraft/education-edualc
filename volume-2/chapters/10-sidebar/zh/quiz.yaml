@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "tree-snapshot"
+      ],
+      "prompt": "如何确定 cli 的脏状态？",
+      "options": [
+        "在 cli 查询 status",
+        "在 main 查询 status",
+        "比较两个分支名"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "每个目录各有工作区。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "tree-snapshot"
+      ],
+      "prompt": "收起侧栏应保留什么？",
+      "options": [
+        "右栏宽度",
+        "草稿和光标",
+        "屏幕总行数"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "编辑状态属于左侧输入。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "refresh-sequence"
+      ],
+      "prompt": "收到编号 2 后，迟来的 1 应怎样处理？",
+      "options": [
+        "替换当前行",
+        "合并 dirty 位",
+        "丢弃"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "旧快照不能覆盖新结果。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "refresh-sequence"
+      ],
+      "prompt": "采样报错应怎样显示？",
+      "options": [
+        "标过期并保留旧行",
+        "清空所有行",
+        "增加实例号"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "失败没有提供移除证据。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "tree-instance"
+      ],
+      "prompt": "观察到移除和重建后哪项一定变化？",
+      "options": [
+        "提交号",
+        "实例号",
+        "路径"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "新出现的路径绑定本次采样序号。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "tree-instance"
+      ],
+      "prompt": "离线期间有没有重建过？",
+      "options": [
+        "从路径判断",
+        "从相同摘要判断",
+        "未知"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "没有连续观察就无法还原事件。"
+    }
+  ]
+}

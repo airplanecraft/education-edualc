@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh": "Subagent，让两个助手并行工作，重启后各自接续"
+  },
+  "code": "ch11",
+  "requires": [],
+  "introduces": [
+    "subagent",
+    "task-card",
+    "reservation"
+  ]
+}

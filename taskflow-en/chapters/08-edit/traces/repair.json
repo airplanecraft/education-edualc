@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "lesson": "08-edit",
+  "recordedAt": "2026-12-22T11:39:48.950301+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-u",
+    "-B",
+    "-c",
+    "from edualc.edit_menu import GOAL, handle_line\nimport subprocess, sys\ndef demo():\n    subprocess.run([sys.executable, \"-B\", \"-c\", \"from taskflow.main import demo; demo()\"], check=True)\ns = {}\ndemo()\nprint(handle_line(GOAL,s))\nprint(handle_line(\"/approve\",s))\ndemo()\nprint(handle_line(\"/undo\",s))\nprint(handle_line(\"/approve\",s))\ndemo()"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch08/end/edualc/edit_menu.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Use the chapter's local edit menu.\nBook: Chapter 8, section 8.3\nRun: python -m edualc --learn\n\"\"\"\nfrom pathlib import Path\nfrom .edit import Editor\n\nGOAL = \"Keep only open matches in input order\"\nOLD = 'if query.lower() in task[\"title\"].lower():'\nNEW = OLD[:-1] + ' and task[\"status\"] == \"open\":'\n\n\ndef handle_line(line, state):\n    try:\n        return dispatch(line.strip(), state)\n    except (OSError, ValueError) as error:\n        return f\"Stopped: {error}\"\n\n\ndef dispatch(line, state):\n    if line in {\"/search\", \"/report\"}:\n        name = line[1:]\n        if name == \"report\":\n            Path(\"work\").mkdir(exist_ok=True)\n        if \"editor\" in state:\n            state[\"editor\"].pending = None\n        if name not in state:\n            state[name] = (Editor(\"work\", \"report.py\", create_only=True) if name == \"report\"\n                           else Editor(\"taskflow\", \"search.py\"))\n        state[\"editor\"] = state[name]\n        return f\"Registered: {state['editor'].path}\"\n    if \"editor\" not in state:\n        if line == GOAL or line in {\"/undo\", \"/diff\"}:\n            dispatch(\"/search\", state)\n        else:\n            return None\n    editor = state[\"editor\"]\n    if line in {GOAL, \"Create report.py printing T2\", \"/update\"}:\n        editor.pending = None\n    if line == GOAL and editor.path.name == \"search.py\":\n        return editor.preview(\"update\", OLD, NEW)\n    if line == \"Create report.py printing T2\" and editor.path.name == \"report.py\":\n        return editor.preview(\"create\", \"\", 'print(\"T2\")\\n')\n    if line == \"/update\" and editor.path.name == \"report.py\":\n        return editor.preview(\"update\", \"T2\", \"T3\")\n    if line == \"/permissions\":\n        if editor.path.name == \"report.py\" and editor.create_only:\n            return \"Create only. Type /permissions update to allow update proposals.\"\n        return f\"Ask before updating {editor.path.name}.\"\n    if line == \"/permissions update\" and editor.path.name == \"report.py\":\n        editor.enable_updates()\n        return \"Update proposals enabled for report.py.\"\n    if line == \"/undo\":\n        return editor.preview_undo() + \"Type /approve to undo.\"\n    if line == \"/diff\":\n        if not editor.pending:\n            return \"No pending change\"\n        return editor.stage(*editor.pending)\n    if line == \"/approve\":\n        editor.apply()\n        return \"Applied\"\n    if line == \"/reject\":\n        editor.pending = None\n        return \"Discarded\"\n    return None\n\n\ndef run_fix(goal):\n    if goal != GOAL:\n        print(\"No registered fix\")\n        return\n    state = {}\n    print(handle_line(goal, state))\n    if not state.get(\"editor\") or state[\"editor\"].pending is None:\n        return\n    try:\n        answer = input(\"Apply to search.py? [yes/no] \")\n    except EOFError:\n        answer = \"\"\n    print(handle_line(\"/approve\" if answer == \"yes\" else \"/reject\", state))\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "called | taskflow/search.py\nmatches | T1, T2\n--- before/search.py\n+++ after/search.py\n@@ -5,7 +5,7 @@\n def search(tasks, query):\n     matches = []\n     for task in tasks:\n-        if query.lower() in task[\"title\"].lower():\n+        if query.lower() in task[\"title\"].lower() and task[\"status\"] == \"open\":\n             matches.append(task[\"id\"])\n     return matches\n \n\nApplied\ncalled | taskflow/search.py\nmatches | T2\n--- before/search.py\n+++ after/search.py\n@@ -5,7 +5,7 @@\n def search(tasks, query):\n     matches = []\n     for task in tasks:\n-        if query.lower() in task[\"title\"].lower() and task[\"status\"] == \"open\":\n+        if query.lower() in task[\"title\"].lower():\n             matches.append(task[\"id\"])\n     return matches\n \nType /approve to undo.\nApplied\ncalled | taskflow/search.py\nmatches | T1, T2\n"
+    }
+  ]
+}

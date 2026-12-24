@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "05-skills": "p77–91 初学者代理，未注明实跑处为推演。技能是可复用步骤，发现建立目录，懒加载用时取正文。排序两次均 T2 T9 T1，project:isolation 应多停止条件。实跑误关 API 后 Web 仍 waiting。故意误关 API 复现。MINOR p84 “copy that branch from Listing 5.3” 需翻到87，前置全名分支后只读本节跑5.3。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p78 图5.1 缩页可辨 两个T8",
+    "p83 图5.2 缩页可辨 按需读正文",
+    "p87 图5.3 缩页可辨 两种来源"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p77–91 加载正文不等于执行。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "p77–91 先写说明再索引。p84 “copy that branch from Listing 5.3” 需翻到87，前置全名分支后只读本节跑5.3。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p77–91 故意误关 API 复现。p84 “copy that branch from Listing 5.3” 需翻到87，前置全名分支后只读本节跑5.3。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p77–91 p78 图5.1 缩页可辨 两个T8、p83 图5.2 缩页可辨 按需读正文、p87 图5.3 缩页可辨 两种来源。p84 “copy that branch from Listing 5.3” 需翻到87，前置全名分支后只读本节跑5.3。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p77–91 只查 approval 字符会误过。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p77–91 按两种输入顺序均得 T2 T9 T1。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p77–91 结尾重现双来源。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p77–91 转到自动检查。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p77–91 错关后总数仍对。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p77–91 全角冒号令候选减一。"
+    }
+  }
+}

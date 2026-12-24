@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "01-first": "p9–26 先圈票再改 T5 再绑定目标。独写 entry 后 independent 先拒再批，未测后 PASS R4，保存1。加注释旧批准过期，参考实跑保留注释。保存后接项目配置。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "11/14/21 图1.1–3 虚线返回、橙色写入和 T8 转 ready 缩小可辨"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9–26 today 和 ready 的差别由前置卡决定。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–26 先圈票再改 T5 再绑定目标。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p9–26 独写 entry 后 independent 先拒再批，未测后 PASS R4，保存1。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p9–26 11/14/21 图1.1–3 虚线返回、橙色写入和 T8 转 ready 缩小可辨。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p9–26 同号 T8 和 B/D 大小写排除首项。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p9–26 R7 已关 X2 不符，题近示范，加两命中再验顺序。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p9–26 交接表分路径写入测试。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p9–26 保存后接项目配置。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p9–26 解释器定义冗长，给熟手跳到 check-start 再试。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p9–26 加注释旧批准过期，参考实跑保留注释。"
+    }
+  }
+}

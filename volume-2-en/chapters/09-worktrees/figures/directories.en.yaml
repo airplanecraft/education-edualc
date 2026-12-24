@@ -1,0 +1,6 @@
+{
+  "a": "Practice root",
+  "b": "├ main / cli_view.py",
+  "c": "├ cli / cli_view.py",
+  "d": "└ board / cli_view.py"
+}

@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Copy the assembly directory and change one module in the copy. Write a read-only checker for every file digest listed under installed, then compare your approach with the solution.",
+      "done": "Identify the changed file in the copy and show that every listed file in the original matches.",
+      "solution": "solutions/ch13_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "From the receiving directory, check the import origin with the new interpreter. Record its environment prefix and the resolved module path.",
+      "done": "Run outside the development tree and provide the interpreter path, environment prefix and actual imported file.",
+      "solution": "solutions/ch13_ex2.py"
+    }
+  ]
+}

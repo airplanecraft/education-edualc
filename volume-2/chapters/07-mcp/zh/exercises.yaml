@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "为 Mobile 加一条条件，指定团队服务读取它。",
+      "done": "能发现工具并看到新增条件。",
+      "solution": "solutions/ch07_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "把 Web 的合法回复交给等待 API 的调用者。",
+      "done": "能指出阻断清单生成的检查。",
+      "solution": "solutions/ch07_ex2.py"
+    }
+  ]
+}

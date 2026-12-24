@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "06-hooks": "第6章 冻结PDF p93–109 代理顺读关键段与全部图题，实跑start/check-start。demo 6.3 见 untested、failed、passed。未补 before_tool 的 start 直接 probe timeout 卡在占位；end 同命令有 timeout、expired。 实操只覆盖所列项目，其他判断为推演。最有帮助的是写对了为什么检查还红？ 优先改「运行 python lab.py probe timeout」直接跳跑会撞占位。加依赖清单，按前节补齐再测。"
+  },
+  "figures": [
+    "第6章 冻结PDF p93–109 图6.1起依序见p95/104/105 批后复核，最长三秒，版本不符即过期。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第6章 冻结PDF p93–109 工具钩子在约定入口检查。报告绑定当时输入、期望和检查器版本，过期不能当失败。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第6章 冻结PDF p93–109 5章写下的批准要求在这里落实为两次决定。直接跳跑会撞占位。加依赖清单，按前节补齐再测。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第6章 冻结PDF p93–109 demo 6.3 见 untested、failed、passed。未补 before_tool 的 start 直接 probe timeout 卡在占位；end 同命令有 timeout、expired。直接跳跑会撞占位。加依赖清单，按前节补齐再测。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第6章 冻结PDF p93–109 图6.1起依序见p95/104/105 批后复核，最长三秒，版本不符即过期。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第6章 冻结PDF p93–109 只改期望时保留原写入记录。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第6章 冻结PDF p93–109 盲答6/6，逐题引文见beginner-trial.md。6.6过期和失败易混，改规则后复述差别。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第6章 冻结PDF p93–109 章末复述：空项目被挡后用错期望制造失败，重新授权复测。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第6章 冻结PDF p93–109 5章写下的批准要求在这里落实为两次决定。 空项目被挡后用错期望制造失败，重新授权复测。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第6章 冻结PDF p93–109 写对了为什么检查还红？"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第6章 冻结PDF p93–109 只改期望时保留原写入记录。 据此改输入后逐项比对。"
+    }
+  }
+}

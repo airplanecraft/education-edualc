@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Start with the unfixed copy. Choose two tasks with the same title, write an independent expectation, and demonstrate the failure. Trace the caller, review and approve a fix, and separately approve a retest. Substitute the previous report for the current one.",
+      "done": "Supply the required IDs, passed and missing IDs from both runs, versions, and run IDs. Delivery must stop after you substitute the previous report.",
+      "solution": "solutions/ch09_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Ask a partner to shuffle the records for empty discovery, a skipped required test, and a timeout. Write the next action for each. Repeat in another order, then restore and run the required check.",
+      "done": "Identify all three states each time. The final success list includes the required ID.",
+      "solution": "solutions/ch09_ex2.py"
+    }
+  ]
+}

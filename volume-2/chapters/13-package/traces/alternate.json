@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "13-package",
+  "recordedAt": "2026-12-23T00:00:42.540136+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "model": "none",
+  "command": [
+    "python",
+    "lab.py",
+    "handoff-check",
+    "--target",
+    "delivered",
+    "--profile",
+    "alternate"
+  ],
+  "entry": "kit/receiver.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "PASS API ['T8'] [] <temporary-path>/board.html\nPASS Docs [] [] <temporary-path>/board.html\nPASS Web ['T8'] [] <temporary-path>/board.html\n"
+    }
+  ]
+}

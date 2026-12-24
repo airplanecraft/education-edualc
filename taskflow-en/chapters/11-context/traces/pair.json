@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "11-context",
+  "recordedAt": "2026-12-22T11:43:32.362825+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "solutions/ch11_ex2.py"
+  ],
+  "env": {},
+  "entry": "solutions/ch11_ex2.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Reserve the complete call and receipt before packing history.\nBook: Chapter 11, section 11.1\nRun: python solutions/ch11_ex2.py\n\"\"\"\nfrom pathlib import Path\nimport sys\n\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"ch11/end\"))\nfrom edualc.context import chars, msg, pack\n\ncall = {\"role\": \"assistant\", \"tool_calls\": [{\"id\": \"read-7\"}]}\nreceipt = {\"role\": \"tool\", \"tool_call_id\": \"read-7\", \"content\": \"FAIL case-17\"}\nrequired = [msg(\"system\", \"Report evidence.\"), call, receipt, msg(\"user\", \"Review failure\")]\nfor limit in (chars(required) + 60, chars(required) + 59):\n    try:\n        messages, _ = pack(required, [], limit, 60)\n        print(messages[1][\"tool_calls\"][0][\"id\"], messages[2][\"tool_call_id\"])\n    except ValueError as error:\n        print(error)\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "read-7 read-7\nNarrow the task.\n"
+    }
+  ]
+}

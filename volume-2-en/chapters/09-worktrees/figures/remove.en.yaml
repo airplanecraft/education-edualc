@@ -1,0 +1,6 @@
+{
+  "a": "Before removal: cli clean",
+  "b": "Remove: git worktree remove",
+  "c": "Trees: git worktree list",
+  "d": "Commit: git rev-parse cli"
+}

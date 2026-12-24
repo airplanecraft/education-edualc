@@ -1,0 +1,6 @@
+{
+  "a": "Terminal starts client",
+  "b": "Client starts server",
+  "c": "stdin carries request",
+  "d": "stdout carries reply"
+}

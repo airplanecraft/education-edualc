@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "p27-41 end测试OK，按p39恢复设置。换条件推演或实测见迁移项。用户写项目读，启动改名也不扩大"
+  },
+  "figures": [
+    "p27-41 缩看图按章内顺序，框内关键词可辨。30/33/36 启动优先，仅双写可写，现场才联网"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p27-41 普通配置取首个，权限取交集"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p27-41 先验证Wbe再谈覆盖。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p27-41 end测试OK，按p39恢复设置。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p27-41 30/33/36 启动优先，仅双写可写，现场才联网"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p27-41 合法TOML可指错项目"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p27-41 2.1–6仅二选一可猜。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p27-41 需翻p30找优先次序。单靠章末不足，补一行上述判断，合书复述。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p27-41 p39要求保存，此前言易误读。可能错用前置，补一句适用范围，从前言重新走到本节。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p27-41 已有TOML经验会略读引号。熟手重复阅读，标跳读位置后直接试变式。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p27-41 用户写项目读，启动改名也不扩大"
+    }
+  },
+  "blockers": [],
+  "best": "合法TOML可指错项目",
+  "priority": "p39要求保存，此前言易误读",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

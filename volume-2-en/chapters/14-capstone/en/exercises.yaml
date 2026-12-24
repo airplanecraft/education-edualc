@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Start a fresh pair and approve the other role first. Exit after its write, predict both pending actions on paper, then check workers.json.",
+      "done": "Identify the role awaiting a test and the role awaiting a write. On resume, use the fresh request number.",
+      "solution": "solutions/ch14_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "In a copy of the blind data, mark the Mobile prerequisite M2 as done. Record both column predictions before testing Mobile and Archive.",
+      "done": "Explain which card has just become ready and why Archive still has two empty columns.",
+      "solution": "solutions/ch14_ex2.py"
+    }
+  ]
+}

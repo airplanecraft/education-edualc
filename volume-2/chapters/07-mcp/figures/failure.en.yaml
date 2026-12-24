@@ -1,0 +1,6 @@
+{
+  "a": "Await lookup",
+  "b": "Deadline expires",
+  "c": "Discard stale result",
+  "d": "Reconnect and query"
+}

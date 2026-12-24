@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "p94-110 end见timeout和expired。换条件推演或实测见迁移项。只换检查器仍需重测"
+  },
+  "figures": [
+    "p94-110 缩看图按章内顺序，框内关键词可辨。95/104/105 另批写后检查，父等三秒，规则变则过期"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p94-110 已写和已测各一格"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p94-110 预览再复核再执行。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p94-110 end见timeout和expired。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p94-110 95/104/105 另批写后检查，父等三秒，规则变则过期。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p94-110 只改版本使旧结果失效"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p94-110 6.4必须保留写入事实。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p94-110 p108失败再调整期望"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p94-110 钩子可接插件"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p94-110 过期与失败区别有用"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p94-110 只换检查器仍需重测"
+    }
+  },
+  "blockers": [],
+  "best": "只改版本使旧结果失效",
+  "priority": "95/104/105 另批写后检查，父等三秒，规则变则过期",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

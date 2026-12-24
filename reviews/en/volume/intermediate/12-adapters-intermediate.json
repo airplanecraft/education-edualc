@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "12-adapters": "p212–233 中级代理阅读。实测沿用上轮，终版复核页面和题解。p212 先看录制再 p218 转换工具结果。推演 A/B 逆序按 ID 配对不读盘，双协议各读一次。两个假值互换才暴露路由错。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是同值假凭据会遮蔽选错配置。优先改进 p232 可凭排除法选离线含义；给两份发送记录，复验能否分开统计读取和模型轮次"
+  },
+  "figures": [
+    "图12.1–4，页 214, 217, 223, 231，缩小后标签和方向可辨。p217 Anthropic 用 user 携带结果"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p212–233 协议转换不改变本地读取次数"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p212 先看录制再 p218 转换工具结果"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p212–233 推演 A/B 逆序按 ID 配对不读盘，双协议各读一次。两个假值互换才暴露路由错。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图12.1–4，页 214, 217, 223, 231，缩小后标签和方向可辨。p217 Anthropic 用 user 携带结果"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p212–233 同值假凭据会遮蔽选错配置"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p232 可凭排除法选离线含义；给两份发送记录，复验能否分开统计读取和模型轮次"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p231 依据末图可重新判断，协议转换不改变本地读取次数"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p212–233 p231 核查协议后仍需验证安装"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p212–233 值得继续追查，同值假凭据会遮蔽选错配置"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p212–233 推演 A/B 逆序按 ID 配对不读盘，双协议各读一次。两个假值互换才暴露路由错。"
+    }
+  }
+}

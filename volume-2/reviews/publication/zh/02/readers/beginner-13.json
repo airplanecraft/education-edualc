@@ -1,0 +1,59 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "13-package": "p215–231。从编号快照到冻结交付。实跑参考包验收，W2 被拒，W3 重提，恢复 W6 写 W7 测。自建报告才给毕业使用。MINOR p221 “/approve W2”。故意犯错说明翻页才见，提前标反例后复问旧号是否有效。"
+  },
+  "figures": [
+    "图13.1 p216 收据",
+    "图13.2 p218 三类文件",
+    "图13.3 p219 导入",
+    "图13.4 p223 拒绝无结果",
+    "图13.5 p227 四件"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第13章 p215–231。构建清单记录来源和摘要，wheel 是可分发安装文件，导入来源指解释器实际找到的位置。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第13章 p215–231。从编号快照到冻结交付。"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "第13章 p215–231。实跑参考包验收，W2 被拒，W3 重提，恢复 W6 写 W7 测。p221 “/approve W2”。故意犯错说明翻页才见，提前标反例后复问旧号是否有效。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第13章 p215–231。216 收据，218 三类文件，219 导入，223 拒绝无结果，227 四件。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第13章 p215–231。历史读取结果不能算本轮。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第13章 p215–231。改一份副本查摘要能诊断。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第13章 p215–231。能分清四件与临时环境。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第13章 p215–231。自建报告才给毕业使用。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第13章 p215–231。旧号还会放行吗。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第13章 p215–231。包名相同仍要验摘要。"
+    }
+  }
+}

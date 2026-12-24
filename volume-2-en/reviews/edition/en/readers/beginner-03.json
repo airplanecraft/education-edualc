@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "p41–58 初学者代理，未注明实跑处为推演。日志逐行存事件，检查点同时记累计状态与下次字节位置，分叉复制计划但共用卡片。预期拒绝后待办从一变零，已写未测请求测试。实跑两个 demo 显示 W1 写入及 request a new test。演示写完仅建议测试。MINOR p51 “Follow both paths” 图中只有纵列，补两支指同一文件再数路径。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p42 图3.1 缩页可辨 写完缺测",
+    "p47 图3.2 缩页可辨 三分支",
+    "p51 图3.3 缩页可辨 共用卡片",
+    "p54 图3.4 缩页可辨 拒绝清零"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p41–58 日志不能代替现状。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p41–58 追加后读再恢复。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p41–58 演示写完仅建议测试。p51 “Follow both paths” 图中只有纵列，补两支指同一文件再数路径。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p41–58 p42 图3.1 缩页可辨 写完缺测、p47 图3.2 缩页可辨 三分支、p51 图3.3 缩页可辨 共用卡片、p54 图3.4 缩页可辨 拒绝清零。p51 “Follow both paths” 图中只有纵列，补两支指同一文件再数路径。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p41–58 同为 W1 需会话号。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p41–58 3.2 需补累计状态。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p41–58 交班三列能定下一步。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p41–58 续接压缩历史。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p41–58 关机前是否已写值得追查。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p41–58 第三版本保留评论。"
+    }
+  }
+}

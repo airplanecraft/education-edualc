@@ -1,0 +1,39 @@
+check: ok (14 chapters, en, 0 warning(s))
+01-first 5 7 6 2
+02-config 4 5 6 2
+03-sessions 5 8 6 2
+04-memory 5 11 6 2
+05-skills 4 7 6 2
+06-hooks 4 7 6 2
+07-mcp 5 10 6 2
+08-plugins 4 6 6 2
+09-worktrees 5 5 6 2
+10-sidebar 4 8 6 2
+11-workers 7 6 6 2
+12-evals 6 7 6 2
+13-package 6 8 6 2
+14-capstone 4 4 6 2
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+Pages:           247
+   2  Annotation    https://github.com/airplanecraft/books-edualc-2/tree/main
+edualc-volume-2-en poppler 140 blocks 354 lines 0 differences
+edualc-volume-2-en pdfkit 140 blocks 354 lines 0 differences
+edualc-volume-2-en epub 140 blocks 354 lines 0 differences
+images broken pre overflow_px [ 50, 0, 190, 0 ]
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+Pages:           66
+   2  Annotation    https://github.com/airplanecraft/books-edualc-2/tree/main
+edualc-volume-2-en-preview poppler 31 blocks 93 lines 0 differences
+edualc-volume-2-en-preview pdfkit 31 blocks 93 lines 0 differences
+edualc-volume-2-en-preview epub 31 blocks 93 lines 0 differences
+images broken pre overflow_px [ 11, 0, 44, 0 ]
+edualc-volume-2-en cover and repo verified
+All 14 titles in sample PDF and EPUB
+edualc-volume-2-en-preview cover and repo verified
+book-v2-ch14.4 tracked files matched 258
+Trace entries, Python and SDK versions matched
+edualc-volume-2-en English content, answer count and chapter links verified
+edualc-volume-2-en-preview English content, answer count and chapter links verified
+593 lines and inline commands

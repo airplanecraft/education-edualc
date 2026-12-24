@@ -1,0 +1,12 @@
+{
+  "title": "Undo in the same session",
+  "a0": "Update",
+  "b0": "Save A and B",
+  "c0": "Disk now holds B",
+  "a1": "Preview undo",
+  "b1": "Disk still holds B",
+  "c1": "Show B to A",
+  "a2": "Approve again",
+  "b2": "Read B again",
+  "c2": "Restore A, clear history"
+}

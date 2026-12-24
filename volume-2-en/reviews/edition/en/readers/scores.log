@@ -1,0 +1,16 @@
+check: ok (14 chapters, en, 0 warning(s))
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,98],"average":97.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[96,97],"average":96.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,97],"average":97}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[99,99],"average":99}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[96,98],"average":97}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,98],"average":97.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,98],"average":97.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[94,97],"average":95.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,99],"average":98}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[96,96],"average":96}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,98],"average":97.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[98,99],"average":98.5}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[96,98],"average":97}
+{"stage":"chapter","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[98,98],"average":98}
+{"stage":"book","sha256":"ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3","totals":[97,97],"average":97}

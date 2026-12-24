@@ -1,0 +1,248 @@
+[
+  {
+    "id": "llm",
+    "en": "Large language model",
+    "zh": "大语言模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "agent",
+    "en": "Coding agent",
+    "zh": "编程助手",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "tool",
+    "en": "Tool",
+    "zh": "工具",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "stand-in",
+    "en": "Stand-in model",
+    "zh": "替身模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "chat",
+    "en": "Chat model",
+    "zh": "聊天模型",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "message",
+    "en": "Message",
+    "zh": "消息",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "role",
+    "en": "Role",
+    "zh": "角色",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "gateway",
+    "en": "Gateway",
+    "zh": "网关",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "api",
+    "en": "Application programming interface",
+    "zh": "API",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "schema",
+    "en": "Tool declaration",
+    "zh": "工具声明",
+    "introducedIn": "03-tools"
+  },
+  {
+    "id": "validation",
+    "en": "Argument validation",
+    "zh": "参数校验",
+    "introducedIn": "03-tools"
+  },
+  {
+    "id": "call-id",
+    "en": "Call ID",
+    "zh": "调用标识",
+    "introducedIn": "03-tools"
+  },
+  {
+    "id": "loop",
+    "en": "Agent loop",
+    "zh": "智能体循环",
+    "introducedIn": "04-loop"
+  },
+  {
+    "id": "turn",
+    "en": "Turn",
+    "zh": "轮次",
+    "introducedIn": "04-loop"
+  },
+  {
+    "id": "stop",
+    "en": "Stop condition",
+    "zh": "停止条件",
+    "introducedIn": "04-loop"
+  },
+  {
+    "id": "event",
+    "en": "Event",
+    "zh": "事件",
+    "introducedIn": "05-cli"
+  },
+  {
+    "id": "step",
+    "en": "Single stepping",
+    "zh": "单步执行",
+    "introducedIn": "05-cli"
+  },
+  {
+    "id": "profile",
+    "en": "Model profile",
+    "zh": "模型档案",
+    "introducedIn": "05-cli"
+  },
+  {
+    "id": "source-hit",
+    "en": "Source hit",
+    "zh": "源码命中",
+    "introducedIn": "06-search"
+  },
+  {
+    "id": "entry-import",
+    "en": "Entry import",
+    "zh": "入口导入",
+    "introducedIn": "06-search"
+  },
+  {
+    "id": "symlink",
+    "en": "Symbolic link",
+    "zh": "符号链接",
+    "introducedIn": "06-search"
+  },
+  {
+    "id": "policy",
+    "en": "Permission policy",
+    "zh": "许可规则",
+    "introducedIn": "07-policy"
+  },
+  {
+    "id": "proposal",
+    "en": "Proposal",
+    "zh": "操作提议",
+    "introducedIn": "07-policy"
+  },
+  {
+    "id": "approval",
+    "en": "Approval",
+    "zh": "单次批准",
+    "introducedIn": "07-policy"
+  },
+  {
+    "id": "diff",
+    "en": "Diff",
+    "zh": "差异",
+    "introducedIn": "08-edit"
+  },
+  {
+    "id": "patch",
+    "en": "Source patch",
+    "zh": "补丁",
+    "introducedIn": "08-edit"
+  },
+  {
+    "id": "base",
+    "en": "Base version",
+    "zh": "基线",
+    "introducedIn": "08-edit"
+  },
+  {
+    "id": "undo",
+    "en": "Undo",
+    "zh": "撤销",
+    "introducedIn": "08-edit"
+  },
+  {
+    "id": "assertion",
+    "en": "Assertion",
+    "zh": "断言",
+    "introducedIn": "09-tests"
+  },
+  {
+    "id": "subprocess",
+    "en": "Subprocess",
+    "zh": "子进程",
+    "introducedIn": "09-tests"
+  },
+  {
+    "id": "test-evidence",
+    "en": "Test evidence",
+    "zh": "测试证据",
+    "introducedIn": "09-tests"
+  },
+  {
+    "id": "project-rule",
+    "en": "Project rule",
+    "zh": "项目约定",
+    "introducedIn": "10-rules"
+  },
+  {
+    "id": "snapshot",
+    "en": "Request snapshot",
+    "zh": "请求快照",
+    "introducedIn": "11-context"
+  },
+  {
+    "id": "reserve",
+    "en": "Reply reserve",
+    "zh": "回复预留",
+    "introducedIn": "11-context"
+  },
+  {
+    "id": "compact",
+    "en": "Traceable summary",
+    "zh": "可追溯摘要",
+    "introducedIn": "11-context"
+  },
+  {
+    "id": "provider-adapter",
+    "en": "Provider adapter",
+    "zh": "厂商适配器",
+    "introducedIn": "12-adapters"
+  },
+  {
+    "id": "wheel",
+    "en": "Wheel",
+    "zh": "安装包",
+    "introducedIn": "13-install"
+  },
+  {
+    "id": "entry-point",
+    "en": "Entry point",
+    "zh": "命令入口",
+    "introducedIn": "13-install"
+  },
+  {
+    "id": "install-record",
+    "en": "Installation record",
+    "zh": "安装记录",
+    "introducedIn": "13-install"
+  },
+  {
+    "id": "handoff",
+    "en": "Handoff",
+    "zh": "交接验收",
+    "introducedIn": "14-project"
+  },
+  {
+    "id": "stable-order",
+    "en": "Stable order",
+    "zh": "稳定次序",
+    "introducedIn": "14-project"
+  }
+]

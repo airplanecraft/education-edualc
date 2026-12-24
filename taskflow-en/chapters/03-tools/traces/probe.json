@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "03-tools",
+  "recordedAt": "2026-12-22T11:12:29.135269+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "model": "deepseek-flash",
+  "command": [
+    "-m",
+    "edualc",
+    "probe",
+    "--replay"
+  ],
+  "entry": "ch03/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Route commands for this chapter.\nBook: Chapter 3, section 3.1\nRun: python lab.py test\n\"\"\"\nimport json\nimport sys\nfrom pathlib import Path\nfrom .chat import build_messages, read_reply, reply\nfrom .tools import TOOLS, dispatch\n\n\ndef probe(args):\n    if args == [\"--replay\"]:\n        path = Path(__file__).with_name(\"probe.json\")\n        turn = json.loads(path.read_text(encoding=\"utf-8\"))\n        message = read_reply(turn[\"response\"])\n    elif len(args) == 2 and args[0] == \"--live\":\n        message = reply(build_messages(args[1]), TOOLS)\n    else:\n        raise ValueError('Use probe --replay or probe --live \"question\".')\n    print(json.dumps(message, ensure_ascii=False, indent=2))\n    calls = message.get(\"tool_calls\", [])\n    if not calls:\n        print(\"No tool requested. No file read.\")\n    for result in dispatch(calls):\n        print(json.dumps(result, ensure_ascii=False))\n\n\nif __name__ == \"__main__\":\n    try:\n        if sys.argv[1:2] != [\"probe\"]:\n            raise ValueError(\"Choose probe.\")\n        probe(sys.argv[2:])\n    except (OSError, ValueError) as error:\n        raise SystemExit(str(error))\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "{\n  \"role\": \"assistant\",\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"index\": 0,\n      \"id\": \"call_00_7V0cF8fXQhc1nyzK0nXh4029\",\n      \"type\": \"function\",\n      \"function\": {\n        \"name\": \"read_line\",\n        \"arguments\": \"{\\\"key\\\": \\\"line\\\"}\"\n      }\n    }\n  ]\n}\n{\"role\": \"tool\", \"tool_call_id\": \"call_00_7V0cF8fXQhc1nyzK0nXh4029\", \"content\": \"\\\"\\\"\\\"Return matching task IDs.\\nBook: Chapter 3, section 3.1\\nRun: python lab.py test\\n\\\"\\\"\\\"\\ndef search(tasks, query):\\n    matches = []\\n    for task in tasks:\\n        if query.lower() in task[\\\"title\\\"].lower():\\n            matches.append(task[\\\"id\\\"])\\n    return matches\\n\"}\n"
+    }
+  ]
+}

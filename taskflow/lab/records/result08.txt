@@ -1,0 +1,45 @@
+FF..
+======================================================================
+FAIL: test_hide_done_login (test_search.SearchTests.test_hide_done_login)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/tmp.SpyVn8YRtO/checks/test_search.py", line 25, in test_hide_done_login
+    self.assertEqual(search(self.tasks, "Login"), ["T2"])
+AssertionError: Lists differ: ['T1', 'T2'] != ['T2']
+
+First differing element 0:
+'T1'
+'T2'
+
+First list contains 1 additional elements.
+First extra element 1:
+'T2'
+
+- ['T1', 'T2']
++ ['T2']
+
+======================================================================
+FAIL: test_keep_input_order (test_search.SearchTests.test_keep_input_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/tmp.SpyVn8YRtO/checks/test_search.py", line 30, in test_keep_input_order
+    self.assertEqual(search(tasks, "report"), ["T9", "T4"])
+AssertionError: Lists differ: ['T9', 'T6', 'T4'] != ['T9', 'T4']
+
+First differing element 1:
+'T6'
+'T4'
+
+First list contains 1 additional elements.
+First extra element 2:
+'T4'
+
+- ['T9', 'T6', 'T4']
+?        ------
+
++ ['T9', 'T4']
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+FAILED (failures=2)

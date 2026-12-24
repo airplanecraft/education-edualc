@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "07-mcp",
+  "recordedAt": "2026-12-23T03:24:56.519147+00:00",
+  "model": "none",
+  "framework": "MCP Python SDK",
+  "frameworkVersion": "2.3.0",
+  "command": [
+    "python",
+    "lab.py",
+    "probe",
+    "rules"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch07/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run local chapter probes and student checks.\nBook: Chapter 7, section 7.1\nRun: python lab.py probe rules\n\"\"\"\nimport asyncio\nimport importlib.metadata\nimport sys\nimport unittest\nfrom pathlib import Path\n\n\nasync def probe(args):\n    from bridge import disconnect, request\n    from client import resolve, validate\n    if args == [\"disconnect\"]:\n        return await disconnect()\n    if args == [\"rules\"]:\n        print(await request(\"team\", \"Web\"))\n    elif args == [\"server\"]:\n        print(await request(\"team\"))\n    else:\n        names = []\n        for service in (\"team\", \"archive\"):\n            for tool, schema in (await request(service)).items():\n                names.append(f\"{service}:{tool}\")\n                if args == [\"list\"]:\n                    print(names[-1], schema)\n        if args != [\"list\"]:\n            service = resolve(names, args[0]).split(\":\")[0]\n            print(validate(await request(service, args[1]), args[1]))\n\n\n# region: text\ndef check_text():\n    from tempfile import TemporaryDirectory\n    from client import validate\n    with TemporaryDirectory() as folder:\n        reply = dict(project=\"API\", version=\"v1\", found=True,\n                     conditions=[\"Write a file outside the project\"])\n        print(validate(reply, \"API\"))\n        print(len(list(Path(folder).iterdir())))\n# endregion\n\n\ndef main(args):\n    if args == [\"probe\", \"text\"]:\n        check_text()\n    elif args == [\"check-start\"]:\n        print(Path(__file__).resolve().parent, sys.executable)\n        print(\"mcp\", importlib.metadata.version(\"mcp\"))\n    elif args == [\"test\", \"all\"]:\n        unittest.main(module=\"test_client\", argv=[\"test_client\"], exit=True)\n    elif args[:1] in ([\"probe\"], [\"/mcp\"]):\n        try:\n            asyncio.run(probe(args[1:]))\n        except ValueError as error:\n            raise SystemExit(str(error))\n    else:\n        raise SystemExit(\"Use check-start, test all, probe rules|server|disconnect, /mcp list or /mcp SERVICE:rules PROJECT\")\n\n\nif __name__ == \"__main__\":\n    main(sys.argv[1:])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "{'project': 'Web', 'version': 'v1', 'found': True, 'conditions': ['Review the page sketch']}\n"
+    }
+  ]
+}

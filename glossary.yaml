@@ -1,0 +1,92 @@
+[
+  {
+    "id": "llm",
+    "en": "Large language model",
+    "zh": "大语言模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "agent",
+    "en": "Coding agent",
+    "zh": "编程助手",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "tool",
+    "en": "Tool",
+    "zh": "工具",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "stand-in",
+    "en": "Stand-in model",
+    "zh": "替身模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "chat",
+    "en": "Chat model",
+    "zh": "聊天模型",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "message",
+    "en": "Message",
+    "zh": "消息",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "role",
+    "en": "Role",
+    "zh": "角色",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "gateway",
+    "en": "Gateway",
+    "zh": "网关",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "api",
+    "en": "Application programming interface",
+    "zh": "API",
+    "introducedIn": "02-chat"
+  },
+  {
+    "id": "schema",
+    "en": "Tool declaration",
+    "zh": "工具声明",
+    "introducedIn": "03-tools"
+  },
+  {
+    "id": "validation",
+    "en": "Argument validation",
+    "zh": "参数校验",
+    "introducedIn": "03-tools"
+  },
+  {
+    "id": "call-id",
+    "en": "Call ID",
+    "zh": "调用标识",
+    "introducedIn": "03-tools"
+  },
+  {
+    "id": "loop",
+    "en": "Agent loop",
+    "zh": "智能体循环",
+    "introducedIn": "04-loop"
+  },
+  {
+    "id": "turn",
+    "en": "Turn",
+    "zh": "轮次",
+    "introducedIn": "04-loop"
+  },
+  {
+    "id": "stop",
+    "en": "Stop condition",
+    "zh": "停止条件",
+    "introducedIn": "04-loop"
+  }
+]

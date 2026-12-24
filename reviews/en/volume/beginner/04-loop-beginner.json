@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "04-loop": "p61–80 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p63–78 实测 end 测试与 marker 一读成功。推演两轮 AA 读两次停重复，AB 耗尽；错 ID 不再读。p80 空模块重写跨度大，注明可沿用的模拟函数签名，再闭卷比较 AA 与 AB。"
+  },
+  "figures": [
+    "图 4.1–4.4，p63,67,72,78 缩略可辨主干。p72 AA 和 AB 分支不同"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p61–80 我能解释按轮扣额度，按 ID 配回执。文件每轮变动仍受预算限制。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p63 至 p78 先看图再核对动作。p63–78 实测 end 测试与 marker 一读成功。推演两轮 AA 读两次停重复，AB 耗尽；错 ID 不再读。p80 空模块重写跨度大，注明可沿用的模拟函数签名，再闭卷比较 AA 与 AB。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p63–78 实测 end 测试与 marker 一读成功。推演两轮 AA 读两次停重复，AB 耗尽；错 ID 不再读。p80 空模块重写跨度大，注明可沿用的模拟函数签名，再闭卷比较 AA 与 AB。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 4.1–4.4，p63,67,72,78 缩略可辨主干。p72 AA 和 AB 分支不同"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p61–80 能用反例判断，文件每轮变动仍受预算限制。"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p79–80 独答六题见 blind.md。p63–78 实测 end 测试与 marker 一读成功。推演两轮 AA 读两次停重复，AB 耗尽；错 ID 不再读。p80 空模块重写跨度大，注明可沿用的模拟函数签名，再闭卷比较 AA 与 AB。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p78 回顾能复述“按轮扣额度，按 ID 配回执”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p61 起点到 p80 的练习，p63–78 实测 end 测试与 marker 一读成功。推演两轮 AA 读两次停重复，AB 耗尽；错 ID 不再读。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p72 AA 和 AB 分支不同。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "文件每轮变动仍受预算限制。p63–78 实测 end 测试与 marker 一读成功。推演两轮 AA 读两次停重复，AB 耗尽；错 ID 不再读。"
+    }
+  }
+}

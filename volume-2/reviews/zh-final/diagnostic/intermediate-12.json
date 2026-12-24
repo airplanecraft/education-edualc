@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "p196-211 start合并两项check通过，assess API与Docs两栏失败。换条件推演或实测见迁移项。两端同逆序实抓cli与board-ready"
+  },
+  "figures": [
+    "p196-211 缩看图按章内顺序，框内关键词可辨。197/199/204 main HEAD，标题API数据Web，双退出才停表"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p196-211 独立预期拦两端同错"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p196-211 直接从完成分支切入"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p196-211 start合并两项check通过，assess API与Docs两栏失败"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p196-211 197/199/204 main HEAD，标题API数据Web，双退出才停表。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p196-211 Docs空也带出Web"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p196-211 12.1练习题解同漏T9抓两栏"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p196-211 逆序反例确实抓到两端"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p196-211 兑现p3悬念，保存评估器"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p196-211 绿灯和真实入口相反"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p196-211 两端同逆序实抓cli与board-ready"
+    }
+  },
+  "blockers": [],
+  "best": "Docs空也带出Web",
+  "priority": "197/199/204 main HEAD，标题API数据Web，双退出才停表",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

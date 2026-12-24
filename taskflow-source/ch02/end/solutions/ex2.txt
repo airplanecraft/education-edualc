@@ -1,0 +1,1 @@
+A replay mismatch occurs before any network call. An error object must be handled before indexing choices. Inspect the error message before deciding how to recover.

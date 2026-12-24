@@ -1,0 +1,15 @@
+{
+  "title": "A read across two rounds",
+  "a0": "Loop sends",
+  "b0": "Question and tools",
+  "c0": "Encode request",
+  "a1": "Provider replies",
+  "b1": "Action and ID",
+  "c1": "Decode reply",
+  "a2": "Local execution",
+  "b2": "Read file",
+  "c2": "Record result",
+  "a3": "Next request",
+  "b3": "Action and result",
+  "c3": "Matching IDs"
+}

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "03-tools": "p45–65 代理实测，两个zz号在分派时报distinct，未走文件读取。读盘与拒绝通过。盲答CAABAA，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p48 图3.1 缩页可辨，未登记不读盘",
+    "p51 图3.2 缩页可辨，先查工具请求",
+    "p63 图3.3 缩页可辨，回单用原编号"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p45–65 声明、执行、配对分开，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p45–65 声明、执行、配对分开，先看p60末项坏号会污染前半组，再独立判断3.2倒序按号恢复"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p45–65 读盘与拒绝通过。两个zz号在分派时报distinct，未走文件读取"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p48 图3.1 缩页可辨，未登记不读盘；p51 图3.2 缩页可辨，先查工具请求；p63 图3.3 缩页可辨，回单用原编号"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p60末项坏号会污染前半组，可对照两个zz号在分派时报distinct，未走文件读取"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p64–65 自测全对，3.2倒序按号恢复。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p63整组先验，能据此重判3.2倒序按号恢复"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p45–65 角色只标消息来源之后看声明、执行、配对分开。读盘与拒绝通过，下一章换到04-loop核对预算按模型请求计"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p60末项坏号会污染前半组，同名调用迫使我找唯一编号"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p45–65 两个zz号在分派时报distinct，未走文件读取，据此判断声明、执行、配对分开"
+    }
+  }
+}

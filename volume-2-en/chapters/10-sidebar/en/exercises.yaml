@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Enable the sidebar at 72 columns and record the conversation width. Repeat at 96 columns.",
+      "done": "Give both widths and the assistant command that locates uncommitted changes in the narrow window.",
+      "solution": "solutions/ch10_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Deliver a successful snapshot and then a failed result. Record the last success time and history after each.",
+      "done": "Use the two records to show whether the failure produced a removal event.",
+      "solution": "solutions/ch10_ex2.py"
+    }
+  ]
+}

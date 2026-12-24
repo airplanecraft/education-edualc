@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "10-rules": "p176–193 中级代理阅读。实测沿用上轮，终版复核页面和题解。p183 先找来源再 p187 检查审批。推演 archive 分行，reports 给 2，交付仍缺 TASK-104 TASK-217。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是返回正确数量仍缺完整 ID。优先改进 p192 可凭题干复述；给两个实际目录规则，复验能否指出最后生效的文件"
+  },
+  "figures": [
+    "图10.1–3，页 178, 183, 191，缩小后标签和方向可辨。p178 清历史保留旧事件"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p176–193 目录偏好只能控制格式"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p183 先找来源再 p187 检查审批"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p176–193 推演 archive 分行，reports 给 2，交付仍缺 TASK-104 TASK-217。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图10.1–3，页 178, 183, 191，缩小后标签和方向可辨。p178 清历史保留旧事件"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p176–193 返回正确数量仍缺完整 ID"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p192 可凭题干复述；给两个实际目录规则，复验能否指出最后生效的文件"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p191 依据末图可重新判断，目录偏好只能控制格式"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p176–193 p191 核对消息来源后可追请求快照"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p176–193 值得继续追查，返回正确数量仍缺完整 ID"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p176–193 推演 archive 分行，reports 给 2，交付仍缺 TASK-104 TASK-217。"
+    }
+  }
+}

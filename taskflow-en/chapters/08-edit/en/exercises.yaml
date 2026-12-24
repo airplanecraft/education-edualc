@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Repair, undo, and repair again in one session. Check the open tasks T90 and T40.",
+      "done": "Both complete IDs appear in input order. The completed task with the matching title is absent.",
+      "solution": "solutions/ch08_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "After preview, append a comment before approving the original proposal.",
+      "done": "The assistant reports a conflict. The original condition and new comment both remain on disk.",
+      "solution": "solutions/ch08_ex2.py"
+    }
+  ]
+}

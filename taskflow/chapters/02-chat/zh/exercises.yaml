@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "自选两项新任务，首问写任务编号，第二问只说“其中哪项”。先用 inspect 查看两问。回放时只输入新首问，观察停在哪里。再启动回放，沿用录制的首问，只换追问。",
+      "done": "第二问没有任务编号，首问仍在列表中；新题与录制不匹配。",
+      "solution": "solutions/ch02_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "给同学两张打乱的故障条：本机报告 Recording mismatch；另一张是人工响应 {\"error\":{\"message\":\"request denied\"}}。他会分别查哪里？",
+      "done": "能凭第一条辨认输入差异，凭第二条说明远端返回错误；不把错误当正文。",
+      "solution": "solutions/ch02_ex2.py"
+    }
+  ]
+}

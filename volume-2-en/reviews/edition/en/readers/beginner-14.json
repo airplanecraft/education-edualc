@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "14-capstone": "p225–238 初学者代理，未注明实跑处为推演。交付凭据联系构建和提交。board 先写则待测，cli 待写，M2 完成后 M3 解锁，Archive 仍空。实跑旧绑定探针 Wrong project registry，未自建整套毕业。参考实跑 board W4 写后 W7 测，cli W6 写 W8 测，Ops 错显 M1，修复后重装 blind 三组 PASS。p226 现明确选第7章含 MCP 的开发解释器，本轮复跑 check-start 与旧绑定探针，均符合预期。自测 6/6。"
+  },
+  "figures": [
+    "p227 图14.1 缩页可辨 三类项目",
+    "p231 图14.2 缩页可辨 重启看阶段",
+    "p234 图14.3 缩页可辨 换环境"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p225–238 自建与参考资格分清。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p226 从第13章两个解释器中独立选出带第7章 MCP 的开发环境，探针拒绝旧项目。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p225–238 参考实跑 board W4 写后 W7 测，cli W6 写 W8 测，Ops 错显 M1，修复后重装 blind 三组 PASS。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p227、231 项目与阶段可辨，p234 单看图14.3 易漏 delivered 和 lab.py，建议图内列全四项后合书复原。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p225–238 两张票数量不变身份变。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p237 二选一偏容易，建议把 p238 对换角色的审批前后记录纳入复验。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p225–238 收束从 diff 到接收。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p225–238 回扣首章票据。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p225–238 谁先写能否倒过来。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p225–238 M2 完成释放 M3。"
+    }
+  }
+}

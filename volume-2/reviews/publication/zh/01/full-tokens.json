@@ -1,0 +1,46 @@
+{
+  "start": "2026-12-23T01:46:18.000Z",
+  "rows": [
+    {
+      "role": "main",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T01:51:14.039Z",
+      "input_tokens": 4257841,
+      "cached_input_tokens": 4241472,
+      "output_tokens": 4054,
+      "reasoning_output_tokens": 210,
+      "total_tokens": 4261895,
+      "uncached_input_tokens": 16369
+    },
+    {
+      "role": "pub_zh_outline",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T01:48:38.535Z",
+      "input_tokens": 304750,
+      "cached_input_tokens": 272685,
+      "output_tokens": 3164,
+      "reasoning_output_tokens": 88,
+      "total_tokens": 307914,
+      "uncached_input_tokens": 32065
+    },
+    {
+      "role": "pub_zh_book",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T01:50:58.226Z",
+      "input_tokens": 1171428,
+      "cached_input_tokens": 1133360,
+      "output_tokens": 5954,
+      "reasoning_output_tokens": 73,
+      "total_tokens": 1177382,
+      "uncached_input_tokens": 38068
+    }
+  ],
+  "total": {
+    "input_tokens": 5734019,
+    "cached_input_tokens": 5647517,
+    "output_tokens": 13172,
+    "reasoning_output_tokens": 371,
+    "total_tokens": 5747191,
+    "uncached_input_tokens": 86502
+  }
+}

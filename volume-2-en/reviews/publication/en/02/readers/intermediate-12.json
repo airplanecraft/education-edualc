@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "p190–207 跳读完成分支再自写 evaluator。独填 start 双 PASS 后 API 仍显 Web，修复后三项目 PASS。逆序仅 board-ready，字符串 no 被拒。保存后组装。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "192/194/199 图12.1–3 标题 API 行 Web 及计时边界清晰，提交纵排易误判串行，改并列复核祖先"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p190–207 独立期望不同于两边一致。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p190–207 跳读完成分支再自写 evaluator。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p190–207 独填 start 双 PASS 后 API 仍显 Web，修复后三项目 PASS。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p190–207 192/194/199 图12.1–3 标题 API 行 Web 及计时边界清晰，提交纵排易误判串行，改并列复核祖先。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p190–207 同漏与冷启动能驳草率结论。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p190–207 共漏 T9 实得 cli board-ready，K7 拒 K8 批。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p190–207 关书逆序与字符串审批可验。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p190–207 保存后组装。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p190–207 前言悬念有错误文件。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p190–207 逆序仅 board-ready，字符串 no 被拒。"
+    }
+  }
+}

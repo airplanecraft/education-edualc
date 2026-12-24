@@ -1,0 +1,255 @@
+{
+  "ch01": {
+    "modules": [
+      "entry.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch01/README.md",
+      "ch01/end/edualc/__init__.py",
+      "ch01/end/edualc/__main__.py",
+      "ch01/end/entry.py",
+      "ch01/end/lab.py",
+      "ch01/end/messages.py",
+      "ch01/end/test_lab.py",
+      "ch01/end/training.py",
+      "ch01/end/views.py",
+      "ch01/end/workshop.py",
+      "ch01/start/edualc/__init__.py",
+      "ch01/start/edualc/__main__.py",
+      "ch01/start/entry.py",
+      "ch01/start/lab.py",
+      "ch01/start/messages.py",
+      "ch01/start/test_lab.py",
+      "ch01/start/training.py",
+      "ch01/start/views.py",
+      "ch01/start/workshop.py"
+    ]
+  },
+  "ch02": {
+    "modules": [
+      "project.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch02/README.md",
+      "ch02/end/console.py",
+      "ch02/end/edualc/__init__.py",
+      "ch02/end/edualc/__main__.py",
+      "ch02/end/historical.json",
+      "ch02/end/lab.py",
+      "ch02/end/project.py",
+      "ch02/end/sample.json",
+      "ch02/end/test_project.py",
+      "ch02/end/user/README.md",
+      "ch02/end/views.py",
+      "ch02/start/console.py",
+      "ch02/start/edualc/__init__.py",
+      "ch02/start/edualc/__main__.py",
+      "ch02/start/historical.json",
+      "ch02/start/lab.py",
+      "ch02/start/project.py",
+      "ch02/start/sample.json",
+      "ch02/start/test_project.py",
+      "ch02/start/user/README.md",
+      "ch02/start/views.py"
+    ]
+  },
+  "ch03": {
+    "modules": [
+      "session.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch03/README.md",
+      "ch03/end/lab.py",
+      "ch03/end/session.py",
+      "ch03/end/workshop.py",
+      "ch03/start/lab.py",
+      "ch03/start/session.py",
+      "ch03/start/workshop.py"
+    ]
+  },
+  "ch04": {
+    "modules": [
+      "memory.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch04/README.md",
+      "ch04/end/lab.py",
+      "ch04/end/memory.py",
+      "ch04/end/session.py",
+      "ch04/start/lab.py",
+      "ch04/start/memory.py",
+      "ch04/start/session.py"
+    ]
+  },
+  "ch05": {
+    "modules": [
+      "skills.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch05/README.md",
+      "ch05/end/lab.py",
+      "ch05/end/skills/isolation/SKILL.md",
+      "ch05/end/skills.py",
+      "ch05/end/workshop.py",
+      "ch05/start/lab.py",
+      "ch05/start/skills/isolation/SKILL.md",
+      "ch05/start/skills.py",
+      "ch05/start/workshop.py"
+    ]
+  },
+  "ch06": {
+    "modules": [
+      "hooks.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch06/README.md",
+      "ch06/end/hooks.py",
+      "ch06/end/lab.py",
+      "ch06/start/hooks.py",
+      "ch06/start/lab.py"
+    ]
+  },
+  "ch07": {
+    "modules": [
+      "client.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch07/README.md",
+      "ch07/end/bridge.py",
+      "ch07/end/client.py",
+      "ch07/end/lab.py",
+      "ch07/end/requirements.txt",
+      "ch07/end/server.py",
+      "ch07/end/test_client.py",
+      "ch07/start/bridge.py",
+      "ch07/start/client.py",
+      "ch07/start/lab.py",
+      "ch07/start/requirements.txt",
+      "ch07/start/server.py",
+      "ch07/start/test_client.py"
+    ]
+  },
+  "ch08": {
+    "modules": [
+      "edualc/plugin.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch08/README.md",
+      "ch08/end/broken_service.py",
+      "ch08/end/edualc/__init__.py",
+      "ch08/end/edualc/client.py",
+      "ch08/end/edualc/plugin.py",
+      "ch08/end/lab.py",
+      "ch08/end/pyproject.toml",
+      "ch08/end/requirements.txt",
+      "ch08/end/team-kit/plugin.toml",
+      "ch08/end/team-kit/review.md",
+      "ch08/end/team-kit/server.py",
+      "ch08/start/broken_service.py",
+      "ch08/start/edualc/__init__.py",
+      "ch08/start/edualc/client.py",
+      "ch08/start/edualc/plugin.py",
+      "ch08/start/lab.py",
+      "ch08/start/pyproject.toml",
+      "ch08/start/requirements.txt",
+      "ch08/start/team-kit/plugin.toml",
+      "ch08/start/team-kit/review.md",
+      "ch08/start/team-kit/server.py"
+    ]
+  },
+  "ch09": {
+    "modules": [
+      "trees.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch09/README.md",
+      "ch09/end/lab.py",
+      "ch09/end/trees.py",
+      "ch09/start/lab.py",
+      "ch09/start/trees.py",
+      "factory.py",
+      "fixture/check.py",
+      "fixture/core.py",
+      "fixture/main.py"
+    ]
+  },
+  "ch10": {
+    "modules": [
+      "sidebar.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch10/README.md",
+      "ch10/end/lab.py",
+      "ch10/end/screen.py",
+      "ch10/end/sidebar.py",
+      "ch10/start/lab.py",
+      "ch10/start/screen.py",
+      "ch10/start/sidebar.py",
+      "factory.py",
+      "fixture/check.py",
+      "fixture/core.py",
+      "fixture/main.py"
+    ]
+  },
+  "ch11": {
+    "modules": [
+      "workers.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch11/README.md",
+      "ch11/end/budget.py",
+      "ch11/end/engine.py",
+      "ch11/end/lab.py",
+      "ch11/end/workers.py",
+      "ch11/start/budget.py",
+      "ch11/start/engine.py",
+      "ch11/start/lab.py",
+      "ch11/start/workers.py",
+      "factory.py",
+      "fixture/check.py",
+      "fixture/core.py",
+      "fixture/main.py"
+    ]
+  },
+  "ch12": {
+    "modules": [
+      "evaluate.py"
+    ],
+    "clone": [
+      "modules.json",
+      "parts.py",
+      "ch12/README.md",
+      "ch12/crosscheck.py",
+      "ch12/end/evaluate.py",
+      "ch12/end/lab.py",
+      "ch12/start/evaluate.py",
+      "ch12/start/lab.py",
+      "factory.py",
+      "fixture/check.py",
+      "fixture/core.py",
+      "fixture/main.py"
+    ]
+  }
+}

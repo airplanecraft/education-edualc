@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "13-package": "p212-227 参考组装构建安装均0，site-packages/edualc，未全做mine。换条件推演或实测见迁移项。同解释器换cwd验导入"
+  },
+  "figures": [
+    "p212-227 缩看图按章内顺序，框内关键词可辨。213/215/216/219/223 追起点，目标分离，查导入，拒绝无结果，四件重建"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p212-227 源码、wheel、实际导入分离"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p212-227 需回找前十二份快照。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p212-227 参考组装构建安装均0，site-packages/edualc，未全做mine。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p212-227 213/215/216/219/223 追起点，目标分离，查导入，拒绝无结果，四件重建。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p212-227 同名包遮挡"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p212-227 13.3问实际导入但颜色选项太弱。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p212-227 换目录去掉开发树"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p212-227 前言保存起点矛盾到此显现。可能错用前置，补一句适用范围，从前言重新走到本节。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p212-227 拿走开发目录还有用吗"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p212-227 同解释器换cwd验导入"
+    }
+  },
+  "blockers": [],
+  "best": "同名包遮挡",
+  "priority": "前言保存起点矛盾到此显现",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

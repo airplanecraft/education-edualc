@@ -1,0 +1,13 @@
+Learning terminal. Type /help.
+learn> 1 1 1 model - script
+2 1 1 request read-1-1 tool proposed
+3 1 1 execute read-1-1 read
+4 1 1 return read-1-1 receipt
+5 1 1 request read-1-2 tool proposed
+6 1 1 execute read-1-2 no read
+7 1 1 return read-1-2 receipt
+8 1 2 model - script
+9 1 2 stop - answer
+Finished checking both receipts.
+learn> answer | reads=1 requests=2 history=6
+learn> 

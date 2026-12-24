@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "从新起点交付 today/main.py，另附版本、运行说明和独立核对结论。",
+      "done": "全部外部检查通过，验收者能复做封存样本。",
+      "solution": "solutions/ch14_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "构造两组首项相同、并列项交换的输入，各插入优先级 1 的已完成任务。",
+      "done": "同一检查识别编号排序和状态遗漏。",
+      "solution": "solutions/ch14_ex2.py"
+    }
+  ]
+}

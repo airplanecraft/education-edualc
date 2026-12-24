@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.bundle
+__pycache__/
+.pytest_cache/
+.DS_Store

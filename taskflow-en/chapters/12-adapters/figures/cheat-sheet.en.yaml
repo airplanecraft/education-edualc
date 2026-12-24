@@ -1,0 +1,15 @@
+{
+  "title": "Check a protocol switch",
+  "a0": "Question",
+  "b0": "Fresh history",
+  "c0": "Confirm host",
+  "a1": "Action",
+  "b1": "Check IDs",
+  "c1": "Read file",
+  "a2": "Result",
+  "b2": "Keep action ID",
+  "c2": "Encode history",
+  "a3": "Evidence",
+  "b3": "Count separately",
+  "c3": "Rounds and reads"
+}

@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "skill"
+      ],
+      "prompt": "仅凭 T8 能确定什么？",
+      "options": [
+        "项目内的编号",
+        "目标项目",
+        "批准状态"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "两个项目都有 T8，需要同时核对项目。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "skill"
+      ],
+      "prompt": "步骤要求写卡，下一步是什么？",
+      "options": [
+        "直接执行",
+        "单独取得批准",
+        "重新发现"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "文字能描述动作，不能给工具授予权限。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "skill-discovery"
+      ],
+      "prompt": "启动时索引收录什么？",
+      "options": [
+        "所有动作",
+        "执行结果",
+        "来源、名称、用途与路径"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "首行用途供列目录，路径留待稍后读取。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "lazy-loading"
+      ],
+      "prompt": "修改正文后，何时读到新版？",
+      "options": [
+        "下次显式加载",
+        "打印列表时",
+        "只能重装后"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "load 会重新打开路径。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "skill-discovery"
+      ],
+      "prompt": "两个来源都有 isolation 时如何运行项目版？",
+      "options": [
+        "取列表第一项",
+        "指定 project:isolation",
+        "只输入短名"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "限定来源消除歧义。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "lazy-loading"
+      ],
+      "prompt": "哪项能证明步骤进入本次会话？",
+      "options": [
+        "磁盘有文件",
+        "列表有用途",
+        "/context 已显示正文"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "索引与已加载内容是两份状态。"
+    }
+  ]
+}

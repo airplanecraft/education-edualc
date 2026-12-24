@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "06-hooks",
+  "recordedAt": "2026-12-22T23:53:43.095345+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {},
+  "entry": "ch06/start/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "before_tool: wrong project or target | card: waiting\npreview: card.txt -> ready | test: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: written\nbefore_tool: wrong project or target | card: waiting\nwrong root rejected: waiting\napproval: preview expired\npreview: card.txt -> ready | test: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: written\npreview: card.txt -> ready | test: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: written\ntest request: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: untested\ntest request: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) wrong\n/trace: failed\ntest request: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: passed\npreview: card.txt -> ready | test: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: written\ntest request: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: untested\ntest request: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) wrong\n/trace: failed\ntest request: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready\n/trace: passed\n/trace: timeout\n/verify: expired\n"
+    }
+  ]
+}

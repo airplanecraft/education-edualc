@@ -1,0 +1,13 @@
+Learning terminal. Type /help.
+learn> script | ('local', 'script', 'read_line') | available: script replay
+learn> Unavailable or busy. Current profile: script
+learn> replay
+learn> 1 1 1 model - deepseek-flash
+2 1 1 request call_00_QCJsiF58E4ctLnZZUnkn7217 tool proposed
+3 1 1 execute call_00_QCJsiF58E4ctLnZZUnkn7217 read
+4 1 1 return call_00_QCJsiF58E4ctLnZZUnkn7217 receipt
+5 1 2 model - deepseek-flash
+6 1 2 stop - answer
+The marker in the line is: **amber-kite-47**
+learn> answer | reads=1 requests=2 history=5
+learn> 

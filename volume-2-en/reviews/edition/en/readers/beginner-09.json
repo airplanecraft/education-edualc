@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "p139–154 初学者代理，未注明实跑处为推演。工作树有自己的文件与暂存区，分支指向提交。两边各改一文件，未暂存留在原树。实跑 coverage 显示标题通过而 Web 缺 T8/T5。实测 wiring 过而内容失败。MINOR p150 “Return to the original main” 有多套 main 要回翻，附 where 再辨认路径。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p142 图9.1 缩页可辨 共同基线",
+    "p145 图9.2 缩页可辨 兄弟路径",
+    "p148 图9.3 缩页可辨 仅cli脏",
+    "p151 图9.4 缩页可辨 分支仍在"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p139–154 提交与暂存可区分。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p139–154 先练单树再分树。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p139–154 实测 wiring 过而内容失败。p150 “Return to the original main” 有多套 main 要回翻，附 where 再辨认路径。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p139–154 p142 图9.1 缩页可辨 共同基线、p145 图9.2 缩页可辨 兄弟路径、p148 图9.3 缩页可辨 仅cli脏、p151 图9.4 缩页可辨 分支仍在。p150 “Return to the original main” 有多套 main 要回翻，附 where 再辨认路径。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p139–154 丢等待关系的反例。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p139–154 必须说明未暂存保留。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p139–154 三提交可回查。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p139–154 自然转状态栏。p150 “Return to the original main” 有多套 main 要回翻，附 where 再辨认路径。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p139–154 标题为何会误导。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p139–154 未跟踪文件看 status。"
+    }
+  }
+}

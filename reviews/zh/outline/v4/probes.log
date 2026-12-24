@@ -1,0 +1,7 @@
+Python 3.12.12
+2.2 separate processes do not share local messages
+11.1 earlier snapshot remains unchanged
+9.3 default output lacks full IDs; child report accepted; stale run, changed version, missing report and skipped mandatory test rejected
+9.3 old cache reproduces stale value 1; new empty cache reads current value 2
+10.1 independent text survives clearing the conversation; marker only in request one
+21.2 policy example: create-only refuses update; scoped approval required; five cases passed

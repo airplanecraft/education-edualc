@@ -1,0 +1,20 @@
+[
+  {
+    "id": "build-manifest",
+    "en": "Build manifest",
+    "zh": "构建清单",
+    "introducedIn": "13-package"
+  },
+  {
+    "id": "distribution-wheel",
+    "en": "Distribution wheel",
+    "zh": "分发安装包",
+    "introducedIn": "13-package"
+  },
+  {
+    "id": "import-origin",
+    "en": "Import origin",
+    "zh": "导入来源",
+    "introducedIn": "13-package"
+  }
+]

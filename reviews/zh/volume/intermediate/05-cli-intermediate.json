@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "05-cli": "p86–105 代理实测，单步invalid未推进就停，记录stop但三项计数均零。3 OK。盲答BBABAB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p88 图5.1 缩页可辨，执行成功才计数",
+    "p91 图5.2 缩页可辨，外层等输入",
+    "p95 图5.3 缩页可辨，第二次请求未执行",
+    "p103 图5.4 缩页可辨，停后查reads"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p86–105 事件、请求和实际读取分计，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p86–105 事件、请求和实际读取分计，先看p95第二次执行前按停，再独立判断5.2错误也产生回单"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p86–105 3 OK。单步invalid未推进就停，记录stop但三项计数均零"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p88 图5.1 缩页可辨，执行成功才计数；p91 图5.2 缩页可辨，外层等输入；p95 图5.3 缩页可辨，第二次请求未执行；p103 图5.4 缩页可辨，停后查reads"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p95第二次执行前按停，可对照单步invalid未推进就停，记录stop但三项计数均零"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p104–105 自测全对，5.2错误也产生回单。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p103查看和推进分开，能据此重判5.2错误也产生回单"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p86–105 预算按模型请求计之后看事件、请求和实际读取分计。3 OK，下一章换到06-search核对命中地址不能确定执行关系"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p95第二次执行前按停，能从暂停点反推副作用"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p86–105 单步invalid未推进就停，记录stop但三项计数均零，据此判断事件、请求和实际读取分计"
+    }
+  }
+}

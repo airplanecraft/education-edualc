@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh": "从 DeepSeek 换到另一家模型"
+  },
+  "code": "ch12",
+  "requires": [
+    "11-context"
+  ],
+  "introduces": [
+    "provider-adapter"
+  ]
+}

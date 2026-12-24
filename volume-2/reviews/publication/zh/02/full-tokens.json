@@ -1,0 +1,90 @@
+{
+  "start": "2026-12-23T01:51:00.000Z",
+  "rows": [
+    {
+      "role": "main",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T02:26:48.029Z",
+      "input_tokens": 27696541,
+      "cached_input_tokens": 27606582,
+      "output_tokens": 28371,
+      "reasoning_output_tokens": 1520,
+      "total_tokens": 27724912,
+      "uncached_input_tokens": 89959
+    },
+    {
+      "role": "fix_layout",
+      "model": "gpt-6.2-astra",
+      "end": "2026-12-23T02:03:40.258Z",
+      "input_tokens": 373278,
+      "cached_input_tokens": 350326,
+      "output_tokens": 2612,
+      "reasoning_output_tokens": 66,
+      "total_tokens": 375890,
+      "uncached_input_tokens": 22952
+    },
+    {
+      "role": "modelproof",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T02:11:34.584Z",
+      "input_tokens": 258042,
+      "cached_input_tokens": 243649,
+      "output_tokens": 1928,
+      "reasoning_output_tokens": 7,
+      "total_tokens": 259970,
+      "uncached_input_tokens": 14393
+    },
+    {
+      "role": "pubfix_final",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T02:18:42.970Z",
+      "input_tokens": 5479287,
+      "cached_input_tokens": 5314631,
+      "output_tokens": 10639,
+      "reasoning_output_tokens": 559,
+      "total_tokens": 5489926,
+      "uncached_input_tokens": 164656
+    },
+    {
+      "role": "pubfix_novice",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T02:22:15.647Z",
+      "input_tokens": 1837335,
+      "cached_input_tokens": 1761193,
+      "output_tokens": 9013,
+      "reasoning_output_tokens": 216,
+      "total_tokens": 1846348,
+      "uncached_input_tokens": 76142
+    },
+    {
+      "role": "pubfix_mid",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T02:21:40.696Z",
+      "input_tokens": 1318196,
+      "cached_input_tokens": 1246380,
+      "output_tokens": 7735,
+      "reasoning_output_tokens": 128,
+      "total_tokens": 1325931,
+      "uncached_input_tokens": 71816
+    },
+    {
+      "role": "pubfix_book",
+      "model": "gpt-6.3-astra",
+      "end": "2026-12-23T02:26:47.988Z",
+      "input_tokens": 1327762,
+      "cached_input_tokens": 1287041,
+      "output_tokens": 6970,
+      "reasoning_output_tokens": 71,
+      "total_tokens": 1334732,
+      "uncached_input_tokens": 40721
+    }
+  ],
+  "total": {
+    "input_tokens": 38290441,
+    "cached_input_tokens": 37809802,
+    "output_tokens": 67268,
+    "reasoning_output_tokens": 2567,
+    "total_tokens": 38357709,
+    "uncached_input_tokens": 480639
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "14-project": "p262–279 代理实测，空目录缺文件五错，批准首版test_mixed失败，去排序后PASS五项，换输入得T4 T9 T2及T4 T2 T9。HOLD后PASS。盲答ABABBB，核对6/6。未测现场和Windows。"
+  },
+  "figures": [
+    "p266 图14.1 缩页可辨，测试追到提案",
+    "p268 图14.2 缩页可辨，首项不揭露错序",
+    "p277 图14.3 缩页可辨，交付留版本与完整输出"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p262–279 同级稳定且终端空值单独格式化，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p262–279 同级稳定且终端空值单独格式化，先看p273单组误过，再独立判断14.2固定队首交换尾项"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p262–279 HOLD后PASS。空目录缺文件五错，批准首版test_mixed失败，去排序后PASS五项，换输入得T4 T9 T2及T4 T2 T9"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p266 图14.1 缩页可辨，测试追到提案；p268 图14.2 缩页可辨，首项不揭露错序；p277 图14.3 缩页可辨，交付留版本与完整输出"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p273单组误过，可对照空目录缺文件五错，批准首版test_mixed失败，去排序后PASS五项，换输入得T4 T9 T2及T4 T2 T9"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p278–279 自测全对，14.2固定队首交换尾项。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p277收版本和输出，能据此重判14.2固定队首交换尾项"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p262–279 安装记录绑定实际wheel之后看同级稳定且终端空值单独格式化。HOLD后PASS，交付件能独立运行"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p273单组误过，只看T4会漏错"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p262–279 空目录缺文件五错，批准首版test_mixed失败，去排序后PASS五项，换输入得T4 T9 T2及T4 T2 T9，据此判断同级稳定且终端空值单独格式化"
+    }
+  }
+}

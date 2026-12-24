@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "lesson": "09-worktrees",
+  "recordedAt": "2026-12-23T03:24:57.697654+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch09/start/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run the offline worktree workshop.\nBook: Chapter 9, section 9.1\nRun: python lab.py check-start\n\"\"\"\n\nif __name__ == \"__main__\":\n    import sys as _sys\n    from pathlib import Path as _Path\n    if _sys.argv[1:2] in ([\"save-part\"], [\"import-part\"], [\"clone-lab\"]):\n        _here = _Path(__file__).resolve().parent\n        _sys.path.insert(0, str(_here.parents[1]))\n        from parts import dispatch as _parts\n        _parts(_here, _sys.argv[1:])\nfrom pathlib import Path\nimport subprocess\nimport sys\nimport tempfile\n\nHERE = Path(__file__).resolve().parent\nsys.path.insert(0, str(HERE.parents[1]))\nfrom factory import init, bound\nfrom trees import target\n\n\ndef run(root, *args, check=True):\n    return subprocess.run(args, cwd=root, check=check).returncode\n\n\ndef verify():\n    with tempfile.TemporaryDirectory() as tmp:\n        base = Path(tmp).resolve()\n        for name in (\"cli\", \"board\"):\n            path = base / name / f\"{name}_view.py\"\n            path.parent.mkdir()\n            path.touch()\n            assert target(base / \"main\", name, path.name) == path\n        for name, filename in [(\"cli\", \"board_view.py\"), (\"../board\", \"board_view.py\"),\n                               (\"cli\", \"../board/board_view.py\")]:\n            try:\n                target(base / \"main\", name, filename)\n            except ValueError:\n                continue\n            raise AssertionError(\"Misrouted edit accepted\")\n    print(\"PASS assigned paths and rejected edits\")\n\n\ndef workshop(args):\n    if args == [\"check-start\"]:\n        run(HERE, \"git\", \"--version\")\n        print(HERE)\n    elif args[:1] == [\"preflight\"]:\n        chapter = args[1] if len(args) > 1 else input(\"Choose chapter [9]: \").strip() or \"9\"\n        if chapter not in (\"9\", \"09\"):\n            raise SystemExit(\"Choose chapter 9 in this lab\")\n        with tempfile.TemporaryDirectory() as tmp:\n            path = Path(tmp) / \"card.txt\"\n            path.write_text(\"waiting\")\n            if input(\"W1 proposes writing ready. Type /approve W1: \").strip() != \"/approve W1\":\n                raise SystemExit(\"Review section 1.5: approve the write separately\")\n            path.write_text(\"ready\")\n            if input(\"T1 proposes testing the file. Enter its approval: \").strip() != \"/approve T1\":\n                raise SystemExit(\"Review section 1.5: testing needs its own approval\")\n            assert path.read_text() == \"ready\"\n            print(\"PASS separate write and test approvals\")\n    elif args == [\"test\", \"all\"]:\n        verify()\n    elif args and args[0] == \"init-repo\":\n        init(HERE, \"pair\" if \"--pair\" in args else \"main\")\n    elif args == [\"where\"]:\n        print(bound(HERE))\n    elif args in ([\"preview\"], [\"probe\", \"coverage\"]):\n        with tempfile.TemporaryDirectory() as tmp:\n            root = init(Path(tmp), \"completed\")\n            if args == [\"preview\"]:\n                run(root.parent / \"cli\", sys.executable, \"main.py\", \"ready\", \"Web\")\n                run(root.parent / \"board\", sys.executable, \"main.py\", \"board\", \"Web\")\n                return\n            board = root.parent / \"board\"\n            view = board / \"board_view.py\"\n            view.write_text('from core import ready\\nTITLE = \"Board\"\\n'\n                            'def view(project):\\n    return ready(project), []\\n')\n            run(board, sys.executable, \"check.py\", \"board\", \"--wiring\")\n            assert run(board, sys.executable, \"check.py\", \"board\", check=False) != 0\n            print(\"Coverage gap reproduced\")\n    elif args[:1] == [\"demo\"]:\n        with tempfile.TemporaryDirectory() as tmp:\n            root = init(Path(tmp), \"pair\")\n            run(root, \"git\", \"worktree\", \"list\", \"--porcelain\")\n    else:\n        raise SystemExit(\"Use check-start, init-repo [--pair], where, preview, probe coverage, demo or test all\")\n\n\nif __name__ == \"__main__\":\n    workshop(sys.argv[1:])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "worktree <temp>/taskflow-h9ntrq6l/main\nHEAD fe3b44505d585264a43e9311c75033ef544d8961\nbranch refs/heads/main\n\nworktree <temp>/taskflow-h9ntrq6l/board\nHEAD fe3b44505d585264a43e9311c75033ef544d8961\nbranch refs/heads/board\n\nworktree <temp>/taskflow-h9ntrq6l/cli\nHEAD fe3b44505d585264a43e9311c75033ef544d8961\nbranch refs/heads/cli\n\ncli <temp>/taskflow-h9ntrq6l/cli\nboard <temp>/taskflow-h9ntrq6l/board\nmain <temp>/taskflow-h9ntrq6l/main fe3b44505d585264a43e9311c75033ef544d8961\n"
+    }
+  ]
+}

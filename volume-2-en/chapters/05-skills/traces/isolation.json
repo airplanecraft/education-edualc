@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "05-skills",
+  "recordedAt": "2026-12-23T03:24:55.212006+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch05/start/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Offline skill workshop.\nBook: Chapter 5, section 5.1\nRun: python lab.py demo all\n\"\"\"\n\nif __name__ == \"__main__\":\n    import sys as _sys\n    from pathlib import Path as _Path\n    if _sys.argv[1:2] in ([\"save-part\"], [\"import-part\"], [\"clone-lab\"]):\n        _here = _Path(__file__).resolve().parent\n        _sys.path.insert(0, str(_here.parents[1]))\n        from parts import dispatch as _parts\n        _parts(_here, _sys.argv[1:])\nimport argparse\nimport subprocess\nimport sys\n\nimport skills\nfrom workshop import HERE, ROOTS, exercise, probe\n\n\ndef shell():\n    index = skills.discover(ROOTS)\n    context = []\n    while True:\n        command = input(\"skills> \").strip()\n        if command == \"/exit\":\n            return\n        if command == \"/skills list\":\n            for key, (purpose, _) in index.items():\n                print(key, purpose)\n        elif command.startswith(\"/skills run \"):\n            try:\n                key, body = skills.load(index, command.split(maxsplit=2)[2])\n                context.append(body)\n                print(\"Loaded\", key)\n            except (OSError, ValueError) as error:\n                print(error)\n        elif command == \"/context\":\n            print(\"\\n\".join(context) or \"(empty)\")\n        else:\n            print(\"/skills list | /skills run NAME | /context | /exit\")\n\n\nif __name__ == \"__main__\":\n    args = sys.argv[1:]\n    if args == [\"check-start\"]:\n        print(sys.version.split()[0], HERE, \"edit skills.py\")\n    elif args[:2] == [\"probe\", \"search\"]:\n        parser = argparse.ArgumentParser()\n        parser.add_argument(\"--finish\", choices=[\"API:T8\", \"Web:T8\"])\n        probe(parser.parse_args(args[2:]).finish)\n    elif len(args) == 2 and args[0] in (\"test\", \"demo\"):\n        sections = [\"5.1\", \"5.2\", \"5.3\", \"5.4\"]\n        if args[1] not in sections + [\"all\"]:\n            raise SystemExit(\"Choose 5.1 through 5.4 or all\")\n        if args[0] == \"demo\" and HERE.name == \"start\":\n            subprocess.run([sys.executable, HERE.parent / \"end/lab.py\", *args], check=True)\n        else:\n            for section in sections if args[1] == \"all\" else [args[1]]:\n                exercise(section)\n    elif not args:\n        shell()\n    else:\n        raise SystemExit(\"Unknown command\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "before login {'Web:T8': 'waiting', 'API:T8': 'waiting'}\nafter  login {'Web:T8': 'waiting', 'API:T8': 'done'}\nInput, approval and stop condition present\nlatest body loaded on request\nChoose a source: project:isolation, user:isolation\n"
+    }
+  ]
+}

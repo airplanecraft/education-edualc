@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "12-evals",
+  "recordedAt": "2026-12-23T00:00:26.729421+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch12/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "cli /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-8eraiwf6/cli\nboard /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-8eraiwf6/board\nmain /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-8eraiwf6/main 4661ea800b4364544f4f659da1a7076e731caca4\nserial PASS content cli PASS content board 0.0527 s\nparallel PASS content cli PASS content board 0.0284 s\nAPI ['board-ready', 'board-waiting']\nWeb PASS\nDocs ['board-ready', 'board-waiting']\nAPI PASS\nWeb PASS\nDocs PASS\n"
+    }
+  ]
+}

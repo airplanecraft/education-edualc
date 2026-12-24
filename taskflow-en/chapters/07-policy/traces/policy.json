@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "07-policy",
+  "recordedAt": "2026-12-22T11:33:02.985530+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-m",
+    "edualc.policy"
+  ],
+  "env": {},
+  "entry": "ch07/end/edualc/policy.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run permission checks in memory.\nBook: Chapter 7, section 7.2\nRun: python -m edualc.policy\n\"\"\"\nfrom dataclasses import dataclass\n\n\n# region: proposal\n@dataclass(frozen=True)\nclass Proposal:\n    operation: str\n    target: str\n    old: str\n    new: str\n# endregion\n\n\nclass Policy:\n    def __init__(self, targets=(\"search.py\",), mode=\"review\"):\n        self.targets = frozenset(targets)\n        self.mode = mode\n\n    # region: decide\n    def decide(self, proposal):\n        if proposal.target not in self.targets:\n            return \"deny\"\n        if proposal.operation == \"read\":\n            return \"allow\"\n        if self.mode == \"review\" and proposal.operation == \"update\":\n            return \"ask\"\n        return \"deny\"\n    # endregion\n\n    # region: run\n    def run(self, proposal, action, *, approve=None):\n        decision = self.decide(proposal)\n        if decision == \"ask\":\n            if approve is None:\n                return \"ask\"\n            if approve(proposal) is not True:\n                return \"deny\"\n        elif decision != \"allow\":\n            return \"deny\"\n        action(proposal)\n        return \"allow\"\n    # endregion\n\n\ndef plan_text(goal):\n    return f\"Plan only: {goal}\\nProposed target: search.py\\nWrites: 0\"\n\n\ndef learn_command(line, state):\n    if line == \"/permissions\":\n        return \"Read search.py; ask for each update to search.py; deny other targets.\"\n    if line == \"/step\":\n        state[\"policy_step\"] = True\n        return \"Requested: update tasks.json. Type /next to inspect the decision.\"\n    if line == \"/next\" and state.pop(\"policy_step\", False):\n        calls = []\n        result = Policy().run(Proposal(\"update\", \"tasks.json\", \"done\", \"open\"), calls.append)\n        return f\"{result}: tasks.json; writes={len(calls)}\"\n    return None\n\n\ndef main():\n    files = {\"search.py\": \"title\", \"tasks.json\": \"done\"}\n    writes = []\n\n    def update(p):\n        if files[p.target] != p.old:\n            raise ValueError(\"Old text changed\")\n        files[p.target] = p.new\n        writes.append(p.target)\n\n    policy = Policy()\n    proposal = Proposal(\"update\", \"search.py\", \"title\", \"title and open\")\n    for p, approve in [(Proposal(\"update\", \"tasks.json\", \"done\", \"open\"), None),\n                       (proposal, None), (proposal, lambda p: False),\n                       (proposal, lambda p: True)]:\n        result = policy.run(p, update, approve=approve)\n        print(f\"{p.target}: {result}; writes={len(writes)}; value={files[p.target]}\")\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "tasks.json: deny; writes=0; value=done\nsearch.py: ask; writes=0; value=title\nsearch.py: deny; writes=0; value=title\nsearch.py: allow; writes=1; value=title and open\n"
+    }
+  ]
+}

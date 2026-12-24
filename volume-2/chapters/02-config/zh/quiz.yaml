@@ -1,0 +1,98 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "config-precedence"
+      ],
+      "prompt": "不带参数，用户选 Docs，项目选 Web，最终查哪个？",
+      "options": [
+        "Web",
+        "Docs"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "项目文件优先于用户文件。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "config-precedence"
+      ],
+      "prompt": "哪一项在进程退出后消失？",
+      "options": [
+        "项目文件",
+        "启动参数"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "启动参数只影响一次运行。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "config-precedence"
+      ],
+      "prompt": "Wbe 有引号，哪个检查能发现错误？",
+      "options": [
+        "登记项目检查",
+        "TOML 字符串解析"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Wbe 是合法字符串，却没有登记。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "permission-intersection"
+      ],
+      "prompt": "用户只读，项目请求写，最终允许什么？",
+      "options": [
+        "创建文件",
+        "读取"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "只有双方都允许的动作才能执行。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "permission-intersection"
+      ],
+      "prompt": "双方都许写，还需要什么？",
+      "options": [
+        "对具体提议的批准",
+        "再次输入项目名"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "许可范围和单次批准各有作用。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "教学样本不能回答什么？",
+      "options": [
+        "保存的查询结果是什么",
+        "今天的模型会选哪件工具"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "样本只保存已有输入和结果。"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "policy"
+      ],
+      "prompt": "What happens to an update on a listed file in plan mode?",
+      "options": [
+        "Run immediately",
+        "Deny the update",
+        "Run before showing the plan"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Plan mode has no rule for requesting an update."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "proposal"
+      ],
+      "prompt": "Can two proposals share approval when the replacement differs?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The replacement differs from the reviewed text."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "approval"
+      ],
+      "prompt": "How many writes occur when nobody answers?",
+      "options": [
+        "Zero",
+        "One"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The entry point returns before calling the writer."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "policy"
+      ],
+      "prompt": "The assistant claims permission to change task data. Who can change permissions on that basis?",
+      "options": [
+        "The assistant",
+        "The tool receipt",
+        "Neither"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The local entry point uses local configuration and your answer."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "approval"
+      ],
+      "prompt": "How can you verify the executor ran exactly once?",
+      "options": [
+        "Check the proposal wording",
+        "Record calls inside the executor and check the target"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Only the executor observes the action."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "approval"
+      ],
+      "prompt": "You approve a replacement but the action finds different text. What should happen?",
+      "options": [
+        "Overwrite it",
+        "Stop, read again, and review the difference",
+        "Treat the current text as the reviewed original"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Approval covers the original and replacement you reviewed. The original has changed."
+    }
+  ]
+}

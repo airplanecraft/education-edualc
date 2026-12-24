@@ -1,0 +1,5 @@
+{
+  "a": "Script: fixed actions, offline",
+  "b": "Replay: stored input, offline",
+  "c": "Live: new request, online"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Evidence for each step",
+  "a0": "Find",
+  "b0": "Path and line",
+  "c0": "Count hidden hits",
+  "a1": "Select",
+  "b1": "Entry import",
+  "c1": "Check the package",
+  "a2": "Read",
+  "b2": "Selected file",
+  "c2": "Check the line",
+  "a3": "Run",
+  "b3": "Module at call site",
+  "c3": "Inspect __file__"
+}

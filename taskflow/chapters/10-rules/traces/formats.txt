@@ -1,0 +1,5 @@
+2
+users=['List tasks.']; format=count; source=reports/EDUALC.md
+TASK-104
+TASK-217
+users=['List tasks.']; format=lines; source=archive/EDUALC.md

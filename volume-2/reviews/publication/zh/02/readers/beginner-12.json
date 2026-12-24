@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "p197–214。合并查入口，再分本地测试和推理。实跑 start 补函数 PASS evaluator，demo 两列报错后全过，first/replay 实证空列表改双调用。第一稿交安装版验证拒绝。MINOR p214 “本地 compare 的并行耗时涵盖什么？”。根目录 compare.py 也在本地，需回翻才知问的是 lab.py compare，写全命令再让人匹配两张计时表。"
+  },
+  "figures": [
+    "图12.1 p198 合入 main",
+    "图12.2 p200 页头 API 数据 Web",
+    "图12.3 p205 双退出停表"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 13,
+      "evidence": "第12章 p197–214。独立预期从原始任务推算，不能借待测输出判卷。p214 “本地 compare 的并行耗时涵盖什么？”。根目录 compare.py 也在本地，需回翻才知问的是 lab.py compare，写全命令再让人匹配两张计时表。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第12章 p197–214。合并查入口，再分本地测试和推理。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第12章 p197–214。实跑 start 补函数 PASS evaluator，demo 两列报错后全过，first/replay 实证空列表改双调用。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第12章 p197–214。198 合入 main，200 页头 API 数据 Web，205 双退出停表。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第12章 p197–214。修正并行慢 937ms。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第12章 p197–214。两路一起漏 T9 仍能抓。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第12章 p197–214。能凭错列找入口。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第12章 p197–214。第一稿交安装版验证拒绝。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第12章 p197–214。前言 T5 错位终于复现。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第12章 p197–214。800 token 不够两轮 853。"
+    }
+  }
+}

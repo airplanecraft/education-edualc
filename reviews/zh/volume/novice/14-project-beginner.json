@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "volume_novice",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "14-project": "p262–279 首项一样仍会交错。上轮离线实跑 从空目录到首版test_mixed失败，再到五项通过。复核上轮盲答 ABABBB，6/6。练习推演 独立验版本复跑,交换尾部插done。缺完整手写与现场验证。"
+  },
+  "figures": [
+    "p266 图14.1 缩读可辨，倒查批准",
+    "p268 图14.2 缩读可辨，同首异尾",
+    "p277 图14.3 缩读可辨，留下运行命令"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p262–279 同级先到,函数空列表,文件版本,本人审阅,全序列,同级原序"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p264–271 反馈失败后要回查提请权限。建议在失败报告旁给提示页码，复验时从空目录无额外提示完成第二轮。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p262–279 从空目录到首版test_mixed失败，再到五项通过。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p266 图14.1 缩读可辨，倒查批准；p268 图14.2 缩读可辨，同首异尾；p277 图14.3 缩读可辨，留下运行命令"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p262–279 首项一样仍会交错，同级原序"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p278–279 独立验版本复跑,交换尾部插done。选择题单看选项可排除部分干扰项，容易高估掌握程度。建议先遮选项并写反例，复验时换一组输入再判。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p277 图14.3 缩读可辨，留下运行命令，能据此复述。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p262–279 p266 图14.1 缩读可辨，倒查批准，可从对应副本进入。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p262–279 首项一样仍会交错"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p278–279 换条件推演 独立验版本复跑,交换尾部插done，依据 同级先到,函数空列表,文件版本,本人审阅,全序列,同级原序"
+    }
+  }
+}

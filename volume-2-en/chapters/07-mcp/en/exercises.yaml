@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Add a starting condition for Mobile and read it from the team service.",
+      "done": "Discover the tool and show the new condition returned by the qualified lookup.",
+      "solution": "solutions/ch07_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Give a valid Web reply to a caller waiting for API.",
+      "done": "Identify the check that stops the caller from producing a checklist and explain which values disagree.",
+      "solution": "solutions/ch07_ex2.py"
+    }
+  ]
+}

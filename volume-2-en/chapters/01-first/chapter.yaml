@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "认识 Edualc，跑通一次编程任务",
+    "en": "Meet Edualc and repair a search"
+  },
+  "code": "ch01",
+  "requires": [],
+  "introduces": [
+    "model",
+    "tool",
+    "agent-loop",
+    "approval"
+  ]
+}

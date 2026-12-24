@@ -1,0 +1,13 @@
+{
+  "title": {
+    "zh": "编程助手怎样工作，为什么从 DeepSeek 开始？"
+  },
+  "code": "ch01",
+  "requires": [],
+  "introduces": [
+    "llm",
+    "agent",
+    "tool",
+    "stand-in"
+  ]
+}

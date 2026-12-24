@@ -1,0 +1,22 @@
+[
+  {
+    "id": "diff",
+    "en": "Diff",
+    "zh": "差异"
+  },
+  {
+    "id": "patch",
+    "en": "Source patch",
+    "zh": "补丁"
+  },
+  {
+    "id": "base",
+    "en": "Base version",
+    "zh": "基线"
+  },
+  {
+    "id": "undo",
+    "en": "Undo",
+    "zh": "撤销"
+  }
+]

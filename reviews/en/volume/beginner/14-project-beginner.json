@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "14-project": "p252–268 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p254–266 实测缺文件、HOLD 到 5/5 PASS，版本 e48fb071。干净目录 T9:open:2 T4:done:1 T3:open:2 T6:open:1 得 T6 T9 T3，交换得 T6 T3 T9。全关闭函数返回 []。p254 的 ticket 现在完整在一页。"
+  },
+  "figures": [
+    "图 14.1–14.3，p255,258,266 缩略可辨主干。p258 同首项不能证实尾部顺序"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p252–268 我能解释同优先级保持输入顺序。自选 T9 与 T3 换位，兼查 T4 done。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p255 至 p266 先看图再核对动作。p254–266 实测缺文件、HOLD 到 5/5 PASS，版本 e48fb071。干净目录 T9:open:2 T4:done:1 T3:open:2 T6:open:1 得 T6 T9 T3，交换得 T6 T3 T9。全关闭函数返回 []。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p254–266 实测缺文件、HOLD 到 5/5 PASS，版本 e48fb071。干净目录 T9:open:2 T4:done:1 T3:open:2 T6:open:1 得 T6 T9 T3，交换得 T6 T3 T9。全关闭函数返回 []。p254 的 ticket 现在完整在一页。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 14.1–14.3，p255,258,266 缩略可辨主干。p258 同首项不能证实尾部顺序"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p252–268 能用反例判断，自选 T9 与 T3 换位，兼查 T4 done。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p267–268 独答六题见 blind.md。p254–266 实测缺文件、HOLD 到 5/5 PASS，版本 e48fb071。干净目录 T9:open:2 T4:done:1 T3:open:2 T6:open:1 得 T6 T9 T3，交换得 T6 T3 T9。全关闭函数返回 []。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p266 回顾能复述“同优先级保持输入顺序”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p252 起点到 p268 的练习，p254–266 实测缺文件、HOLD 到 5/5 PASS，版本 e48fb071。干净目录 T9:open:2 T4:done:1 T3:open:2 T6:open:1 得 T6 T9 T3，交换得 T6 T3 T9。全关闭函数返回 []。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p258 同首项不能证实尾部顺序。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "自选 T9 与 T3 换位，兼查 T4 done。p254–266 实测缺文件、HOLD 到 5/5 PASS，版本 e48fb071。干净目录 T9:open:2 T4:done:1 T3:open:2 T6:open:1 得 T6 T9 T3，交换得 T6 T3 T9。全关闭函数返回 []。"
+    }
+  }
+}

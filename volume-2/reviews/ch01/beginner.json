@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/v2write_reader_begin",
+  "sha256": "dec2e5e569334ddaee2cbf6e280eb7afc156f6494fbbc4327c9a3873f25d6261",
+  "chapters": {
+    "01-first": "代理顺读 p1–21、23，封存后核对 p22 和两份参考代码。6/6，详见 begin-trial.md。临时副本实跑 Python 3.12.12，demo 首次核对 T5，修改入口，拒绝再批准 PASS T8，换进程查目标，7 测试通过，保存修订 1。独做 PASS R4，过期请求保留注释。未装新解释器、未试其他系统、选做副本导入或图形界面，只核对 HTML 源码。非真人试读。"
+  },
+  "figures": [
+    "p9 图1.1 右侧虚线从读回内容指向提出请求。",
+    "p11 图1.2 Web T8 从只在 today 到两行都有。",
+    "p16 图1.3 橙字定位写完未测，/verify 只显示命令。三图均用 pdftoppm 缩到高 640 像素检查，关键字、箭头可辨。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p8、14 能画出消息回路，区分请求字典和实际读文件的工具。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p10–15 先用成品再填入口，按清单完成路径检查后才运行助手。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p13–18 实测入口 OK，拒绝后重读原条件，重提后 PASS T8，保存成功。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p9、11、16 缩图可独立追出返回方向、两张清单变化与未测区间。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p7–12 用项目和标题区分两个 T8，完成 Web T5 实测 API 无变化。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p18 test all 暴露 test_changed_source_expires，削弱 p21 预测。可在全测前先写预测，复验时查看预测是否早于测试名。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p19 依三问从目标、磁盘条件和编号重建交接证据，实测 R4。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "优先补 p19 委托的搜索词，独做时要回翻 p15 推断仍搜 login，case.json 也未列 query。写明沿用 login，遮住 expected 再核对 R4、R7、X2。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p15 清空结果也会满足排除条件，促使我主动确认保留项。最有帮助的是 p16 区分 /verify 和授权运行，实测能找到未测节点。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p21 文件多一行注释就应重新审，实测 Expired write request 且原条件和注释仍在。"
+    }
+  }
+}

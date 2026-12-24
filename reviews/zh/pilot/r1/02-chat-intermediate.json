@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_int",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "02-chat": "中级代理，非真人。OFFLINE=1 临时副本，已读成品代码，未试现场、安装及跨平台。核对正文关键操作段及全部教学图，未逐字校勘。起点检查和成品测试均经 Python 3.12 通过，预答见 intermediate.md。p20–36，从消息列表切入，在 end 运行 inspect 和两问回放，另用新票触发 mismatch。未逐段重写 start。p74 对答 6/6。最有用的是核对实际首答，优先给跳读者标清 inspect 前置。"
+  },
+  "figures": [
+    "p23 图2.1 role 和 content 可分",
+    "p25 图2.2 实线发出虚线返回可辨",
+    "p30 图2.3 虚框显示新增首答和追问",
+    "p33 图2.4 test 查交接，live 才发出"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p24–31 能区分示例首答和录制首答，在第二笔找到逐字历史"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p5 跳至 p30 需回翻 p23–24 才知 start 缺 build_messages。标明先补清单2.2，再从新目录验 inspect"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p28–30 原两问分页，回放需找两次原文。并列给出输入对，重跑核对28和177"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p23–33 缩图能按箭头追往返，并从虚框独立还原第二问"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p31–32 划掉首问后无法指出号码，四条消息仍可能首答错误"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p36 2.2 完成标准直接点出两类原因，可照抄。改问各取哪个字段并用新错误验证"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 按卡独立选 inspect 看新题、test 查交接"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p34 到 ch03/start 已有可检查副本，实见 Ready"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p31 为什么短追问输入变177促使我找出完整首答"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p36 A8 A72? 后只问这两张，inspect 保留首问，回放首问即拒绝"
+    }
+  }
+}

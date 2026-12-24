@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "tfbeginner",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "02-chat": "p20–35。最有用的是改首问、追问分别找停点，实跑 end 两次失配和 inspect。自测6/6。第一次犹豫在清单2.1的文件名，优先标明编辑目标。 代理试读，Python 3.12.12 临时副本 OFFLINE=1，各章 start 检查及 end 测试通过。未测联网、安装及付费，未逐行重建全章。盲答见 r1/beginner.md，已对照 p75–76。沿用未变图页，复核 r2 唯一文字改动 p48。"
+  },
+  "figures": [
+    "p23 图2.1 可分角色和正文",
+    "p25 图2.2 确认后发出，虚线返程清晰",
+    "p30 图2.3 右列多首答与追问",
+    "p33 图2.4 新问题先 inspect 再 live"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p22–24 本机能构造 assistant，角色无法证明现场生成，inspect 已见样本"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p21–22 正文写 chat.py，清单写 end/steps.py，易找错文件。并列标来源与粘贴处，复验在 start 看到首问"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p27–30 英文首问隔页，失配得翻页逐字比。把首问移到命令下，再改一个字复跑"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p23–33 缩小后仍能沿实虚线说明谁发出和收到，能独立读出第二次新增两条"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p20–21 回放出现 tags，首问未给标签，能分开猜测与材料"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p35 第二题标准已给出归因，改要求指出哪一层停止，让读者说明是否已发请求"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 单读卡即可选 test 验真实首答交接、inspect 查顺序"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p20 沿用旧任务，p32–36 从缺少文件证据引出工具，切章检查可跑"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p32 猜中文件名能证明读过吗，想直接追到下一章"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p35 X done Y open 与其中哪项组成四条，新首问立即失败，原首问加新追问在首答后失败"
+    }
+  }
+}

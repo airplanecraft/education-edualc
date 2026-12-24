@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh": "用 EDUALC.md 写下项目约定"
+  },
+  "code": "ch10",
+  "requires": [
+    "09-tests"
+  ],
+  "introduces": [
+    "project-rule"
+  ]
+}

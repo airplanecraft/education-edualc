@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "schema"
+      ],
+      "prompt": "What does receiving the read_line declaration tell the model about TaskFlow?",
+      "options": [
+        "How search.py checks titles",
+        "Which function it may request",
+        "That the local function was uploaded"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The declaration describes the name, purpose, and arguments. The read happens locally during execution."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "call-id"
+      ],
+      "prompt": "How do you distinguish the results of two requests with identical names and arguments?",
+      "options": [
+        "Compare the function names",
+        "Compare the filenames",
+        "Check each result’s tool_call_id"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Each request has its own ID, which the result copies."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "validation"
+      ],
+      "prompt": "The last request in a batch has no ID. When should dispatch stop?",
+      "options": [
+        "After reading the preceding file",
+        "Before executing any function in the batch",
+        "After printing the results"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Check every ID first so the program can match the entire batch before taking action."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "validation"
+      ],
+      "prompt": "An assistant message contains two spaces and no tool requests. What should the program do?",
+      "options": [
+        "Report success",
+        "Report an empty message",
+        "Read the default file"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Removing whitespace leaves no text, and there is no request to execute."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "schema"
+      ],
+      "prompt": "The declaration offers line, but its file is missing. What should the tool return?",
+      "options": [
+        "A missing-file error with the same ID",
+        "An empty string",
+        "A new call ID"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The key was valid. The read discovered the missing file, and the original ID still identifies the request."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "validation"
+      ],
+      "prompt": "Two requests share an ID and both have valid arguments. What does dispatch do?",
+      "options": [
+        "Reject the batch before reading",
+        "Read the first file and then stop",
+        "Return two results with the same ID"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Execution starts only after every ID has passed the batch check."
+    }
+  ]
+}

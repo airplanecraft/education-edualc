@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "tfbeginner",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "04-loop": "p54–74。最有用的是替换读取结果。实跑 end 得 answer、amber-kite-47、1，另测两轮和错号。自测5/5。优先补空白重写时可用的测试入口，此次只推演重建，未从空白独立实现。 代理试读，Python 3.12.12 临时副本 OFFLINE=1，各章 start 检查及 end 测试通过。未测联网、安装及付费，未逐行重建全章。盲答见 r1/beginner.md，已对照 p75–76。沿用未变图页，复核 r2 唯一文字改动 p48。"
+  },
+  "figures": [
+    "p56 图4.1 assistant 和 tool 成对追加",
+    "p60 图4.2 第二轮可读，无第三问",
+    "p65 图4.3 重复与耗尽可区分",
+    "p72 图4.4 拒发仍读一次"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p65–67 实测动作相同而内容不同不算重复，能区分读取次数与轮次"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p69–70 从读清单到空白重写要自行组织替身。补一个只输出请求的最小测试，复验无默认脚本时能单跑"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p74 练习未指明替身测试放在哪，容易只跑 end 解答。给出从练习目录导入的命令，删 extend 验证能失败"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p56–72 缩图能独立沿两轮箭头和四格找出 A B 终点，错号与拒发可分"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p66–67 实测 A A 和 A B 均读两次，停因不同，次数无法替代回单"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p73 多题二选一可猜中，要求写最后一轮消息数及读取数，换成两次合法读取复验"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p72 遮右列可恢复拒发时一次和错号立即停止"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p54–56 承接已打印却尚未送出的回单，p71 明确测试的是哪份实现"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p54 谁看见了代码让我重新追踪第二问"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p74 改用固定动作与两组模拟返回，得到 no-progress 和 budget 各两读，错号报 Missing matching receipt."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "a": "CLI commit",
+  "b": "Board commit",
+  "c": "Merge both into main",
+  "d": "Verify main HEAD"
+}

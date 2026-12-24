@@ -1,0 +1,30 @@
+3.12.12
+A10 A2 A10 A2
+A11 A3 A11 A3
+A1 A2 A1 A1
+('A2', 'A10') [] ['A2', 'A10'] A2
+('A2', 'A10') ['A10'] ['A2'] A2
+('A2', 'A10') ['A10', 'A2'] [] WAIT
+('A10', 'A2') [] ['A10', 'A2'] A10
+('A10', 'A2') ['A10'] ['A2'] A2
+('A10', 'A2') ['A10', 'A2'] [] WAIT
+empty discover 5 ----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+NO TESTS RAN
+custom runner, no exit mapping 0 0 True ----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+NO TESTS RAN
+skip vs run 0 test_two_digits (test_desk.TestQueue.test_two_digits) ... skipped 'unavailable'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK (skipped=1)
+skip vs run 0 test_two_digits (test_desk.TestQueue.test_two_digits) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

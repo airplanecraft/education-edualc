@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "tfintermediate",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "02-chat": "代理试读，p4–5跳读路线，盲答封存 r1/intermediate.md，p75–76核对全对。私有副本OFFLINE=1，四个起点检查及仓库8项测试通过。未做现场调用、下载、逐字重录或真人试读。p20–35，使用end实测inspect、两种回放失败与测试。最有用是改变追问，优先统一先读提示。"
+  },
+  "figures": [
+    "p23 图2.1 角色与正文各有一行",
+    "p25 图2.2 往返箭头可辨，确认在发送前",
+    "p30 图2.3 虚线新增两项",
+    "p33 图2.4 可辨test和inspect差异"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p23–26 assistant是身份标签，配置检查不验证远端。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p22–24 先固定回复再看四条消息，可以指出示例回复来源。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p24、35 新首问立即mismatch，恢复原问再换追问得到首答后才失败，test通过。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p30 缩小看虚线仍能重画四条消息，首答排在追问前。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p31–32 比较实际首答能发现写死文本，单看条数不行。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p34–35 CBACAB，2.1实跑两个不同断点，2.2推演服务错误不能取正文。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 能独立选inspect看排列、test查交接。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p5允许跳读，p20写先读第1章，容易折返。改为注明熟悉终端可直入，复验仅凭章首进入start。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p20 圈出tags后有理由追查下一章。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p35 改为X open Y done，追问省略编号，inspect仍保留首问，不能推定模型已作答。"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"exercises":[{"id":"e1","prompt":"给 archive 目录指定每行一个编号的格式，把同一个问题分别交给 reports 和 archive。","done":"两次请求的用户正文相同，规则来源分别指向各自目录，第一份回答是数量，第二份分行。","solution":"solutions/ch10_ex1.py"},{"id":"e2","prompt":"reports 只要数量，验收要求按原顺序交付两个完整编号。独立判断能否交付，然后用固定预期验证。","done":"指出数量格式确实生效，编号验收仍失败。","solution":"solutions/ch10_ex2.py"}]}

@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "第8章 p129–145 中级代理，实跑范围为 end 启用列出base和review，空标题False、Docs空元组、记忆keep。其余以阅读推演。最有帮助的是握手前退出迫使回收已注册项。独立变式推演为把服务名碰撞换成技能名碰撞，先验旧键值再验可调用。先改处与复验建议为补成功时宿主持栈一格，对照握手失败和正常停用各走一遍。"
+  },
+  "figures": [
+    "第8章 p129–145 PDF 缩览。图8.1 p131目录与成员；图8.2 p137关闭再撤名；图8.3 p141记忆保留能读，但137成功分支归属缺席。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第8章 p129–145 复制、登记与释放连接分属不同动作。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第8章 p129–145 理解栈的所有权需回看pop_all与退出回调。扣分处及复验建议见本章记录。补成功时宿主持栈一格，对照握手失败和正常停用各走一遍。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第8章 p129–145 end 启用列出base和review，空标题False、Docs空元组、记忆keep。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第8章 p129–145 131目录与成员、137关闭再撤名、141记忆保留能读，但137成功分支归属缺席。扣分处及复验建议见本章记录。补成功时宿主持栈一格，对照握手失败和正常停用各走一遍。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第8章 p129–145 握手前退出迫使回收已注册项。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第8章 p129–145 碰名后还要真正调用原工具，能抓值被覆盖。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第8章 p129–145 四证据覆盖来源到卸载。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第8章 p129–145 由注册表的同名冲突转向开发目录隔离。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第8章 p129–145 最关心启用失败后旧工具能否继续工作。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第8章 p129–145 把服务名碰撞换成技能名碰撞，先验旧键值再验可调用。"
+    }
+  }
+}

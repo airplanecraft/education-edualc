@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "p111–128 中级代理逐页浏览，实跑start check-start。112原虚拟环境路径实见mcp2.3.0。最有用的是123调换回单阻断串项。变式推演，空列表且found假不能开工。优先改善 p127日志去向易凭排除猜，要求指出stdout污染后如何改并重查。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p113/117/121/125 图7.1起依次缩读可辨 标准流、team限定、登记验证、重连"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p113协议输出独占"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p115先发现再查具体条件"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p112原虚拟环境路径实见mcp2.3.0。软链解释器丢环境，使用原路径实测解决。建议紧邻入口标sys.executable再查版本"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p113/117/121/125 图7.1起依次缩读可辨 标准流、team限定、登记验证、重连"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p123调换回单阻断串项"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p128新增Mobile要求取到条件。p127日志去向易凭排除猜，要求指出stdout污染后如何改并重查"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p126能复述发现与查证顺序"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p126服务带入插件"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p124昨天回单不能解今天超时"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p111–128 换题判断，空列表且found假不能开工"
+    }
+  }
+}

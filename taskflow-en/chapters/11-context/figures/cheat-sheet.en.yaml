@@ -1,0 +1,21 @@
+{
+  "title": "Trace an answer to its input",
+  "a0": "Event",
+  "b0": "Find submission",
+  "c0": "Same process",
+  "a1": "Snapshot",
+  "b1": "Read blocks",
+  "c1": "Check omissions",
+  "a2": "Budget",
+  "b2": "Deduct reserve",
+  "c2": "Stop if over",
+  "a3": "Material",
+  "b3": "Check groups",
+  "c3": "Verify access",
+  "a4": "Source",
+  "b4": "Follow line",
+  "c4": "Check version",
+  "a5": "Diff",
+  "b5": "Compare names",
+  "c5": "Inspect bodies"
+}

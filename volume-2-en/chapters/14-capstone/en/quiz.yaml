@@ -1,0 +1,88 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [],
+      "prompt": "What lets the two view authors work in parallel?",
+      "options": [
+        "Agreed inputs and return values",
+        "A shared file both authors must edit"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Each role can check its own file against the agreed interface before the branches merge."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [],
+      "prompt": "Which delivery record qualifies for graduation?",
+      "options": [
+        "A tested delivery from the reference build",
+        "A tested delivery from your own build"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The receipt must trace the installed assistant to the modules you assembled and tested."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [],
+      "prompt": "Two tickets have the same priority. How should you predict their order?",
+      "options": [
+        "Keep their order in the input",
+        "Sort them again by ID"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The priority sort preserves the original order within a tie."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [],
+      "prompt": "Which request should you approve after resuming?",
+      "options": [
+        "The old number copied before the stop",
+        "The current request for the selected role and phase"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Resuming queues fresh requests. Compare the phase and inspect the new number before approving."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "What belongs on the board for a registered empty project?",
+      "options": [
+        "Two columns with zero cards",
+        "The cards from the preceding project"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The empty array belongs to a named project with its own results."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "What should you record before running the blind check?",
+      "options": [
+        "The answer printed by the terminal",
+        "The two columns you predict from the raw tickets"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "An independent prediction gives you something to compare with the observed views."
+    }
+  ]
+}

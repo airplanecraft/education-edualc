@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "08-edit": "p136–155 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p145 实测提交、撤销、再提交三条 Applied。推演 T90 T40 保序；预览后添注释应冲突，注释和旧条件都留存。p154 三份副本来回切换会改错，给练习标 session，再核对冲突保留注释。"
+  },
+  "figures": [
+    "图 8.1–8.5，p137,141,143,146,150 缩略可辨主干。p143 发现 C 保留 C"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p136–155 我能解释审批前重读全文，撤销也要审。页脚改动也使预览过期。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p137 至 p150 先看图再核对动作。p145 实测提交、撤销、再提交三条 Applied。推演 T90 T40 保序；预览后添注释应冲突，注释和旧条件都留存。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p145 实测提交、撤销、再提交三条 Applied。推演 T90 T40 保序；预览后添注释应冲突，注释和旧条件都留存。p154 三份副本来回切换会改错，给练习标 session，再核对冲突保留注释。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 8.1–8.5，p137,141,143,146,150 缩略可辨主干。p143 发现 C 保留 C"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p136–155 能用反例判断，页脚改动也使预览过期。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p154–155 独答六题见 blind.md。p145 实测提交、撤销、再提交三条 Applied。推演 T90 T40 保序；预览后添注释应冲突，注释和旧条件都留存。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p150 回顾能复述“审批前重读全文，撤销也要审”。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p136 起点到 p155 的练习，p145 实测提交、撤销、再提交三条 Applied。推演 T90 T40 保序；预览后添注释应冲突，注释和旧条件都留存。p154 三份副本来回切换会改错，给练习标 session，再核对冲突保留注释。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p143 发现 C 保留 C。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "页脚改动也使预览过期。p145 实测提交、撤销、再提交三条 Applied。推演 T90 T40 保序；预览后添注释应冲突，注释和旧条件都留存。"
+    }
+  }
+}

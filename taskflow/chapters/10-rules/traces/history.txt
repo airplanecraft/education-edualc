@@ -1,0 +1,24 @@
+> List tasks with full identifiers.
+TASK-104, TASK-217
+> List tasks.
+TASK-104, TASK-217
+> /trace
+1: request
+2: request
+> /inspect 1
+users=['List tasks with full identifiers.']; format=ids; source=default
+> /inspect 2
+users=['List tasks with full identifiers.', 'List tasks.']; format=ids; source=default
+> List tasks with full identifiers.
+TASK-104, TASK-217
+> /clear
+Conversation cleared.
+> List tasks.
+TASK-104, TASK-217
+> /trace
+1: request
+2: request
+> /inspect 1
+users=['List tasks with full identifiers.']; format=ids; source=default
+> /inspect 2
+users=['List tasks.']; format=ids; source=default

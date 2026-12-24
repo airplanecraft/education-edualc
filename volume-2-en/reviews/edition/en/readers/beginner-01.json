@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "01-first": "p9–26 初学者代理，未注明实跑处为推演。模型按消息提议，工具访问文件，返回结果进入下一轮即代理循环。批准只放行指定动作。独立题 R4 保留、R7 与 X2 排除，改后旧批准应失效。副本实现 entry，实跑七测 OK、拒绝重提写后 untested、PASS R4、保存第1版。独立修复 R4 成功。MINOR p12 “Keep end available” 与两套目标可能混，建议在 1.4 标练习和目标双路径，再试错目录。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p11 图1.1 缩页可辨 回传虚线较细",
+    "p14 图1.2 缩页可辨 前后T8",
+    "p21 图1.3 缩页可辨 橙字未测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9–26 区分模型提议和工具实读。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p9–26 从纸票到目标选择。p12 “Keep end available” 与两套目标可能混，建议在 1.4 标练习和目标双路径，再试错目录。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p9–26 独立修复 R4 成功。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p9–26 p11 图1.1 缩页可辨 回传虚线较细、p14 图1.2 缩页可辨 前后T8、p21 图1.3 缩页可辨 橙字未测。p12 “Keep end available” 与两套目标可能混，建议在 1.4 标练习和目标双路径，再试错目录。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p9–26 只查数量会放错人。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p9–26 1.6 可排除旧看板猜中，改问具体路径再验。p12 “Keep end available” 与两套目标可能混，建议在 1.4 标练习和目标双路径，再试错目录。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p9–26 交接表能重建写测两步。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p9–26 目标选择引出配置。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p9–26 想知道为什么同号不同票。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p9–26 同标题大小写仍要保留两条。"
+    }
+  }
+}

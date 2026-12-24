@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "10-sidebar": "第10章 冻结PDF p161–177 代理顺读关键段与全部图题，实跑start/check-start。init-repo --pair 实得三路径。推演先收2再收1保留2，采样失败保留旧行标过期。 实操只覆盖所列项目，其他判断为推演。最有帮助的是缩窄再放大能否继续输入？ 优先改「前一轮漏看的变化保持未知」容易把没看到删除当作没删除。加离线轨迹，复测历史不能补写。"
+  },
+  "figures": [
+    "第10章 冻结PDF p161–177 图10.1起依序见p163/166/169/173 按路径查状态，ac光标居中，丢1，重现换实例。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第10章 冻结PDF p161–177 快照是一次观察，刷新序号标先后，实例号区分观察到的同址重建。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第10章 冻结PDF p161–177 继承9章status，每个路径单查。容易把没看到删除当作没删除。加离线轨迹，复测历史不能补写。"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "第10章 冻结PDF p161–177 init-repo --pair 实得三路径。推演先收2再收1保留2，采样失败保留旧行标过期。容易把没看到删除当作没删除。加离线轨迹，复测历史不能补写。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第10章 冻结PDF p161–177 图10.1起依序见p163/166/169/173 按路径查状态，ac光标居中，丢1，重现换实例。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第10章 冻结PDF p161–177 同址同摘要但已见移除，旧请求失效。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第10章 冻结PDF p161–177 盲答6/6，逐题引文见beginner-trial.md。10.6需说明观察空窗，改成画时间线。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第10章 冻结PDF p161–177 章末复述：目录、状态和草稿组成可重做的核验。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第10章 冻结PDF p161–177 继承9章status，每个路径单查。 目录、状态和草稿组成可重做的核验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第10章 冻结PDF p161–177 缩窄再放大能否继续输入？"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第10章 冻结PDF p161–177 同址同摘要但已见移除，旧请求失效。 据此改输入后逐项比对。"
+    }
+  }
+}

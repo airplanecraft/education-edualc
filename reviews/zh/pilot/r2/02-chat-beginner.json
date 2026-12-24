@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_r2beg",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "02-chat": "代理盲读及离线临时副本实跑，非真人。未联网。p20–35。临时 start 写完函数后 test PASS。首次成功 demo 见首问。首次犹豫在 p25 跳读范围，优先加离线接续标记。最有用是替换首答。未做现场配置。"
+  },
+  "figures": [
+    "图2.1 缩图 p23 role 对人 content 对话",
+    "图2.2 缩图 p25 实虚箭头分清收发",
+    "图2.3 缩图 p30 第二列多首答和追问",
+    "图2.4 缩图 p33 test 检查交接"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p23 我可构造 assistant，不能据此证明调用。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p25–26 跳清单2.3 会漏掉上方 make_payload 说明。建议跳到“在 chat.py 实现”并复验离线者能解释 stream。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p24 B4 B21 经 inspect 保留四项，p32 实测 PASS。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p23、25、30、33 缩小仍能从箭头跟到返回字典并点出新增两条。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p31 划掉首轮后，同两张失去所指。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p35 两次分别换首问和追问，均在预期轮 mismatch，六题全对。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 能选择 inspect 看新输入，test 查交接。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p20 找回首章原问，p32 消息中缺本机路径引出读文件。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p31 “意外的首答”让我愿意检查值而非只数四条。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p35 换成 B4 只在第一问就停，知道先查录制差异。"
+    }
+  }
+}

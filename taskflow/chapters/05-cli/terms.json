@@ -1,0 +1,17 @@
+[
+  {
+    "id": "event",
+    "en": "Event",
+    "zh": "事件"
+  },
+  {
+    "id": "step",
+    "en": "Single stepping",
+    "zh": "单步执行"
+  },
+  {
+    "id": "profile",
+    "en": "Model profile",
+    "zh": "模型档案"
+  }
+]

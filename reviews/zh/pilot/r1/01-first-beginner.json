@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_beg",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "01-first": "初学者代理，非真人。盲稿顺读，先封存再核对p74–75。离线临时副本实测，未联网、未安装或试live。p3–19。首次成功为 Chapter 01 files present. 和 Called: A10。1.3 首次得自己选编辑器。实测换票用3.11.9，3.12.12复跑末例及test。最吸引我的是交换两行能排除总取第一行。优先补纯文本保存方法。BAACB 全对。"
+  },
+  "figures": [
+    "p8 图1.1 本机读盘，返回箭头可辨",
+    "p13 图1.2 票号看上方命令，下箭头容易让人连跑",
+    "p16 图1.3 第二位决定文字顺序",
+    "p17 图1.4 从输入到调查三步可读"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "1.1 圈when后能分清提问给出的条件与本机读回的证据。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "1.2–1.4 从终端到解释器再退出，按说明能定位start并运行两个入口。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "1.3 首次保存纯文本要自行挑编辑器，可能另存错后缀。补一例原位保存，关掉重开后查Tickets。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p13 缩小后命令清楚，但两个独立入口间的下箭头像依赖。改成并列，复验只换票时能否只选lab.py。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "1.3 实测A11和A3对调仍选A11，排除按首行取值。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p19 换A8与A42实际叫A42，4先于8。A6和A9叫对，A5与A13又错，能自证旧例不足。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p17 单看卡片能按路径换票，再查输入、结果和源码。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p3、17 诊室现象追到min，下一章还用A10与A2，换过工作副本也不影响。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p13 交换一下就能区分两种解释，愿意马上跑第二遍。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p16 改为先到先叫时要另查到达时间，票号大小已不能裁决。"
+    }
+  }
+}

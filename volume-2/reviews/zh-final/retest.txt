@@ -1,0 +1,26 @@
+PASS queue [('board', 25941), ('cli', 25940)]
+project = "desk"
+checker = "card"
+rule = 1
+
+waiting
+expected wrong project or target
+waiting
+card.txt ready waiting
+expected preview expired
+review
+False
+written ready
+card.txt False
+project.toml True
+True
+expected preview expired
+ready review
+untested failed passed
+'ready' 'ready!'
+failed
+passed
+expired
+expired
+'ready'
+passed

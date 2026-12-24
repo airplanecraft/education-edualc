@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_int",
+  "sha256": "9706baf6640bf9fa29abd071db3f1723a0e39b84290dfc9d67fba887e27cfa83",
+  "chapters": {
+    "04-loop": "中级代理，非真人。OFFLINE=1 临时副本，已读成品代码，未试现场、安装及跨平台。核对正文关键操作段及全部教学图，未逐字校勘。起点检查和成品测试均经 Python 3.12 通过，预答见 intermediate.md。p54–73，由 ch04/start 的 probe 切入。预答实写双轮简化版，核对后另用解释器重建通用 run 和 dispatch，复用 execute、scripted，未做完全闭卷重写。p74–75 对答 5/5。最有用的是 AA/AB 对照。优先补速查卡退出原因。"
+  },
+  "figures": [
+    "p56 图4.1 助手与回单编号相连",
+    "p60 图4.2 最后一轮仍可执行工具",
+    "p65 图4.3 AA/AB 及零读对照清楚，图注称行实际为格",
+    "p71 图4.4 预算和读取可辨，退出项不全"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p62–67 拒发实得 withheld 1，可区分拒绝发送与拒读"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p54–62 从现成探针到回调，读后计数，可在重建版本独立传递"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p64–70 成品 ask 返回 answer 和1，独写循环复验 AA、AB、错号和拒发"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p65 图注前两行后两行与两行两列不符，读者可能竖向对比。改上排下排，复验按行配对"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p66 第二次看内容才能分清 AA 与 AB，实测均两读"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p73 4.2 未要求证明无新增读取，照报错即可。加计数断言，错号重试须失败"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p71 遮第三列仍难复述 withheld、invalid-call。补两种出口，再据卡判拒发与缺号读数"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p54–55 从起点独立回放，编号与第三章一致而内容多了标记"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p67 问题不含短语，让我愿意换值排除背诵"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p67 新标记 sand-6 模拟读取得 answer sand-6 1，拒发改为 withheld 1"
+    }
+  }
+}

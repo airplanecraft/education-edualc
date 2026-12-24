@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "p42-59 end见子计划独增标签、无待批。换条件推演或实测见迁移项。手改目标加注释后停核"
+  },
+  "figures": [
+    "p42-59 缩看图按章内顺序，框内关键词可辨。43/49/53/56 W1缺测，目标版请测，父子同卡，拒绝清零"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p42-59 W1关联多次事件"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p42-59 p46换字节游标需停下来。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p42-59 end见子计划独增标签、无待批。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p42-59 43/49/53/56 W1缺测，目标版请测，父子同卡，拒绝清零。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p42-59 落笔后缺日志仍看文件"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p42-59 3.3能排除重写"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p42-59 交班清楚，三路需翻49。单靠章末不足，补一行上述判断，合书复述。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p42-59 动作号到4章trace"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p42-59 第三种现场值得读"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p42-59 手改目标加注释后停核"
+    }
+  },
+  "blockers": [],
+  "best": "落笔后缺日志仍看文件",
+  "priority": "43/49/53/56 W1缺测，目标版请测，父子同卡，拒绝清零",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

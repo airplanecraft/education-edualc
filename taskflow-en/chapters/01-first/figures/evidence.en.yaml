@@ -1,0 +1,6 @@
+{
+  "code0": "python lab.py demo",
+  "note0": "Read tasks and list matching IDs.",
+  "code1": "python -m edualc demo",
+  "note1": "Request source and read it locally."
+}

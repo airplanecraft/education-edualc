@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lesson": "10-rules",
+  "recordedAt": "2026-12-22T11:41:43.011795+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-m",
+    "edualc.rules"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch10/end/edualc/rules.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "> List tasks with full identifiers.\nTASK-104, TASK-217\n> List tasks.\nTASK-104, TASK-217\n> /trace\n1: request\n2: request\n> /inspect 1\nusers=['List tasks with full identifiers.']; format=ids; source=default\n> /inspect 2\nusers=['List tasks with full identifiers.', 'List tasks.']; format=ids; source=default\n> List tasks with full identifiers.\nTASK-104, TASK-217\n> /clear\nConversation cleared.\n> List tasks.\nTASK-104, TASK-217\n> /trace\n1: request\n2: request\n> /inspect 1\nusers=['List tasks with full identifiers.']; format=ids; source=default\n> /inspect 2\nusers=['List tasks.']; format=ids; source=default\n"
+    }
+  ]
+}

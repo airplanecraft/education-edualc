@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "stable-order"
+      ],
+      "prompt": "T8 arrives before T3. Both are open with equal priority. Which comes first?",
+      "options": [
+        "T8",
+        "T3"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Equal priorities keep their input order."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "handoff"
+      ],
+      "prompt": "What does the function return when every task is done?",
+      "options": [
+        "The string EMPTY",
+        "An empty list"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "EMPTY belongs to the terminal display."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "handoff"
+      ],
+      "prompt": "Which detail should you check first in a passing test record?",
+      "options": [
+        "The version of the file under test",
+        "The number of chat turns"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "An edit creates a version the old record never tested."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "handoff"
+      ],
+      "prompt": "After update proposals are enabled, who decides whether this write goes ahead?",
+      "options": [
+        "The model automatically",
+        "The operator who reviews the diff"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Permission to propose an update and approval of a particular write are separate decisions."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "stable-order"
+      ],
+      "prompt": "How do you check the ordering repair?",
+      "options": [
+        "Compare the complete ID lists for both inputs",
+        "Compare the first item"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Swapping tied tasks can leave the first result unchanged."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "stable-order"
+      ],
+      "prompt": "Open tasks T12, T3, and T11 arrive in that order with equal priority. What does the component return?",
+      "options": [
+        "T12, T3, T11",
+        "T11, T12, T3",
+        "T3, T11, T12"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The component preserves arrival order within each priority."
+    }
+  ]
+}

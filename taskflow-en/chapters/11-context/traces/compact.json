@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "11-context",
+  "recordedAt": "2026-12-22T11:43:32.334652+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "solutions/ch11_ex1.py"
+  ],
+  "env": {},
+  "entry": "solutions/ch11_ex1.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Keep the last failing case while compacting the log.\nBook: Chapter 11, section 11.1\nRun: python solutions/ch11_ex1.py\n\"\"\"\nfrom pathlib import Path\nimport sys\n\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"ch11/end\"))\nfrom edualc.context import handle\n\nstate = {}\nfor line in (\"Review failure\", \"/context compact\", \"Review failure\", \"/context diff\"):\n    print(handle(line, state))\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "FAIL case-17\nCompact on.\ncontext_log.txt:20@3cbf24f1152d FAIL case-17\nremoved=[] added=['convention']\n"
+    }
+  ]
+}

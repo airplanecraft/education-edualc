@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "p162-178 end接收2，实例1到4，未测实时缩窗。换条件推演或实测见迁移项。同实例内容改仍核摘要"
+  },
+  "figures": [
+    "p162-178 缩看图按章内顺序，框内关键词可辨。163/166/169/173 逐路径查，草稿ac，迟到丢弃，消失再现换实例"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p162-178 刷新序和目录实例各管一件事"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p162-178 逐目录取样到历史。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p162-178 end接收2，实例1到4，未测实时缩窗。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p162-178 163/166/169/173 逐路径查，草稿ac，迟到丢弃，消失再现换实例。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p162-178 查询报错不可当消失"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p162-178 10.6离线未知。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p162-178 失败快照连历史长度一起核对"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p162-178 旧实例阻挡下一章错写"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p162-178 同路径会不会同目录"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p162-178 同实例内容改仍核摘要"
+    }
+  },
+  "blockers": [],
+  "best": "查询报错不可当消失",
+  "priority": "163/166/169/173 逐路径查，草稿ac，迟到丢弃，消失再现换实例",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

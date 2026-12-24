@@ -1,0 +1,10 @@
+{
+  "title": "One live call",
+  "a0": "Chat program",
+  "b0": "Local gateway",
+  "b1": "DeepSeek",
+  "request": "Model + messages",
+  "deliver": "Send on approval",
+  "answer": "Reply + usage",
+  "result": "Response dictionary"
+}

@@ -1,0 +1,3246 @@
+[
+ [
+  "1.2",
+  42,
+  "sh",
+  "python3.12 --version"
+ ],
+ [
+  "1.2",
+  46,
+  "powershell",
+  "py -3.12 --version"
+ ],
+ [
+  "1.2",
+  52,
+  "sh",
+  "cd \"path/to/ch01/start\""
+ ],
+ [
+  "1.2",
+  53,
+  "sh",
+  "python lab.py check-start"
+ ],
+ [
+  "1.2",
+  54,
+  "sh",
+  "python lab.py demo"
+ ],
+ [
+  "1.3",
+  70,
+  "sh",
+  "python lab.py try --finish Web:T5"
+ ],
+ [
+  "1.3",
+  89,
+  "sh",
+  "python lab.py demo 1.2"
+ ],
+ [
+  "1.3",
+  90,
+  "sh",
+  "python lab.py try --finish Web:T5"
+ ],
+ [
+  "1.3",
+  104,
+  "sh",
+  "python main.py ready Web"
+ ],
+ [
+  "1.3",
+  105,
+  "sh",
+  "python main.py ready API"
+ ],
+ [
+  "1.3",
+  106,
+  "sh",
+  "python main.py ready Docs"
+ ],
+ [
+  "1.4",
+  124,
+  "sh",
+  "python lab.py prepare search"
+ ],
+ [
+  "1.4",
+  135,
+  "sh",
+  "python lab.py test 1.4"
+ ],
+ [
+  "1.4",
+  141,
+  "sh",
+  "python -m edualc --learn"
+ ],
+ [
+  "1.5",
+  206,
+  "sh",
+  "python lab.py save-part"
+ ],
+ [
+  "1.5",
+  216,
+  "sh",
+  "python lab.py import-part \"path/to/copy/my-build/ch01/1\""
+ ],
+ [
+  "1.5",
+  221,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.1",
+  3,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.1",
+  10,
+  "inline",
+  "python lab.py demo 2.1",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.1",
+  19,
+  "sh",
+  "python lab.py check-start"
+ ],
+ [
+  "2.1",
+  20,
+  "sh",
+  "python lab.py demo 2.1"
+ ],
+ [
+  "2.2",
+  37,
+  "inline",
+  "python -m edualc --learn",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.2",
+  37,
+  "inline",
+  "/config show",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.2",
+  39,
+  "inline",
+  "python -m edualc --learn --project API",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.2",
+  45,
+  "inline",
+  "/config show",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.2",
+  54,
+  "sh",
+  "python -m edualc --learn --project API"
+ ],
+ [
+  "2.2",
+  58,
+  "text",
+  "/config show"
+ ],
+ [
+  "2.2",
+  59,
+  "text",
+  "/exit"
+ ],
+ [
+  "2.2",
+  69,
+  "sh",
+  "python -m edualc --learn --project Wbe"
+ ],
+ [
+  "2.3",
+  97,
+  "text",
+  "/permissions"
+ ],
+ [
+  "2.3",
+  98,
+  "text",
+  "/propose"
+ ],
+ [
+  "2.3",
+  99,
+  "text",
+  "/approve"
+ ],
+ [
+  "2.4",
+  114,
+  "inline",
+  "python lab.py replay",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.4",
+  114,
+  "inline",
+  "python lab.py replay \"ready API\"",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.4",
+  119,
+  "inline",
+  "python lab.py replay history",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "2.4",
+  132,
+  "sh",
+  "python lab.py replay \"ready Web\""
+ ],
+ [
+  "2.4",
+  133,
+  "sh",
+  "python lab.py replay \"ready API\""
+ ],
+ [
+  "2.4",
+  145,
+  "sh",
+  "python model_lab.py history"
+ ],
+ [
+  "2.4",
+  152,
+  "inline",
+  "python model_lab.py check",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.4",
+  166,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "2.4",
+  166,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.1",
+  5,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.1",
+  5,
+  "inline",
+  "python lab.py demo 3.1",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.1",
+  18,
+  "inline",
+  "python lab.py test 3.1",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.1",
+  18,
+  "inline",
+  "python lab.py prepare interrupt",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.2",
+  34,
+  "inline",
+  "python lab.py demo 3.2",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.2",
+  41,
+  "inline",
+  "python lab.py test 3.1",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.2",
+  41,
+  "inline",
+  "python lab.py test 3.2",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.2",
+  41,
+  "inline",
+  "python lab.py damage tail",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.2",
+  50,
+  "bash",
+  "python lab.py demo 3.2"
+ ],
+ [
+  "3.2",
+  51,
+  "bash",
+  "python lab.py test 3.2"
+ ],
+ [
+  "3.3",
+  66,
+  "inline",
+  "python lab.py demo 3.3",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.3",
+  77,
+  "inline",
+  "python lab.py test 3.3",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.3",
+  77,
+  "inline",
+  "python lab.py interrupt",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.3",
+  77,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.3",
+  79,
+  "inline",
+  "python lab.py prepare failed",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.3",
+  79,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.3",
+  88,
+  "bash",
+  "python lab.py prepare interrupt"
+ ],
+ [
+  "3.3",
+  89,
+  "bash",
+  "python lab.py interrupt"
+ ],
+ [
+  "3.3",
+  95,
+  "bash",
+  "python lab.py"
+ ],
+ [
+  "3.3",
+  99,
+  "text",
+  "/sessions"
+ ],
+ [
+  "3.3",
+  100,
+  "text",
+  "/resume"
+ ],
+ [
+  "3.3",
+  101,
+  "text",
+  "/trace"
+ ],
+ [
+  "3.3",
+  109,
+  "text",
+  "/resume wrong-session"
+ ],
+ [
+  "3.3",
+  110,
+  "text",
+  "/sessions"
+ ],
+ [
+  "3.3",
+  111,
+  "text",
+  "/trace"
+ ],
+ [
+  "3.4",
+  130,
+  "inline",
+  "python lab.py demo 3.4",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.4",
+  130,
+  "inline",
+  "python lab.py test 3.4",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.4",
+  132,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.4",
+  139,
+  "text",
+  "/plan 先筛项目再查状态"
+ ],
+ [
+  "3.4",
+  140,
+  "text",
+  "/plan"
+ ],
+ [
+  "3.4",
+  141,
+  "text",
+  "/fork"
+ ],
+ [
+  "3.4",
+  147,
+  "text",
+  "/plan 先筛项目再查标签"
+ ],
+ [
+  "3.4",
+  148,
+  "text",
+  "/plan"
+ ],
+ [
+  "3.4",
+  154,
+  "text",
+  "/resume"
+ ],
+ [
+  "3.4",
+  155,
+  "text",
+  "/plan"
+ ],
+ [
+  "3.4",
+  156,
+  "text",
+  "/exit"
+ ],
+ [
+  "3.5",
+  165,
+  "inline",
+  "python lab.py preflight rejected",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.5",
+  171,
+  "inline",
+  "python lab.py test 3.5",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.5",
+  183,
+  "bash",
+  "python lab.py preflight rejected"
+ ],
+ [
+  "3.5",
+  184,
+  "bash",
+  "python lab.py"
+ ],
+ [
+  "3.5",
+  193,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.5",
+  193,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "3.5",
+  195,
+  "inline",
+  "python ../../solutions/ch03_ex1.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "4.1",
+  8,
+  "sh",
+  "python lab.py demo 4.1"
+ ],
+ [
+  "4.1",
+  9,
+  "sh",
+  "python lab.py demo 4.2"
+ ],
+ [
+  "4.1",
+  17,
+  "sh",
+  "cd ch04/start"
+ ],
+ [
+  "4.1",
+  18,
+  "sh",
+  "python lab.py check-start"
+ ],
+ [
+  "4.1",
+  19,
+  "sh",
+  "python lab.py demo 4.1"
+ ],
+ [
+  "4.1",
+  40,
+  "sh",
+  "python lab.py session"
+ ],
+ [
+  "4.1",
+  44,
+  "text",
+  "/context"
+ ],
+ [
+  "4.1",
+  45,
+  "text",
+  "/exit"
+ ],
+ [
+  "4.2",
+  68,
+  "sh",
+  "python lab.py demo 4.2"
+ ],
+ [
+  "4.3",
+  110,
+  "text",
+  "/trace W7/A3"
+ ],
+ [
+  "4.3",
+  111,
+  "text",
+  "Why did W7/A3 report empty label?"
+ ],
+ [
+  "4.3",
+  112,
+  "text",
+  "/context"
+ ],
+ [
+  "4.3",
+  113,
+  "text",
+  "/trace W7/A3"
+ ],
+ [
+  "4.3",
+  114,
+  "text",
+  "/memory list"
+ ],
+ [
+  "4.3",
+  115,
+  "text",
+  "/exit"
+ ],
+ [
+  "4.4",
+  137,
+  "inline",
+  "python lab.py session",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "4.4",
+  142,
+  "text",
+  "/memory find login"
+ ],
+ [
+  "4.4",
+  143,
+  "text",
+  "/context"
+ ],
+ [
+  "4.4",
+  144,
+  "text",
+  "/exit"
+ ],
+ [
+  "4.5",
+  187,
+  "sh",
+  "python lab.py test all"
+ ],
+ [
+  "4.5",
+  188,
+  "sh",
+  "python lab.py save-part"
+ ],
+ [
+  "5.1",
+  5,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.1",
+  5,
+  "inline",
+  "python lab.py probe search",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.1",
+  16,
+  "sh",
+  "python lab.py probe search --finish API:T8"
+ ],
+ [
+  "5.1",
+  21,
+  "inline",
+  "python lab.py probe search --finish Web:T8",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.1",
+  27,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.2",
+  39,
+  "inline",
+  "python lab.py test 5.2",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.3",
+  64,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.3",
+  73,
+  "inline",
+  "python lab.py test 5.3",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.4",
+  100,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.4",
+  108,
+  "inline",
+  "python lab.py demo all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.4",
+  115,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.4",
+  115,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.4",
+  117,
+  "inline",
+  "python ../../solutions/ch05_ex1.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "5.4",
+  117,
+  "inline",
+  "python ../../solutions/ch05_ex2.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.1",
+  7,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.1",
+  7,
+  "inline",
+  "python lab.py demo 6.1",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.2",
+  30,
+  "inline",
+  "python lab.py demo 6.2",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.2",
+  40,
+  "inline",
+  "python lab.py test 6.1",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.2",
+  40,
+  "inline",
+  "python lab.py probe wrong-root",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "6.2",
+  45,
+  "python",
+  "from pathlib import Path"
+ ],
+ [
+  "6.2",
+  46,
+  "python",
+  "from tempfile import TemporaryDirectory"
+ ],
+ [
+  "6.2",
+  47,
+  "python",
+  "from lab import initialize"
+ ],
+ [
+  "6.2",
+  48,
+  "python",
+  "import hooks as h"
+ ],
+ [
+  "6.2",
+  49,
+  "python",
+  "box = TemporaryDirectory()"
+ ],
+ [
+  "6.2",
+  50,
+  "python",
+  "root = Path(box.name)"
+ ],
+ [
+  "6.2",
+  51,
+  "python",
+  "initialize(root)"
+ ],
+ [
+  "6.2",
+  52,
+  "python",
+  "card = root / \"card.txt\""
+ ],
+ [
+  "6.2",
+  53,
+  "python",
+  "print((root / \"project.toml\").read_text())"
+ ],
+ [
+  "6.2",
+  54,
+  "python",
+  "print(card.read_text())"
+ ],
+ [
+  "6.2",
+  60,
+  "python",
+  "h.preview(root, \"\", \"card.txt\", \"ready\", \"ready\")"
+ ],
+ [
+  "6.2",
+  61,
+  "python",
+  "print(card.read_text())"
+ ],
+ [
+  "6.2",
+  67,
+  "python",
+  "p = h.preview(root, \"desk\", \"card.txt\", \"ready\", \"ready\")"
+ ],
+ [
+  "6.2",
+  68,
+  "python",
+  "print(p[\"target\"], p[\"content\"], card.read_text())"
+ ],
+ [
+  "6.2",
+  76,
+  "python",
+  "card.write_text(\"review\")"
+ ],
+ [
+  "6.2",
+  77,
+  "python",
+  "h.write(root, p, True)"
+ ],
+ [
+  "6.2",
+  78,
+  "python",
+  "print(card.read_text())"
+ ],
+ [
+  "6.2",
+  84,
+  "python",
+  "fresh = h.preview(root, \"desk\", \"card.txt\", \"ready\", \"ready\")"
+ ],
+ [
+  "6.2",
+  85,
+  "python",
+  "print(fresh[\"version\"][\"files\"] == p[\"version\"][\"files\"])"
+ ],
+ [
+  "6.2",
+  86,
+  "python",
+  "print(h.write(root, fresh, True), card.read_text())"
+ ],
+ [
+  "6.2",
+  92,
+  "python",
+  "for name, old in p[\"version\"][\"files\"].items():"
+ ],
+ [
+  "6.2",
+  93,
+  "python",
+  "    print(name, old == fresh[\"version\"][\"files\"][name])"
+ ],
+ [
+  "6.2",
+  99,
+  "python",
+  "other = root / \"neighbor\""
+ ],
+ [
+  "6.2",
+  100,
+  "python",
+  "other.mkdir()"
+ ],
+ [
+  "6.2",
+  101,
+  "python",
+  "initialize(other)"
+ ],
+ [
+  "6.2",
+  102,
+  "python",
+  "(other / \"card.txt\").write_text(\"review\")"
+ ],
+ [
+  "6.2",
+  103,
+  "python",
+  "print(h.stamp(other, \"ready\") == fresh[\"version\"])"
+ ],
+ [
+  "6.2",
+  104,
+  "python",
+  "h.write(other, fresh, True)"
+ ],
+ [
+  "6.2",
+  105,
+  "python",
+  "print(card.read_text(), (other / \"card.txt\").read_text())"
+ ],
+ [
+  "6.3",
+  112,
+  "inline",
+  "python lab.py demo 6.3",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.3",
+  121,
+  "inline",
+  "python lab.py test 6.3",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.3",
+  126,
+  "python",
+  "import importlib"
+ ],
+ [
+  "6.3",
+  127,
+  "python",
+  "importlib.reload(h)"
+ ],
+ [
+  "6.3",
+  133,
+  "python",
+  "skipped = h.after_tool(root, \"ready\", False)"
+ ],
+ [
+  "6.3",
+  134,
+  "python",
+  "failed = h.after_tool(root, \"ready!\", True)"
+ ],
+ [
+  "6.3",
+  135,
+  "python",
+  "passed = h.after_tool(root, \"ready\", True)"
+ ],
+ [
+  "6.3",
+  136,
+  "python",
+  "print(skipped[\"status\"], failed[\"status\"], passed[\"status\"])"
+ ],
+ [
+  "6.3",
+  137,
+  "python",
+  "print(repr(card.read_text()), repr(failed[\"version\"][\"input\"]))"
+ ],
+ [
+  "6.4",
+  152,
+  "inline",
+  "python lab.py probe timeout",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.4",
+  160,
+  "inline",
+  "python lab.py test 6.4",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.4",
+  165,
+  "python",
+  "print(h.verify(root, \"ready!\", failed))"
+ ],
+ [
+  "6.4",
+  166,
+  "python",
+  "print(h.verify(root, \"ready\", passed))"
+ ],
+ [
+  "6.4",
+  167,
+  "python",
+  "print(h.verify(root, \"ready!\", passed))"
+ ],
+ [
+  "6.4",
+  173,
+  "python",
+  "rules = root / \"project.toml\""
+ ],
+ [
+  "6.4",
+  174,
+  "python",
+  "old_rules = rules.read_bytes()"
+ ],
+ [
+  "6.4",
+  175,
+  "python",
+  "rules.write_bytes(old_rules + b\"# second review\\n\")"
+ ],
+ [
+  "6.4",
+  176,
+  "python",
+  "print(h.verify(root, \"ready\", passed))"
+ ],
+ [
+  "6.4",
+  177,
+  "python",
+  "print(repr(card.read_text()))"
+ ],
+ [
+  "6.4",
+  189,
+  "python",
+  "rules.write_bytes(old_rules)"
+ ],
+ [
+  "6.4",
+  190,
+  "python",
+  "print(h.verify(root, \"ready\", passed))"
+ ],
+ [
+  "6.4",
+  191,
+  "python",
+  "box.cleanup()"
+ ],
+ [
+  "6.4",
+  192,
+  "python",
+  "exit()"
+ ],
+ [
+  "6.4",
+  195,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "6.4",
+  195,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.1",
+  7,
+  "inline",
+  "python -m venv env",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.1",
+  7,
+  "inline",
+  "source env/bin/activate",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.1",
+  10,
+  "sh",
+  "python -m pip install --no-index --find-links wheels -r requirements.txt"
+ ],
+ [
+  "7.1",
+  14,
+  "sh",
+  "python -m pip install -r requirements.txt"
+ ],
+ [
+  "7.1",
+  19,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.1",
+  21,
+  "inline",
+  "python lab.py probe rules",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.2",
+  47,
+  "inline",
+  "python lab.py probe server",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.3",
+  57,
+  "inline",
+  "python lab.py /mcp list",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.3",
+  75,
+  "inline",
+  "python lab.py /mcp rules API",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "7.3",
+  84,
+  "sh",
+  "python -m unittest test_client.RuleChecks.test_selection"
+ ],
+ [
+  "7.4",
+  102,
+  "inline",
+  "python lab.py /mcp team:rules API",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.4",
+  104,
+  "inline",
+  "python lab.py probe text",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.4",
+  118,
+  "sh",
+  "python -m unittest test_client.RuleChecks.test_validation"
+ ],
+ [
+  "7.5",
+  127,
+  "inline",
+  "python lab.py probe disconnect",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.5",
+  141,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.5",
+  141,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "7.5",
+  146,
+  "sh",
+  "python ../../solutions/ch07_ex1.py"
+ ],
+ [
+  "7.5",
+  152,
+  "sh",
+  "python ../../solutions/ch07_ex2.py"
+ ],
+ [
+  "8.1",
+  9,
+  "inline",
+  "python -m venv env",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.1",
+  9,
+  "inline",
+  "source env/bin/activate",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.1",
+  12,
+  "sh",
+  "python -m pip install -r requirements.txt"
+ ],
+ [
+  "8.1",
+  16,
+  "sh",
+  "python -m pip install --no-index --find-links wheels -r requirements.txt"
+ ],
+ [
+  "8.1",
+  22,
+  "sh",
+  "python -c \"import sys; print(sys.executable)\""
+ ],
+ [
+  "8.1",
+  27,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.1",
+  47,
+  "python",
+  "from pathlib import Path"
+ ],
+ [
+  "8.1",
+  48,
+  "python",
+  "import tomllib"
+ ],
+ [
+  "8.1",
+  49,
+  "python",
+  "package = Path(\"team-kit\").resolve()"
+ ],
+ [
+  "8.1",
+  50,
+  "python",
+  "manifest = tomllib.loads((package / \"plugin.toml\").read_text())"
+ ],
+ [
+  "8.1",
+  51,
+  "python",
+  "print(package / manifest[\"skill\"])"
+ ],
+ [
+  "8.1",
+  52,
+  "python",
+  "print(package / manifest[\"service\"])"
+ ],
+ [
+  "8.1",
+  53,
+  "python",
+  "print((package / manifest[\"skill\"]).read_text().splitlines()[0])"
+ ],
+ [
+  "8.2",
+  62,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.2",
+  62,
+  "inline",
+  "/plugins inspect",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.2",
+  62,
+  "inline",
+  "/plugins install team-kit",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.2",
+  73,
+  "inline",
+  "/plugins enable team-kit",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.2",
+  75,
+  "inline",
+  "/mcp list",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.2",
+  75,
+  "inline",
+  "/rules Docs",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.3",
+  97,
+  "inline",
+  "python lab.py sandbox plugin",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.3",
+  97,
+  "inline",
+  "/plugins disable team-kit",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.3",
+  99,
+  "inline",
+  "/mcp list",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.4",
+  113,
+  "inline",
+  "python lab.py sandbox plugin",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.4",
+  115,
+  "inline",
+  "/remember keep",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.4",
+  121,
+  "inline",
+  "/plugins disable team-kit",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.4",
+  121,
+  "inline",
+  "/plugins remove team-kit",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.4",
+  125,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "8.4",
+  125,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.1",
+  5,
+  "inline",
+  "python lab.py preflight",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.1",
+  7,
+  "inline",
+  "git --version",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.1",
+  7,
+  "inline",
+  "git --version",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.1",
+  9,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.1",
+  9,
+  "inline",
+  "python lab.py preview",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.1",
+  22,
+  "bash",
+  "python main.py ready API"
+ ],
+ [
+  "9.1",
+  23,
+  "bash",
+  "python main.py ready Docs"
+ ],
+ [
+  "9.1",
+  27,
+  "bash",
+  "python main.py board API"
+ ],
+ [
+  "9.1",
+  28,
+  "bash",
+  "python main.py board Docs"
+ ],
+ [
+  "9.2",
+  40,
+  "inline",
+  "python lab.py init-repo",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  40,
+  "inline",
+  "python lab.py where",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  42,
+  "inline",
+  "git status",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  42,
+  "inline",
+  "git log -1 --oneline",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  42,
+  "inline",
+  "git rev-parse HEAD",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  42,
+  "inline",
+  "git diff",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  44,
+  "inline",
+  "git add README.md",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  44,
+  "inline",
+  "git diff --cached",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.2",
+  44,
+  "inline",
+  "git commit -m \"Explain inputs\"",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "9.2",
+  53,
+  "bash",
+  "git restore --staged README.md"
+ ],
+ [
+  "9.2",
+  54,
+  "bash",
+  "git status --short"
+ ],
+ [
+  "9.2",
+  57,
+  "inline",
+  "git show HEAD:README.md",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.3",
+  69,
+  "bash",
+  "git worktree add -b cli ../cli"
+ ],
+ [
+  "9.3",
+  70,
+  "bash",
+  "git worktree add -b board ../board"
+ ],
+ [
+  "9.3",
+  71,
+  "bash",
+  "git worktree list --porcelain"
+ ],
+ [
+  "9.3",
+  74,
+  "inline",
+  "git branch --show-current",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.3",
+  80,
+  "inline",
+  "git rev-parse --git-common-dir",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.3",
+  82,
+  "inline",
+  "git rev-parse --show-toplevel",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.3",
+  87,
+  "bash",
+  "git -C ../cli branch --show-current"
+ ],
+ [
+  "9.3",
+  88,
+  "bash",
+  "git -C ../board branch --show-current"
+ ],
+ [
+  "9.3",
+  89,
+  "bash",
+  "git branch --show-current"
+ ],
+ [
+  "9.3",
+  94,
+  "inline",
+  "git branch --list cli board",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  102,
+  "bash",
+  "python check.py cli --wiring"
+ ],
+ [
+  "9.4",
+  103,
+  "bash",
+  "python check.py cli"
+ ],
+ [
+  "9.4",
+  104,
+  "bash",
+  "git diff"
+ ],
+ [
+  "9.4",
+  105,
+  "bash",
+  "git status --short"
+ ],
+ [
+  "9.4",
+  108,
+  "inline",
+  "git add cli_view.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  108,
+  "inline",
+  "git diff --cached",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  108,
+  "inline",
+  "git commit -m \"List ready tasks by project\"",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  108,
+  "inline",
+  "git rev-parse HEAD",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  114,
+  "inline",
+  "python check.py board --wiring",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "9.4",
+  114,
+  "inline",
+  "python check.py board",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  114,
+  "inline",
+  "git add board_view.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  114,
+  "inline",
+  "git commit -m \"Show ready and waiting columns\"",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "9.4",
+  114,
+  "inline",
+  "git show --stat cli",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  114,
+  "inline",
+  "git show --stat board",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  116,
+  "inline",
+  "python lab.py probe coverage",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  123,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.4",
+  123,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.5",
+  138,
+  "inline",
+  "git -C ../cli status --short",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "9.5",
+  145,
+  "bash",
+  "git worktree remove ../cli"
+ ],
+ [
+  "9.5",
+  146,
+  "bash",
+  "git worktree list"
+ ],
+ [
+  "9.5",
+  147,
+  "bash",
+  "git branch"
+ ],
+ [
+  "9.5",
+  148,
+  "bash",
+  "git rev-parse cli"
+ ],
+ [
+  "9.5",
+  151,
+  "inline",
+  "git worktree add ../cli cli",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.5",
+  153,
+  "inline",
+  "git diff",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.5",
+  155,
+  "inline",
+  "git show cli:handoff.txt",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "9.5",
+  161,
+  "bash",
+  "git diff --name-only main...cli"
+ ],
+ [
+  "9.5",
+  162,
+  "bash",
+  "git diff --name-only main...board"
+ ],
+ [
+  "10.1",
+  10,
+  "bash",
+  "python lab.py check-start"
+ ],
+ [
+  "10.1",
+  11,
+  "bash",
+  "python lab.py init-repo --pair"
+ ],
+ [
+  "10.1",
+  14,
+  "inline",
+  "git worktree list --porcelain",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.1",
+  27,
+  "inline",
+  "git -C ../cli status --porcelain",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.1",
+  27,
+  "inline",
+  "git -C ../board status --porcelain",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.1",
+  34,
+  "python",
+  "import os, subprocess"
+ ],
+ [
+  "10.1",
+  35,
+  "python",
+  "raw = subprocess.check_output([\"git\", \"worktree\", \"list\", \"--porcelain\", \"-z\"])"
+ ],
+ [
+  "10.1",
+  36,
+  "python",
+  "record = os.fsdecode(raw).rstrip(\"\\0\").split(\"\\0\\0\")[0]"
+ ],
+ [
+  "10.1",
+  37,
+  "python",
+  "print(repr(record))"
+ ],
+ [
+  "10.1",
+  38,
+  "python",
+  "for item in record.split(\"\\0\"):"
+ ],
+ [
+  "10.1",
+  39,
+  "python",
+  "    key, _, value = item.partition(\" \")"
+ ],
+ [
+  "10.1",
+  40,
+  "python",
+  "    print(key, repr(value))"
+ ],
+ [
+  "10.1",
+  46,
+  "inline",
+  "git rev-parse --show-toplevel",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.2",
+  65,
+  "inline",
+  "python lab.py chat",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.3",
+  79,
+  "inline",
+  "git -C ../cli status --porcelain",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.3",
+  95,
+  "bash",
+  "python lab.py probe delayed"
+ ],
+ [
+  "10.3",
+  96,
+  "bash",
+  "python lab.py chat"
+ ],
+ [
+  "10.3",
+  99,
+  "inline",
+  "git -C ../cli diff",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.3",
+  110,
+  "python",
+  "from sidebar import State"
+ ],
+ [
+  "10.3",
+  111,
+  "python",
+  "st = State()"
+ ],
+ [
+  "10.3",
+  112,
+  "python",
+  "rows = {\"cli\": (\"cli\", \"abcd\", False)}"
+ ],
+ [
+  "10.3",
+  113,
+  "python",
+  "st.accept(5, rows, \"09:00\")"
+ ],
+ [
+  "10.3",
+  114,
+  "python",
+  "st.accept(7, None, \"09:01\")"
+ ],
+ [
+  "10.3",
+  115,
+  "python",
+  "print(st.seq, st.success, list(st.rows), st.stale)"
+ ],
+ [
+  "10.3",
+  116,
+  "python",
+  "st.accept(6, {}, \"09:02\")"
+ ],
+ [
+  "10.3",
+  117,
+  "python",
+  "print(st.seq, st.success, list(st.rows), st.stale)"
+ ],
+ [
+  "10.4",
+  134,
+  "inline",
+  "git -C ../cli status --porcelain",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.4",
+  137,
+  "bash",
+  "git worktree remove ../cli"
+ ],
+ [
+  "10.4",
+  143,
+  "bash",
+  "git worktree add ../cli cli"
+ ],
+ [
+  "10.4",
+  146,
+  "inline",
+  "git -C ../cli status --porcelain",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.4",
+  152,
+  "inline",
+  "git -C ../cli status --short",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "10.4",
+  152,
+  "inline",
+  "git -C ../cli diff",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.4",
+  167,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "10.4",
+  167,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.1",
+  5,
+  "inline",
+  "python lab.py compare-plan",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.2",
+  13,
+  "inline",
+  "python lab.py init",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.2",
+  13,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.2",
+  16,
+  "text",
+  "/tasks add cli"
+ ],
+ [
+  "11.2",
+  17,
+  "text",
+  "/tasks run serial"
+ ],
+ [
+  "11.2",
+  18,
+  "text",
+  "/agents"
+ ],
+ [
+  "11.2",
+  19,
+  "text",
+  "/tasks"
+ ],
+ [
+  "11.2",
+  22,
+  "inline",
+  "git status --short",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.3",
+  41,
+  "python",
+  "from core import ready"
+ ],
+ [
+  "11.3",
+  43,
+  "python",
+  "TITLE = \"Ready\""
+ ],
+ [
+  "11.3",
+  45,
+  "python",
+  "def view(project):"
+ ],
+ [
+  "11.3",
+  46,
+  "python",
+  "    return ready(project)"
+ ],
+ [
+  "11.3",
+  49,
+  "inline",
+  "python lab.py draft cli",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.3",
+  49,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.3",
+  54,
+  "inline",
+  "python check.py cli",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.4",
+  62,
+  "inline",
+  "python lab.py probe queue",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.4",
+  71,
+  "python",
+  "import multiprocessing as mp"
+ ],
+ [
+  "11.4",
+  72,
+  "python",
+  "import os"
+ ],
+ [
+  "11.4",
+  73,
+  "python",
+  "from multiprocessing.connection import wait"
+ ],
+ [
+  "11.4",
+  91,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.4",
+  91,
+  "inline",
+  "python lab.py init",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.4",
+  91,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.4",
+  94,
+  "text",
+  "/tasks add cli"
+ ],
+ [
+  "11.4",
+  95,
+  "text",
+  "/tasks add board"
+ ],
+ [
+  "11.4",
+  96,
+  "text",
+  "/tasks run parallel"
+ ],
+ [
+  "11.4",
+  97,
+  "text",
+  "/tasks select board"
+ ],
+ [
+  "11.4",
+  98,
+  "text",
+  "/diff"
+ ],
+ [
+  "11.4",
+  106,
+  "inline",
+  "python lab.py init",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.4",
+  106,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.5",
+  115,
+  "text",
+  "/usage reserve board"
+ ],
+ [
+  "11.5",
+  116,
+  "text",
+  "/usage reserve cli"
+ ],
+ [
+  "11.5",
+  117,
+  "text",
+  "/usage"
+ ],
+ [
+  "11.5",
+  118,
+  "text",
+  "/usage unknown board"
+ ],
+ [
+  "11.5",
+  121,
+  "inline",
+  "python lab.py init",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.5",
+  121,
+  "inline",
+  "python lab.py",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.7",
+  145,
+  "inline",
+  "python lab.py interrupt pair",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.7",
+  161,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.7",
+  161,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "11.7",
+  161,
+  "inline",
+  "python lab.py interrupt pair --first board",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "12.1",
+  8,
+  "bash",
+  "python lab.py check-start"
+ ],
+ [
+  "12.1",
+  9,
+  "bash",
+  "python lab.py init-repo --completed"
+ ],
+ [
+  "12.1",
+  15,
+  "bash",
+  "git -C ../cli log -1 --oneline"
+ ],
+ [
+  "12.1",
+  16,
+  "bash",
+  "git -C ../board log -1 --oneline"
+ ],
+ [
+  "12.1",
+  17,
+  "bash",
+  "git -C ../cli status --porcelain"
+ ],
+ [
+  "12.1",
+  18,
+  "bash",
+  "git -C ../board status --porcelain"
+ ],
+ [
+  "12.1",
+  19,
+  "bash",
+  "git merge --no-edit cli"
+ ],
+ [
+  "12.1",
+  20,
+  "bash",
+  "git merge --no-edit board"
+ ],
+ [
+  "12.1",
+  21,
+  "bash",
+  "git log --graph --oneline --all"
+ ],
+ [
+  "12.1",
+  22,
+  "bash",
+  "git merge-base --is-ancestor cli HEAD"
+ ],
+ [
+  "12.1",
+  23,
+  "bash",
+  "echo $?"
+ ],
+ [
+  "12.1",
+  24,
+  "bash",
+  "git merge-base --is-ancestor board HEAD"
+ ],
+ [
+  "12.1",
+  25,
+  "bash",
+  "echo $?"
+ ],
+ [
+  "12.2",
+  39,
+  "bash",
+  "python check.py cli"
+ ],
+ [
+  "12.2",
+  40,
+  "bash",
+  "python check.py board"
+ ],
+ [
+  "12.2",
+  41,
+  "bash",
+  "python main.py ready API"
+ ],
+ [
+  "12.2",
+  42,
+  "bash",
+  "python main.py board API"
+ ],
+ [
+  "12.3",
+  86,
+  "sh",
+  "cd .."
+ ],
+ [
+  "12.3",
+  87,
+  "sh",
+  "python crosscheck.py"
+ ],
+ [
+  "12.3",
+  88,
+  "sh",
+  "cd start"
+ ],
+ [
+  "12.3",
+  94,
+  "sh",
+  "python lab.py assess"
+ ],
+ [
+  "12.4",
+  120,
+  "inline",
+  "python lab.py compare",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "12.6",
+  154,
+  "sh",
+  "python tests/test_model_lab.py"
+ ],
+ [
+  "13.1",
+  7,
+  "inline",
+  "python lab.py check-start",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.1",
+  15,
+  "inline",
+  "python lab.py test all",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.1",
+  15,
+  "inline",
+  "python lab.py save-part",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.1",
+  20,
+  "inline",
+  "python lab.py assemble --mine",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.1",
+  22,
+  "inline",
+  "python lab.py assemble --reference",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "13.2",
+  34,
+  "inline",
+  "python lab.py build --mine",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.2",
+  42,
+  "inline",
+  "python lab.py install-check --mine",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.2",
+  44,
+  "inline",
+  "python -I -c \"import edualc; print(edualc.__file__)\"",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "13.3",
+  53,
+  "inline",
+  "python lab.py acceptance --mine",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "13.4",
+  73,
+  "inline",
+  "python lab.py select-build --mine",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.4",
+  77,
+  "inline",
+  "python lab.py init-repo --integrated",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.4",
+  77,
+  "inline",
+  "git status --short",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.4",
+  77,
+  "inline",
+  "git rev-parse HEAD",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.4",
+  81,
+  "inline",
+  "python lab.py export",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "13.4",
+  86,
+  "console",
+  "python lab.py verify-release"
+ ],
+ [
+  "13.4",
+  87,
+  "console",
+  "python lab.py install"
+ ],
+ [
+  "13.4",
+  88,
+  "console",
+  "python lab.py handoff-check --target delivered"
+ ],
+ [
+  "13.6",
+  120,
+  "console",
+  "python lab.py handoff-check --target delivered --profile alternate"
+ ],
+ [
+  "14.1",
+  12,
+  "sh",
+  "python lab.py check-start"
+ ],
+ [
+  "14.1",
+  13,
+  "sh",
+  "python lab.py select-build --mine"
+ ],
+ [
+  "14.1",
+  14,
+  "sh",
+  "python lab.py probe stale-binding"
+ ],
+ [
+  "14.1",
+  24,
+  "inline",
+  "python lab.py init-repo --pair",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.1",
+  32,
+  "inline",
+  "git status --short --branch",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "14.2",
+  50,
+  "inline",
+  "python lab.py work",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.2",
+  53,
+  "text",
+  "/tasks add cli"
+ ],
+ [
+  "14.2",
+  54,
+  "text",
+  "/tasks add board"
+ ],
+ [
+  "14.2",
+  55,
+  "text",
+  "/tasks"
+ ],
+ [
+  "14.2",
+  56,
+  "text",
+  "/tasks run parallel"
+ ],
+ [
+  "14.2",
+  59,
+  "inline",
+  "/tasks select cli",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.2",
+  59,
+  "inline",
+  "/tasks select board",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.3",
+  73,
+  "inline",
+  "python lab.py work",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.3",
+  75,
+  "inline",
+  "python check.py cli",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.3",
+  75,
+  "inline",
+  "python check.py board",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.3",
+  79,
+  "inline",
+  "python main.py ready Mobile",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.3",
+  79,
+  "inline",
+  "python main.py board Mobile",
+  [
+   "poppler-wrapped",
+   "pdfkit-wrapped"
+  ]
+ ],
+ [
+  "14.4",
+  87,
+  "inline",
+  "python lab.py export",
+  [
+   "poppler",
+   "pdfkit"
+  ]
+ ],
+ [
+  "14.4",
+  96,
+  "sh",
+  "python lab.py verify-release"
+ ],
+ [
+  "14.4",
+  97,
+  "sh",
+  "python lab.py install"
+ ],
+ [
+  "14.4",
+  98,
+  "sh",
+  "python lab.py handoff-check --target delivered"
+ ],
+ [
+  "14.4",
+  106,
+  "sh",
+  "python lab.py handoff-check --target delivered --profile blind"
+ ]
+]

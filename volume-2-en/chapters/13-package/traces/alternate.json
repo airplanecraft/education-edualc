@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "lesson": "13-package",
+  "recordedAt": "2026-12-23T03:25:11.028242+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "model": "none",
+  "command": [
+    "python",
+    "lab.py",
+    "handoff-check",
+    "--target",
+    "delivered",
+    "--profile",
+    "alternate"
+  ],
+  "entry": "kit/receiver.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Reinstall an accepted wheel and compare the two views on fresh data.\nBook: Chapter 13, section 13.6\nRun: python lab.py verify-release\n\"\"\"\nimport html\nimport json\nfrom pathlib import Path\nimport re\nimport shutil\nimport subprocess\nimport sys\nimport tempfile\n\nROOT = Path(__file__).resolve().parent\nRELEASE = ROOT / \"release\"\nsys.path.insert(0, str(RELEASE))\nfrom install import inspect, install, installed, sha\n\n\ndef rows(data):\n    ordered = sorted(data, key=lambda row: row[2])\n    done = {row[0] for row in ordered if row[1] == \"done\"}\n    ready, waiting = [], []\n    for name, status, _, parent in ordered:\n        if status == \"open\":\n            if parent is None or parent in done:\n                ready.append(name)\n            else:\n                waiting.append(name + \" waits for \" + parent)\n    return ready, waiting\n\n\ndef check(project, python):\n    for name, tasks in json.loads((project / \"tasks.json\").read_text()).items():\n        left, right = rows(tasks)\n        def output(mode):\n            cmd = [python, \"-B\", \"main.py\", mode, name]\n            return subprocess.check_output(cmd, cwd=project, text=True).strip()\n        actual = output(\"ready\").splitlines()\n        page = Path(output(\"board\"))\n        columns = re.findall(r\"<ul>(.*?)</ul>\", page.read_text(encoding=\"utf-8\"), re.S)\n        visible = [[html.unescape(t) for t in re.findall(r\"<li>(.*?)</li>\", c)] for c in columns]\n        if actual != (left or [\"EMPTY\"]) or visible != [left, right]:\n            raise SystemExit(f\"Mismatch: {name} {actual} {visible}, expected {left} {right}\")\n        print(\"PASS\", name, left, right, page)\n\n\ndef verify():\n    info, wheel = inspect(RELEASE)\n    receipt = json.loads((ROOT / \"delivery.json\").read_text())\n    if receipt[\"id\"] != info[\"id\"] or receipt[\"wheel\"] != sha(wheel):\n        raise SystemExit(\"Build mismatch\")\n    for name, value in receipt[\"files\"].items():\n        if sha(ROOT / name) != value:\n            raise SystemExit(\"Changed file: \" + name)\n    print(info[\"mode\"], info[\"id\"], sha(wheel))\n\n\ndef main(args):\n    verify()\n    if args == [\"verify-release\"]:\n        return\n    if args == [\"install\"]:\n        install(RELEASE)\n        return\n    if args[:3] != [\"handoff-check\", \"--target\", \"delivered\"]:\n        raise SystemExit(\"Use handoff-check --target delivered\")\n    python = installed(RELEASE)\n    subprocess.run([python, \"-I\", \"-m\", \"edualc\", \"/check\"], check=True)\n    with tempfile.TemporaryDirectory() as scratch:\n        dest = Path(scratch) / \"copy\"\n        shutil.copytree(ROOT / \"delivered\", dest)\n        if args[3:]:\n            if args[3:] not in ([\"--profile\", \"alternate\"], [\"--profile\", \"blind\"]):\n                raise SystemExit(\"Invalid profile\")\n            shutil.copyfile(RELEASE / \"profiles\" / (args[-1] + \".json\"), dest / \"tasks.json\")\n        check(dest, python)\n\n\nif __name__ == \"__main__\":\n    main(sys.argv[1:])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "Web team:ready Check prerequisites. request a new test\nmine mine-lnk8uadh 83b1bdf14a14f6f9813eade6fe8dca177f2d123e81a24a25d1c6ca29ee2b2cf2\nPython: <temp>/edualc-installed-i3yqlqil/bin/python \nPackage: <temp>/edualc-installed-i3yqlqil/lib/python3.12/site-packages/edualc\nPASS API ['T8'] [] <temporary-path>/board.html\nPASS Docs [] [] <temporary-path>/board.html\nPASS Web ['T8'] [] <temporary-path>/board.html\n"
+    }
+  ],
+  "env": {
+    "OFFLINE": "1"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "p27–40 初学者代理，未注明实跑处为推演。优先级选一个项目，权限交集限制双方都许的动作。回放读取旧结果。预期项目 API、用户只读，新建应拒绝。实跑 ready API 回放不匹配。。回放换 API 即拒。MINOR p35 “Two defaults matter” 缺行规则易混，补两行缺省表再互换缺行。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p31 图2.1 缩页可辨 优先次序",
+    "p33 图2.2 缩页可辨 三组权限",
+    "p36 图2.3 缩页可辨 仅live在线"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p27–40 能解释项目覆盖与写权限交集。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p27–40 先拼错再破坏引号。p35 “Two defaults matter” 缺行规则易混，补两行缺省表再互换缺行。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p27–40 回放换 API 即拒。p35 “Two defaults matter” 缺行规则易混，补两行缺省表再互换缺行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p27–40 p31 图2.1 缩页可辨 优先次序、p33 图2.2 缩页可辨 三组权限、p36 图2.3 缩页可辨 仅live在线。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p27–40 文件已在会掩盖未写。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p27–40 二选一易猜，要求附来源复验。p35 “Two defaults matter” 缺行规则易混，补两行缺省表再互换缺行。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p27–40 交班能追到配置与已有文件。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p27–40 重启丢临时参数衔接日志。p35 “Two defaults matter” 缺行规则易混，补两行缺省表再互换缺行。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p27–40 为什么有权限还没写。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p27–40 命令行不能提升只读。"
+    }
+  }
+}

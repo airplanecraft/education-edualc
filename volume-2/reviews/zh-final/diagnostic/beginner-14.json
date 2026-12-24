@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "14-capstone": "第14章 冻结PDF p227–241 代理顺读关键段与全部图题，实跑start/check-start。缺自建包时 select-build --mine 抛 FileNotFoundError current-mine。纸推先测已写角色，另一项先写再测。 实操只覆盖所列项目，其他判断为推演。最有帮助的是空项目会不会有上一页残留？ 优先改「用自己的自建包走完全程才记录毕业通过」缺包提示没指向13章。加修复入口，空副本复验。"
+  },
+  "figures": [
+    "第14章 冻结PDF p227–241 图14.1起依序见p230/234/237 Ops测同级，文件与请求分查，空目录重装换样。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第14章 冻结PDF p227–241 毕业交付由自建包、项目源码、清单和换题验收共同证明。盲题换入临时副本，原件保留。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第14章 冻结PDF p227–241 从13章取已验包，恢复须新请求。"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "第14章 冻结PDF p227–241 缺自建包时 select-build --mine 抛 FileNotFoundError current-mine。纸推先测已写角色，另一项先写再测。缺包提示没指向13章。加修复入口，空副本复验。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第14章 冻结PDF p227–241 图14.1起依序见p230/234/237 Ops测同级，文件与请求分查，空目录重装换样。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第14章 冻结PDF p227–241 切Archive两列必须清空，防残留。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第14章 冻结PDF p227–241 盲答6/6，逐题引文见beginner-trial.md。14.3两选可猜，换同级输入并交有序预测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第14章 冻结PDF p227–241 章末复述：合书时能分清四件材料、两种中断阶段、换题和自建要求。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "第14章 冻结PDF p227–241 从13章取已验包，恢复须新请求。 合书时能分清四件材料、两种中断阶段、换题和自建要求。缺包提示没指向13章。加修复入口，空副本复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第14章 冻结PDF p227–241 空项目会不会有上一页残留？"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第14章 冻结PDF p227–241 切Archive两列必须清空，防残留。 据此改输入后逐项比对。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "book",
+  "chapters": {
+    "01-first": "p9–26 先圈票再改 T5 再绑定目标。独写 entry 后 independent 先拒再批，未测后 PASS R4，保存1。加注释旧批准过期，参考实跑保留注释。保存后接项目配置。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "02-config": "p27–40 单 TOML 再三源再重启。ready API 回放 mismatch，回翻找 Web，列出录制键重试。只放宽项目仍 read，参考运行确认。参数寿命引出会话。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "03-sessions": "p41–58 先写 JSONL 后按行末字节偏移读。实见 request a new test 和 no pending request。第三种内容即使曾批准也停。日志转请求引向压缩。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "04-memory": "p59–76 直接从 W7 demo 到新会话。end 实测58保三行，57暂停，漏 A1。实测 Web A2 53 bytes 无 API A3。偏好转程序步骤。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。 p74（试读22）实测删 Web 后 API 仍在，按新增提示从 Web.txt 再确认，W7/A2 与 /trace 相符，53字节。",
+    "05-skills": "p77–91 先错改再补来源。probe 仅 API done，卡检查只看字面，加入缺项目验拒绝。改正文重载测试 latest body。p195 已区分本地技能与毕业项目的稳定排序。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "06-hooks": "p92–107 两终端切换回看导入，标提示符再重载。实测 passed timeout expired。只动 project.toml 实见 expired。引向外部规则来源。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "07-mcp": "p108–123 切 venv 要回查，建议 probe 前印解释器再比。已有环境 mcp 2.3.0 查出两个 rules。实测 Web 当 API 报 project mismatch。服务和技能进入插件。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "08-plugins": "p124–138 退出栈 pop_all 需倒读，列成功失败注销轨迹再测。Docs conditions ()，keep 仍在。同名冲突原工具 old 参考断言通过。新根重装引出目录隔离。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "09-worktrees": "p139–154 单树暂存再拆同级路径。init-repo --pair 双视图 PASS，main b5b3940。实加注释仅 board 标 M，只可移除 cli。未提交变化进入侧栏。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "10-sidebar": "p155–171 State 更新需回翻，补序号表重放2先到。实测纯函数，未跑交互屏，建议缩窗旁给纯函数命令复验宽度。换第二次失败无删除，实测确认。实例转任务归属。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "11-workers": "p172–189 p185 同页可核 .binding，能追踪中断标记。两次中断对均恢复双 PASS，错号报 Stale approval。先写 board 后 W6 测 board，W7 W8 写测 cli。保留提交或用12自带起点。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。 p180 本版参考 workers.py 在临时 start 通过 PASS queue，两个 PID 不同。",
+    "12-evals": "p190–207 跳读完成分支再自写 evaluator。独填 start 双 PASS 后 API 仍显 Web，修复后三项目 PASS。逆序仅 board-ready，字符串 no 被拒。保存后组装。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。 p195 旧技能将同优先级 T2 排前，现需保留 T9 在前。 p205 拆分后的 dispatch.py replay 三组 PASS，各七次1157/189，缓存895/895/821。改引号仍让 Docs 误显 Web，重试给出目标表达式。",
+    "13-package": "p208–224 跨目录易混，给 cwd 对照再复装。缺 ch02 后补齐 mine-ujk55cdh 安装 acceptance 成功。副本只改 entry.py 实际仅它不匹配。14 继续选同一构建。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。",
+    "14-capstone": "p225–238 业务规则转自写草稿再停机合并换数据。实批 board W2 后停，恢复两次换号，导出挡住 Ops 错路由。实改 M2 done 看板 M3 解锁，Archive 双空。新目录默认与 blind 六组全过。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。 p226 本次按明确指引使用带 MCP 的开发解释器，check-start 指向既有 venv，stale-binding 拒绝旧项目。"
+  },
+  "figures": [
+    "11/14/21 图1.1–3 虚线返回、橙色写入和 T8 转 ready 缩小可辨",
+    "31/33/36 图2.1–3 三行清晰，权限缺双 read，补行再验四组合",
+    "42/47/51/54 图3.1–4 Test? 和三路可辨，共享卡纵排易误会复制，加汇合箭头数文件",
+    "61/64/67/70/73 图4.1–5 双框可辨 A3、revision、API exclude、mismatch",
+    "78/83/87 图5.1–3 同号和按需读清楚，未示全名，补 project:isolation 试输入",
+    "93/102/103 图6.1–3 审批顺序、三秒上限、任一不符可读",
+    "110/113/116/120 图7.1–4 stdin stdout 和重查询可辨，斜线冒号混排易错，统一全名试查",
+    "125/131/134 图8.1–3 服务禁用清楚，清单缺 hook，补 require-title 再找成员",
+    "142/145/148/151 图9.1–4 三名同基线、目录树、cli 单改、移除后 rev-parse 清晰",
+    "156/159/162/166 图10.1–4 路径、丢弃1、实例变化可读，Right 在底部易误判，改左右图复验光标",
+    "175/178/186 图11.1–3 父写子提及恢复可辨，缺新旧号，补重启换号再核",
+    "p192/194/199 图12.1–3，12.2（试读48）分叉到 Title API 和 Rows T5，缩图可辨。12.3 可知计时边界，12.1 纵排提交易误判为串行，建议并列再核祖先。",
+    "209/211/212/216/220 图13.1–5 模块、构建器、隔离导入、拒绝和四件套可辨，缺示例目录，补路径复核",
+    "227/231/234 图14.1–3 Ops 同优先和三份恢复依据清楚，末图未列四件套，补名称再复制"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p3–7 区分现场、回放和脚本。p205 区分12.5草稿计时与含自动审核和修复提交的全程计时，未计人工等待。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p1–247 p7 到209 跳读缺保存件需逐章找，列出模块路径再做缺 ch02 复验。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p1–247 跳读12 后回补模块和组装，独立收件目录离线装包两套各三项通过。 本版 p2/5 与 README 对齐 book-v2-ch14.6，试读 p5 明示双窗。拆分后 p205 离线回放三组 PASS，未调用模型。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p1–247 图1.1回路到14.2阶段可追，10.2 左右标成上下容易迷失，改布局再测窄屏。 p194（试读48）图12.2 双箭头可直读 API 标题和 Web 行。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p1–247 第1章同号陷阱在12错项目和14空项目中重新出现。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p1–247 84题一致，p235 盲测旁直接给答案易抄，移后换 M2 验证。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p1–247 p236–237 以提交、阶段、接收命令回看全过程。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p1–247 前言双通过却错误在12复现，14导出实际拒绝 Ops。 p74 补回 Web 卡，p179–180 解释先到回信，p195 化解第5章排序冲突，p226 指回带 MCP 的开发环境。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p1–247 从 W7 精简到换号恢复，值得继续查每次交接保留什么。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p1–247 第14章反向先批 board，换号恢复并独立更改 M2，M3 解锁 Archive 空。"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "entry-point"
+      ],
+      "prompt": "Why try the absolute command path after --version works from source?",
+      "options": [
+        "Confirm the installer created a working command",
+        "Confirm a model ran",
+        "Choose a test framework"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The module and the installed launcher can be checked separately."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "wheel"
+      ],
+      "prompt": "What belongs in the assistant wheel?",
+      "options": [
+        "A personal installation record",
+        "Packaged runtime resources",
+        "An external grading copy"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "You may only notice a missing resource after leaving the source tree."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "install-record"
+      ],
+      "prompt": "Two wheels have the same name and version. How can you compare each with the recorded bytes?",
+      "options": [
+        "Compare filenames",
+        "Read command help",
+        "Recompute SHA-256"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The record contains the digest of the actual file installed."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "entry-point"
+      ],
+      "prompt": "An import outside the source tree still leads to an old directory. What do you inspect first?",
+      "options": [
+        "Terminal colors",
+        "Interpreter and imported file paths",
+        "Task ID"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The interpreter selected and the module it loads are separate observations."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "install-record"
+      ],
+      "prompt": "One check passes and one fails. What should you review for approval next?",
+      "options": [
+        "An update addressing the failing example",
+        "Deletion of the failing check",
+        "A version change"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Keep the external criteria and authorize another test run after reviewing the fix."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "install-record"
+      ],
+      "prompt": "A live request reports a transport failure without a usage receipt. What usage do you record?",
+      "options": [
+        "Zero",
+        "The number of offline checks",
+        "Unknown"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "A local error cannot tell you whether the service processed the request."
+    }
+  ]
+}

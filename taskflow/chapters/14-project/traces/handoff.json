@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "14-project",
+  "recordedAt": "2026-12-22T11:48:31.941118+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "handoff.py"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch14/end/handoff.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "T5 T8 T3\n"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "11-workers": "p172–189 初学者代理，未注明实跑处为推演。子代理交候选，任务卡绑定起点、目标和检查，预留占住共享额度。谁先写完谁只需测试，另一方先写。实跑 start 目录检查。。启动定位及末章双任务演练。MINOR p177 “Register only cli” 与 --draft 混用，宜说明默认也取草稿，再测带注释版本。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p175 图11.1 缩页可辨 父写子提",
+    "p178 图11.2 缩页可辨 双方待批",
+    "p186 图11.3 缩页可辨 写后测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p172–189 角色区别于进程号。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p172–189 管道收发跨页。p177 “Register only cli” 与 --draft 混用，宜说明默认也取草稿，再测带注释版本。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p172–189 启动定位及末章双任务演练。p177 “Register only cli” 与 --draft 混用，宜说明默认也取草稿，再测带注释版本。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p172–189 p175 图11.1 缩页可辨 父写子提、p178 图11.2 缩页可辨 双方待批、p186 图11.3 缩页可辨 写后测。p177 “Register only cli” 与 --draft 混用，宜说明默认也取草稿，再测带注释版本。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p172–189 额度未知要冻结。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p172–189 两题相近，第二题加基线变更再测。p177 “Register only cli” 与 --draft 混用，宜说明默认也取草稿，再测带注释版本。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p172–189 交换先写方可独判。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p172–189 下一章另建分支有声明。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p172–189 最后额度谁能用。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p172–189 board先写只余测试。"
+    }
+  }
+}

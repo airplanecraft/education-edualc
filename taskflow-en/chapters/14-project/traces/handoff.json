@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "lesson": "14-project",
+  "recordedAt": "2026-12-22T11:48:31.941118+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "handoff.py"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch14/end/handoff.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Pass selected TaskFlow records into the delivered component.\nBook: Chapter 14, section 14.4\nRun: python handoff.py\n\"\"\"\nimport runpy\nfrom pathlib import Path\n\nRECORDS = [(\"T8\", \"open\", 2), (\"T5\", \"open\", 1),\n           (\"T3\", \"open\", 2), (\"T1\", \"done\", 1)]\n\n\ndef deliver(records):\n    component = Path(__file__).parent / \"today\" / \"main.py\"\n    today = runpy.run_path(str(component))[\"today\"]\n    return today([f\"{identifier}:{state}:{priority}\"\n                  for identifier, state, priority in records])\n\n\nif __name__ == \"__main__\":\n    print(\" \".join(deliver(RECORDS)) or \"EMPTY\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "T5 T8 T3\n"
+    }
+  ]
+}

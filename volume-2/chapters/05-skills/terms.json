@@ -1,0 +1,20 @@
+[
+  {
+    "id": "skill",
+    "en": "Skill",
+    "zh": "技能",
+    "introducedIn": "05-skills"
+  },
+  {
+    "id": "skill-discovery",
+    "en": "Skill discovery",
+    "zh": "技能发现",
+    "introducedIn": "05-skills"
+  },
+  {
+    "id": "lazy-loading",
+    "en": "Lazy loading",
+    "zh": "按需加载",
+    "introducedIn": "05-skills"
+  }
+]

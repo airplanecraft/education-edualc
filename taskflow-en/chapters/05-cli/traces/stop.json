@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "lesson": "05-cli",
+  "recordedAt": "2026-12-22T11:33:06.556567+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-m",
+    "edualc",
+    "--learn"
+  ],
+  "stdin": "/step\nRead twice\n/next\n/next\n/next\n/next\n/next\n/stop\n/status\n/inspect 3\n/exit\n",
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch05/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Route commands for this chapter.\nBook: Chapter 4, section 4.1\nRun: python lab.py test\n\"\"\"\nimport json\nimport sys\nfrom pathlib import Path\nfrom .chat import build_messages, read_reply, reply\nfrom .tools import TOOLS, dispatch\n\n\ndef probe(args):\n    if args == [\"--replay\"]:\n        path = Path(__file__).with_name(\"probe.json\")\n        turn = json.loads(path.read_text(encoding=\"utf-8\"))\n        message = read_reply(turn[\"response\"])\n    elif len(args) == 2 and args[0] == \"--live\":\n        message = reply(build_messages(args[1]), TOOLS)\n    else:\n        raise ValueError('Use probe --replay or probe --live \"question\".')\n    print(json.dumps(message, ensure_ascii=False, indent=2))\n    calls = message.get(\"tool_calls\", [])\n    if not calls:\n        print(\"No tool requested. No file read.\")\n    for result in dispatch(calls):\n        print(json.dumps(result, ensure_ascii=False))\n\n\nif __name__ == \"__main__\":\n    try:\n        if sys.argv[1:] in ([\"--learn\"], [\"--learn\", \"--live\"]):\n            from .inspector import learn\n            learn(live=\"--live\" in sys.argv)\n        elif sys.argv[1:2] == [\"ask\"]:\n            from .loop import run, scripted\n            live = sys.argv[2:3] == [\"--live\"]\n            args = sys.argv[3:] if live else sys.argv[2:]\n            if len(args) != 1 or not args[0].strip():\n                raise ValueError(\"Give one quoted question.\")\n            confirm = lambda results: input(\"Send these results? [y/N] \").lower() == \"y\"\n            def ask_reply(messages, tools):\n                return reply(messages, tools, feature=\"ask\")\n\n            outcome = run(args[0], ask_reply, confirm) if live else run(args[0], scripted)\n            print(*outcome, sep=\" | \")\n        else:\n            probe(sys.argv[2:])\n    except (OSError, ValueError) as error:\n        raise SystemExit(str(error))\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "Learning terminal. Type /help.\nlearn> Step mode.\nlearn> Paused before model request.\nlearn> 1 1 1 model - script\nlearn> 2 1 1 request read-1-1 tool proposed\nlearn> 3 1 1 execute read-1-1 read\nlearn> 4 1 1 return read-1-1 receipt\nlearn> 5 1 1 request read-1-2 tool proposed\nlearn> 6 1 1 stop - cancelled; total reads=1\nlearn> cancelled | reads=1 requests=1 history=0\nlearn> (3, 1, 1, 'execute', 'read-1-1', 'read')\nlearn> "
+    }
+  ]
+}

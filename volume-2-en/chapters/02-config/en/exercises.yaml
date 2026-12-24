@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Make API the default and keep the user read-only. Launch without a project argument and record the source.",
+      "done": "After a restart API is selected. Identify which saved setting supplied it and show the effective permission.",
+      "solution": "solutions/ch02_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Keep API selected and request write in the project file. Restart, propose a note, then approve. Compare the note with your starting record. Restore your settings and restart.",
+      "done": "API stays selected. The proposal reports Read only and approval reports No pending action. An existing note keeps its contents, or an absent note stays absent. After restoration, verify Web and effective=read.",
+      "solution": "solutions/ch02_ex2.py"
+    }
+  ]
+}

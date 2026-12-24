@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "plugin"
+      ],
+      "prompt": "Which action has finished when installation succeeds?",
+      "options": [
+        "Copying the files",
+        "Starting the service",
+        "Registering the skill"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Installation copies the checked declaration and its file members into the destination."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "plugin-manifest"
+      ],
+      "prompt": "Which manifest field identifies the title check?",
+      "options": [
+        "version",
+        "hook",
+        "skill"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The host looks up the check by the name in hook."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "activation-transaction"
+      ],
+      "prompt": "The service member points outside the package directory. What should the installer do?",
+      "options": [
+        "Copy it and display a warning",
+        "Look for it in the working directory",
+        "Reject the installation"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The package directory bounds the set of file members the host can copy."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "plugin"
+      ],
+      "prompt": "Which name should remain after tool discovery fails?",
+      "options": [
+        "The skill added in this attempt",
+        "The original skill",
+        "The failed tool"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The cleanup stack records entries added during this activation."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "plugin-manifest"
+      ],
+      "prompt": "Who closes the service connection?",
+      "options": [
+        "The host that obtained it during activation",
+        "The user memory file",
+        "The skill document"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The host registers connection cleanup on its stack."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "activation-transaction"
+      ],
+      "prompt": "Which action deletes the installed copy?",
+      "options": [
+        "Disabling the plugin",
+        "Quitting the assistant",
+        "Removing the plugin"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Disabling releases the registered entries. Removing deletes the installed files."
+    }
+  ]
+}

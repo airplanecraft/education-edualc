@@ -1,0 +1,15 @@
+input: INPUT
+question: 输入资料：两张票
+tools: TOOLS
+available: 工具清单：可读文件
+model: OFFLINE / LIVE
+request: 替身或现场模型提出请求
+permission: PERMISSION
+decision: 许可：判断能否执行
+local: LOCAL
+read: 执行位置：本机打开文件
+allow: 允许
+result: 送回原文
+deny: 拒绝 → 返回原因
+stop: 答复 → 停止
+readRequest: 请求读文件

@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "09-tests": "p162–183 代理实测，同一Zoom输入在end根多列Z9，在fixed只留Z2。17 OK。盲答BABBAA，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p165 图9.1 缩页可辨，旧版多T1",
+    "p169 图9.2 缩页可辨，父进程核编号",
+    "p181 图9.3 缩页可辨，跳过查成功编号"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p162–183 版本和轮次分别识别证据，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p162–183 版本和轮次分别识别证据，先看p178同源码旧报告仍无效，再独立判断9.1先写预期再改"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p162–183 17 OK。同一Zoom输入在end根多列Z9，在fixed只留Z2"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p165 图9.1 缩页可辨，旧版多T1；p169 图9.2 缩页可辨，父进程核编号；p181 图9.3 缩页可辨，跳过查成功编号"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p178同源码旧报告仍无效，可对照同一Zoom输入在end根多列Z9，在fixed只留Z2"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p182–183 自测全对，9.1先写预期再改。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p181查运行编号，能据此重判9.1先写预期再改"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p162–183 预览与批准有独立基线之后看版本和轮次分别识别证据。17 OK，下一章换到10-rules核对目录规则不能授予权限"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p178同源码旧报告仍无效，换目录就能翻转结果"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p162–183 同一Zoom输入在end根多列Z9，在fixed只留Z2，据此判断版本和轮次分别识别证据"
+    }
+  }
+}

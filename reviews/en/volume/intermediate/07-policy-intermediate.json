@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "07-policy": "p119–135 中级代理阅读。实测沿用上轮，终版复核页面和题解。p122 四字段后写 decide，p132 省略审核者。推演漏审批 ask 且空列表，四字段逐一改动均不继承批准。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是改旧值后动作不能覆盖现状。优先改进 p134 计数题看措辞易猜；给两份审批相同、写入不同的日志，复验能否指出执行证据"
+  },
+  "figures": [
+    "图7.1–3，页 121, 128, 133，缩小后标签和方向可辨。p128 相同文件不同替换需重问"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p119–135 策略决定能否请人审批"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p122 四字段后写 decide，p132 省略审核者"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p119–135 推演漏审批 ask 且空列表，四字段逐一改动均不继承批准。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图7.1–3，页 121, 128, 133，缩小后标签和方向可辨。p128 相同文件不同替换需重问"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p119–135 改旧值后动作不能覆盖现状"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p134 计数题看措辞易猜；给两份审批相同、写入不同的日志，复验能否指出执行证据"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p133 依据末图可重新判断，策略决定能否请人审批"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p119–135 p133 核对实际写入后再接文件编辑"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p119–135 值得继续追查，改旧值后动作不能覆盖现状"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p119–135 推演漏审批 ask 且空列表，四字段逐一改动均不继承批准。"
+    }
+  }
+}

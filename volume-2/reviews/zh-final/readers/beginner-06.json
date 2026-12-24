@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "p94–110。写前先查归属，再检查批准对象。实跑 demo 空项目保留waiting，test all含 timeout 与 expired。独立判断 换行差异只重请检查，先不重写。 MINOR “保留这个解释器”隔数页易误关。建议p103重列初始化位置，关窗后重做预览。"
+  },
+  "figures": [
+    "图6.1 p95拒绝后不应写",
+    "图6.2 p104先到期要回收",
+    "图6.3 p105摘要或期望变化即过期"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p94–110 工具钩子在约定时点检查，报告绑定输入、版本和实际结果。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p94–110 写前先查归属，再检查批准对象。 需回查步骤。标清交互解释器窗口号，再起新窗口重建对象。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p94–110 demo 空项目保留waiting，test all含 timeout 与 expired。 需回查步骤。标清交互解释器窗口号，再起新窗口重建对象。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p94–110 缩页可辨。图6.1 p95拒绝后不应写。图6.2 p104先到期要回收。图6.3 p105摘要或期望变化即过期"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p94–110 改目录但内容相同仍不许写。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p94–110 故意写错期望让一次写对应两次检查。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p94–110 交接要留失败理由与新许可。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p94–110 版本证据带到远程规则的本地进程实验。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p94–110 “保留这个解释器”隔数页易误关。建议p103重列初始化位置，关窗后重做预览。 需回查步骤。标清交互解释器窗口号，再起新窗口重建对象。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p94–110 换行差异只重请检查，先不重写。"
+    }
+  }
+}

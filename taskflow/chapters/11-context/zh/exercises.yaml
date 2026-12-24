@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "压缩重复通过的行，保住末行失败的编号。比较前后两次请求。",
+      "done": "两次均报告 case-17，压缩后重新容纳约定。",
+      "solution": "solutions/ch11_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "把必需调用与回单放在预算边缘，将预算缩短一个字符。",
+      "done": "完整时两编号一致，短一个字符时整轮停下。",
+      "solution": "solutions/ch11_ex2.py"
+    }
+  ]
+}

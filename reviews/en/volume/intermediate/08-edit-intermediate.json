@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "08-edit": "p136–155 中级代理阅读。实测沿用上轮，终版复核页面和题解。p136 三份副本分开手改、单次与会话。实测预览后追加 # foo，Stopped: File changed; edit stopped，标题条件与注释并存；推演重修后 T90 T40。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是尾部注释不动目标行也冲突。优先改进 p154–155 两题均可照记冲突规则；再让人判断未保存的修改，复验能否说清磁盘版本"
+  },
+  "figures": [
+    "图8.1–5，页 137, 141, 143, 146, 150，缩小后标签和方向可辨。p143 读到 C 后保留 C"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p136–155 审核绑定整个旧文件"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p136 三份副本分开手改、单次与会话"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p136–155 实测预览后追加 # foo，Stopped: File changed; edit stopped，标题条件与注释并存；推演重修后 T90 T40。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图8.1–5，页 137, 141, 143, 146, 150，缩小后标签和方向可辨。p143 读到 C 后保留 C"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p136–155 尾部注释不动目标行也冲突"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p154–155 两题均可照记冲突规则；再让人判断未保存的修改，复验能否说清磁盘版本"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p150 依据末图可重新判断，审核绑定整个旧文件"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p136–155 p154 交给下一章独立验证顺序。p5 允许跳入但章首 Read first 指向前章，容易退回；标出可直接做的离线小节，再从新目录复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p136–155 值得继续追查，尾部注释不动目标行也冲突"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p136–155 实测预览后追加 # foo，Stopped: File changed; edit stopped，标题条件与注释并存；推演重修后 T90 T40。"
+    }
+  }
+}

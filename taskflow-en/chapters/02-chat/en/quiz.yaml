@@ -1,0 +1,103 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "message",
+        "chat"
+      ],
+      "prompt": "What shows the second request includes the earlier exchange?",
+      "options": [
+        "The answer guesses the IDs.",
+        "The outgoing list contains the first question and actual first reply.",
+        "The terminal stayed open."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The outgoing list shows what the model can read."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "role"
+      ],
+      "prompt": "What does the assistant role mean?",
+      "options": [
+        "The program labels this as an assistant message.",
+        "The assistant may open files.",
+        "The text came from a live call."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "A local sample can carry the same role."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "gateway"
+      ],
+      "prompt": "What does check-config verify?",
+      "options": [
+        "The provider accepts your credential.",
+        "The next call is free.",
+        "The local gateway configuration passes its checks."
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The check sends no model request."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "api"
+      ],
+      "prompt": "Where is the first reply in a successful response?",
+      "options": [
+        "messages[0]",
+        "choices[0].message.content",
+        "model"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Check for errors and empty choices before reading the first message."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "Two directories use different filenames. Both complete inspect lists contain only generic questions, a rule and a sample reply. Neither contains a path or filename. What follows?",
+      "options": [
+        "The model could never guess the filename.",
+        "Neither request supplied a filename.",
+        "The model read the files."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The printed inputs establish what you supplied. A guess could still be right."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "Replay reports Recording mismatch after you change the opening question. What should you check first?",
+      "options": [
+        "Account balance.",
+        "System time.",
+        "Whether your opening question matches the recording exactly."
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Replay compares requests locally."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "01-first": "第1章 冻结PDF p8–25 代理顺读关键段与全部图题，实跑start/check-start。补 entry.py 后7测通过。Web T5 完成后 ready 从 T5 变 T8。拒绝重提后 Applied search.py (untested)，再批 PASS R4。加注释则 Expired write request，注释保留。保存 revision 1。 实操只覆盖所列项目，其他判断为推演。最有帮助的是第一眼就能检查 Web T8 为什么还要等。 优先改「再从第 3 章开始保」前言误导我等到第3章，p5 和章末纠正。改为第一章起保存，验组装来源。"
+  },
+  "figures": [
+    "第1章 冻结PDF p8–25 图1.1起依序见p11/13/20 虚线回消息，完成前T8只在today，红字标已写未测。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第1章 冻结PDF p8–25 模型根据消息出主意，工具在本机执行，审批只放行本次动作。智能体循环用工具返回的消息继续判断。script 按剧本，replay 取旧记录，live 发新请求。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第1章 冻结PDF p8–25 目标目录与助手目录不同，第一次漏 --learn，提示能救回。前言误导我等到第3章，p5 和章末纠正。改为第一章起保存，验组装来源。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第1章 冻结PDF p8–25 补 entry.py 后7测通过。Web T5 完成后 ready 从 T5 变 T8。拒绝重提后 Applied search.py (untested)，再批 PASS R4。加注释则 Expired write request，注释保留。保存 revision 1。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第1章 冻结PDF p8–25 图1.1起依序见p11/13/20 虚线回消息，完成前T8只在today，红字标已写未测。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第1章 冻结PDF p8–25 把匹配项全清空仍要查漏单。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第1章 冻结PDF p8–25 盲答6/6，逐题引文见beginner-trial.md。题1.2经理容易排除，可换成本地脚本与工具让人解释边界。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第1章 冻结PDF p8–25 章末复述：按三问能重查路径、差异和返回编号。"
+    },
+    "continuity": {
+      "points": 8,
+      "evidence": "第1章 冻结PDF p8–25 目标目录与助手目录不同，第一次漏 --learn，提示能救回。 按三问能重查路径、差异和返回编号。前言误导我等到第3章，p5 和章末纠正。改为第一章起保存，验组装来源。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第1章 冻结PDF p8–25 第一眼就能检查 Web T8 为什么还要等。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第1章 冻结PDF p8–25 把匹配项全清空仍要查漏单。 据此改输入后逐项比对。"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh": "Context 与 Memory，怎样记住项目又不塞满对话？"
+  },
+  "code": "ch04",
+  "requires": [],
+  "introduces": [
+    "context",
+    "compaction",
+    "project-memory"
+  ]
+}

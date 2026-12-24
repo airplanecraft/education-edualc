@@ -1,0 +1,49 @@
+.................................                                        [100%]
+33 passed in 10.18s
+serial review only     return [], []
+serial 351 69 wall_ms 24332 overlap_ms 0
+parallel review only     return [], []
+parallel 351 69 wall_ms 3477 overlap_ms 2054
+First board (review only):
+from core import ready, waiting
+
+TITLE = "Board"
+
+def view(project):
+    return [], []
+serial 362 71 wall_ms 4439 overlap_ms 0
+parallel 362 71 wall_ms 5376 overlap_ms 1684
+serial
+cli
+from core import ready, waiting
+
+TITLE = "Ready"
+
+def view(project):
+    return ready(project)
+
+serial
+board
+from core import ready, waiting
+
+TITLE = "Board"
+
+def view(project):
+    return ready(project), waiting(project)
+parallel
+cli
+from core import ready, waiting
+
+TITLE = "Ready"
+
+def view(project):
+    return ready(project)
+
+parallel
+board
+from core import ready, waiting
+
+TITLE = "Board"
+
+def view(project):
+    return ready(project), waiting(project)

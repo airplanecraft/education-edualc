@@ -1,0 +1,20 @@
+[
+  {
+    "id": "subagent",
+    "en": "Subagent",
+    "zh": "子代理",
+    "introducedIn": "11-workers"
+  },
+  {
+    "id": "task-card",
+    "en": "Task card",
+    "zh": "子代理任务单",
+    "introducedIn": "11-workers"
+  },
+  {
+    "id": "reservation",
+    "en": "Reservation",
+    "zh": "预算预留",
+    "introducedIn": "11-workers"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "p129–145。先检查复制再开连接。实跑 test all 得 Docs conditions: () 和 keep。独立判断 标题只有空格，先strip再拒绝。 MINOR “pop_all 把整套尚未执行的清理动作交给返回值”要回读。建议补持有者列，再验退出关闭。"
+  },
+  "figures": [
+    "图8.1 p131查表看server.py",
+    "图8.2 p137连接失败回退两入口",
+    "图8.3 p141移除仍留记忆"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "p129–145 插件把能力放在一起，清单指明成员，启用事务只撤本次新增项。 需回查步骤。把栈画成逆序三步，复测握手失败后旧工具仍能用。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p129–145 先检查复制再开连接。 需回查步骤。把栈画成逆序三步，复测握手失败后旧工具仍能用。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p129–145 test all 得 Docs conditions: () 和 keep。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p129–145 缩页可辨。图8.1 p131查表看server.py。图8.2 p137连接失败回退两入口。图8.3 p141移除仍留记忆"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p129–145 改源不改变安装副本。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p129–145 碰名后要调用旧工具验行为。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p129–145 四条证据包含卸载后的记忆。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p129–145 独立目录问题转入工作树。 需回查步骤。把栈画成逆序三步，复测握手失败后旧工具仍能用。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p129–145 “pop_all 把整套尚未执行的清理动作交给返回值”要回读。建议补持有者列，再验退出关闭。 需回查步骤。把栈画成逆序三步，复测握手失败后旧工具仍能用。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p129–145 标题只有空格，先strip再拒绝。"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "13-install": "p234–251 中级代理阅读。实测沿用上轮，终版复核页面和题解。p235 入口与 pyproject.toml 一致，p239 隔离环境后 p242 发行包可离线安装。实测离线安装、比对发布摘要及导出记录。推演只更名仍相同，改一字节失配，交换首 ID 揭穿常量。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是同名包也可能字节不同。优先改进 p250 终端颜色干扰太弱；换成两个同名入口路径，复验能否核实实际导入来源"
+  },
+  "figures": [
+    "图13.1–3，页 237, 240, 249，缩小后标签和方向可辨。p249 路径、导入与行为都要验证"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p234–251 源码启动不能证明安装成功"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p235 入口与 pyproject.toml 一致，p239 隔离环境后 p242 发行包可离线安装"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p234–251 实测离线安装、比对发布摘要及导出记录。推演只更名仍相同，改一字节失配，交换首 ID 揭穿常量。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图13.1–3，页 237, 240, 249，缩小后标签和方向可辨。p249 路径、导入与行为都要验证"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p234–251 同名包也可能字节不同"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p250 终端颜色干扰太弱；换成两个同名入口路径，复验能否核实实际导入来源"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p249 依据末图可重新判断，源码启动不能证明安装成功"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p234–251 p243 导出记录交给终章。p5 允许跳入但章首 Read first 指向前章，容易退回；标出可直接做的离线小节，再从新目录复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p234–251 值得继续追查，同名包也可能字节不同"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p234–251 实测离线安装、比对发布摘要及导出记录。推演只更名仍相同，改一字节失配，交换首 ID 揭穿常量。"
+    }
+  }
+}

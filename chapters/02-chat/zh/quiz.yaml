@@ -1,0 +1,103 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "message",
+        "chat"
+      ],
+      "prompt": "哪一项能证明第二次请求带上了上文？",
+      "options": [
+        "答复猜对了号码",
+        "出站列表含首问和刚收到的首答",
+        "终端窗口一直开着"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "出站列表直接显示模型这次能读到的材料。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "role"
+      ],
+      "prompt": "role 为 assistant 表示什么？",
+      "options": [
+        "程序把这一条标作助手发言",
+        "助手获准开文件",
+        "一定是现场生成"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "角色描述说话方。本地练习也能构造同样的角色。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "gateway"
+      ],
+      "prompt": "check-config 通过后可以得出哪个结论？",
+      "options": [
+        "密钥已经在远端通过验证",
+        "下一次调用一定免费",
+        "本地网关的配置检查通过"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "这一步不发送模型请求。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "api"
+      ],
+      "prompt": "从成功返回的哪个位置取首选答复正文？",
+      "options": [
+        "messages[0]",
+        "choices[0].message.content",
+        "model"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "先检查错误和空列表，再进入第一个选择的消息正文。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [],
+      "prompt": "两份练习副本的文件名不同。两次 inspect 打印的完整待发列表都只含通用问题、规则和示例答复，逐项查看也没找到路径或文件名。哪一项能据此推出？",
+      "options": [
+        "模型肯定猜不对",
+        "两份请求都没提供文件名",
+        "模型已经读过文件"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "依据是打印出的输入。输入里没有文件名，回答是否可能碰巧猜中是另一件事。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "离线换了首问后出现 Recording mismatch，该先查哪里？",
+      "options": [
+        "账户余额",
+        "系统时间",
+        "首问是否与存档逐字一致"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "回放在本机匹配请求，尚未发起新的网络调用。"
+    }
+  ]
+}

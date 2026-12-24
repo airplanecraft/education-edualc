@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "lesson": "10-rules",
+  "recordedAt": "2026-12-22T11:41:43.011795+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-m",
+    "edualc.rules"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch10/end/edualc/rules.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Inspect project preferences and outgoing text.\nBook: Chapter 10, section 10.1\nRun: python -m edualc.rules\n\"\"\"\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1] / \"rule_project\"\nFILES = (\"EDUALC.md\", \"reports/EDUALC.md\", \"archive/EDUALC.md\")\nIDS = (\"TASK-104\", \"TASK-217\")\n\n\n# region: resolve\ndef preferences(root, target, allowed):\n    root = Path(root).resolve()\n    directory = (root / target).resolve()\n    relative = directory.relative_to(root)\n    result = {\"format\": \"ids\", \"source\": \"default\"}\n    current = root\n    for part in (\"\", *relative.parts):\n        current = current / part\n        candidate = current / \"EDUALC.md\"\n        name = candidate.relative_to(root).as_posix()\n        if name not in allowed or candidate.resolve() != candidate:\n            continue\n        if candidate.is_file():\n            for line in candidate.read_text(encoding=\"utf-8\").splitlines():\n                key, _, value = line.partition(\":\")\n                if (key.strip() == \"format\" and\n                        value.strip() in {\"ids\", \"count\", \"lines\"}):\n                    result = {\"format\": value.strip(), \"source\": name}\n    return result\n# endregion\n\n\ndef render(mode):\n    if mode == \"count\":\n        return str(len(IDS))\n    return (\"\\n\" if mode == \"lines\" else \", \").join(IDS)\n\n\n# region: snapshot\ndef snapshot(messages):\n    return [item[\"content\"] for item in messages if item[\"role\"] == \"user\"]\n# endregion\n\n\ndef handle(line, state):\n    history = state.setdefault(\"history\", [])\n    events = state.setdefault(\"rule_events\", [])\n    if line == \"/clear\":\n        if state.get(\"pending\"):\n            return \"Finish the pending action first.\"\n        history.clear()\n        return \"Conversation cleared.\"\n    if line == \"/trace\":\n        return \"\\n\".join(f\"{i}: request\" for i in range(1, len(events) + 1)) or \"No requests.\"\n    if line.startswith(\"/inspect\"):\n        parts = line.split()\n        if len(parts) != 2 or not parts[1].isascii() or not parts[1].isdecimal():\n            return \"Use /inspect NUMBER.\"\n        number = int(parts[1])\n        if not 1 <= number <= len(events):\n            return \"Unknown event.\"\n        event = events[number - 1]\n        return f\"users={event['users']!r}; format={event['format']}; source={event['source']}\"\n    if line.startswith(\"/\") or not line.strip():\n        return None\n    pref = preferences(state.get(\"root\", ROOT), state.get(\"target\", \".\"), state.get(\"allowed\", FILES if \"target\" in state else ()))\n    history.append({\"role\": \"user\", \"content\": line})\n    messages = [{\"role\": \"system\", \"content\": \"Output format: \" + pref[\"format\"]}, *history]\n    events.append({\"users\": snapshot(messages), **pref})\n    answer = render(pref[\"format\"])\n    history.append({\"role\": \"assistant\", \"content\": answer})\n    return answer\n\n\ndef main():\n    for clear in (False, True):\n        state = {}\n        for line in [\"List tasks with full identifiers.\", *([\"/clear\"] if clear else []),\n                     \"List tasks.\", \"/trace\", \"/inspect 1\", \"/inspect 2\"]:\n            print(\"> \" + line)\n            print(handle(line, state))\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "> List tasks with full identifiers.\nTASK-104, TASK-217\n> List tasks.\nTASK-104, TASK-217\n> /trace\n1: request\n2: request\n> /inspect 1\nusers=['List tasks with full identifiers.']; format=ids; source=default\n> /inspect 2\nusers=['List tasks with full identifiers.', 'List tasks.']; format=ids; source=default\n> List tasks with full identifiers.\nTASK-104, TASK-217\n> /clear\nConversation cleared.\n> List tasks.\nTASK-104, TASK-217\n> /trace\n1: request\n2: request\n> /inspect 1\nusers=['List tasks with full identifiers.']; format=ids; source=default\n> /inspect 2\nusers=['List tasks.']; format=ids; source=default\n"
+    }
+  ]
+}

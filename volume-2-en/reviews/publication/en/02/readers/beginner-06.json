@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "p92–107 初学者代理，未注明实跑处为推演。钩子在写前后介入，检查报告把结果绑到输入及版本。改规则后失效，错误预期只改测试。demo 6.1 实跑错项目卡片仍 waiting。。空项目拒绝且 waiting。MINOR p96 “test 6.1” 位于 6.2 易误认命令，标注覆盖函数后重跑错路径。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p93 图6.1 缩页可辨 写测分批",
+    "p102 图6.2 缩页可辨 超时回收",
+    "p103 图6.3 缩页可辨 失配过期"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p92–107 过期和失败分开。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p92–107 从预览到重验。p96 “test 6.1” 位于 6.2 易误认命令，标注覆盖函数后重跑错路径。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p92–107 空项目拒绝且 waiting。p96 “test 6.1” 位于 6.2 易误认命令，标注覆盖函数后重跑错路径。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p92–107 p93 图6.1 缩页可辨 写测分批、p102 图6.2 缩页可辨 超时回收、p103 图6.3 缩页可辨 失配过期。p96 “test 6.1” 位于 6.2 易误认命令，标注覆盖函数后重跑错路径。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p92–107 相同摘要不同根目录。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p92–107 修错误预期后只重测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p92–107 可按规则号重演。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p92–107 引出外部规则来源。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p92–107 为什么通过也过期。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p92–107 配置注释也改变摘要。"
+    }
+  }
+}

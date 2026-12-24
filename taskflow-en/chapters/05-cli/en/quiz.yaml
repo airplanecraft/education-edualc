@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "event"
+      ],
+      "prompt": "What do two receipts tell you?",
+      "options": [
+        "Two files were read.",
+        "Both calls received a result."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "An invalid argument also produces a receipt."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "event"
+      ],
+      "prompt": "How do you match a receipt to a call?",
+      "options": [
+        "By event number",
+        "By call ID"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Several events can share the same call ID."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "step"
+      ],
+      "prompt": "What survives a stop?",
+      "options": [
+        "The temporary user message",
+        "The count of completed reads"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Stopping a question cannot undo a disk read."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "step"
+      ],
+      "prompt": "Which action increases the model request count?",
+      "options": [
+        "Entering /trace",
+        "Advancing far enough to make a model request"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A trace query only reads the event list."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "profile"
+      ],
+      "prompt": "What happens when you switch sources?",
+      "options": [
+        "You start a fresh conversation.",
+        "The previous questions travel with you."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "A new source starts with its own conversation."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "step"
+      ],
+      "prompt": "You queue a question in step mode and enter /stop before the first /next. Which count increases?",
+      "options": [
+        "File reads",
+        "Model requests",
+        "Recorded events"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Stopping creates an event. The generator has yet to contact the model or open a file."
+    }
+  ]
+}

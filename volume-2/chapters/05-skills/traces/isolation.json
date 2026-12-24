@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "05-skills",
+  "recordedAt": "2026-12-22T23:50:44.307132+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch05/start/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "before login {'Web:T8': 'waiting', 'API:T8': 'waiting'}\nafter  login {'Web:T8': 'waiting', 'API:T8': 'done'}\nInput, approval and stop condition present\nlatest body loaded on request\nChoose a source: project:isolation, user:isolation\n"
+    }
+  ]
+}

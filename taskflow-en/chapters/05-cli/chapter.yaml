@@ -1,0 +1,15 @@
+{
+  "title": {
+    "zh": "看清每一步，也能暂停和切换模型",
+    "en": "Inspect a call, pause it and switch models"
+  },
+  "code": "ch05",
+  "requires": [
+    "04-loop"
+  ],
+  "introduces": [
+    "event",
+    "step",
+    "profile"
+  ]
+}

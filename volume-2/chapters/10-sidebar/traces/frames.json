@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lesson": "10-sidebar",
+  "recordedAt": "2026-12-22T23:57:11.811697+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch10/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "accepted frame 2 dirty True\nold instance 1 new instance 4\n"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "09-tests": "p156–175 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p168 实测 skip 退出 0 仍 HOLD。推演 T1 done 与 T2 open 应只留 T2，旧 run_id 不可替用。空发现恢复测试、跳过恢复必测、超时排查等待。p175 多组 ID 抄录易串行。给空白记录表，再交换两份报告检查。"
+  },
+  "figures": [
+    "图 9.1–9.3，p158,162,173 缩略可辨主干。p173 分开空发现、跳过、超时和旧版本"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p156–175 我能解释交付要匹配运行、版本及必测项。同版本不同运行也须拒绝旧报告。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p158 至 p173 先看图再核对动作。p168 实测 skip 退出 0 仍 HOLD。推演 T1 done 与 T2 open 应只留 T2，旧 run_id 不可替用。空发现恢复测试、跳过恢复必测、超时排查等待。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p168 实测 skip 退出 0 仍 HOLD。推演 T1 done 与 T2 open 应只留 T2，旧 run_id 不可替用。空发现恢复测试、跳过恢复必测、超时排查等待。p175 多组 ID 抄录易串行。给空白记录表，再交换两份报告检查。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 9.1–9.3，p158,162,173 缩略可辨主干。p173 分开空发现、跳过、超时和旧版本"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p156–175 能用反例判断，同版本不同运行也须拒绝旧报告。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p174–175 独答六题见 blind.md。p168 实测 skip 退出 0 仍 HOLD。推演 T1 done 与 T2 open 应只留 T2，旧 run_id 不可替用。空发现恢复测试、跳过恢复必测、超时排查等待。p175 多组 ID 抄录易串行。给空白记录表，再交换两份报告检查。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p173 回顾能复述“交付要匹配运行、版本及必测项”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p156 起点到 p175 的练习，p168 实测 skip 退出 0 仍 HOLD。推演 T1 done 与 T2 open 应只留 T2，旧 run_id 不可替用。空发现恢复测试、跳过恢复必测、超时排查等待。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p173 分开空发现、跳过、超时和旧版本。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "同版本不同运行也须拒绝旧报告。p168 实测 skip 退出 0 仍 HOLD。推演 T1 done 与 T2 open 应只留 T2，旧 run_id 不可替用。空发现恢复测试、跳过恢复必测、超时排查等待。"
+    }
+  }
+}

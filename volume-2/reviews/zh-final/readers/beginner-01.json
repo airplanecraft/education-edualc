@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "01-first": "p9–26。先圈能派的卡，再写 select_target。实跑 7项通过，demo 1.2 只有T5 ready，try后换成T8。独立判断 四张新卡应留B和D。 MINOR “Target: not prepared”像错误，第一次停下来核对。补一句正常状态的示例行，再用全新目录试。"
+  },
+  "figures": [
+    "图1.1 p11虚线把内容送回请求，实线向下走审批",
+    "图1.2 p13前后两栏T8变为ready",
+    "图1.3 p20橙字标出未测试"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p9–26 模型按消息提议，工具实际碰文件，审批只准一次动作，智能体循环把工具结果送回下一轮。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–26 先圈能派的卡，再写 select_target。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p9–26 7项通过，demo 1.2 只有T5 ready，try后换成T8。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p9–26 缩页可辨。图1.1 p11虚线把内容送回请求，实线向下走审批。图1.2 p13前后两栏T8变为ready。图1.3 p20橙字标出未测试"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p9–26 p22把D标题改同B，能分辨大小写与提前退出。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p9–26 拒绝后再编辑原件能验旧提议。 需回查步骤。让同事先交保留编号，遮住选项复测，避免按常识选经理。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p9–26 三证据表把路径、改后文件、编号分开。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p9–26 entry.py的保存承接下一章选目录与配置。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p9–26 “Target: not prepared”像错误，第一次停下来核对。补一句正常状态的示例行，再用全新目录试。 需回查步骤。让同事先交保留编号，遮住选项复测，避免按常识选经理。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p9–26 四张新卡应留B和D。"
+    }
+  }
+}

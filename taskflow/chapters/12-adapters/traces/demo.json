@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "lesson": "12-adapters",
+  "recordedAt": "2026-12-22T11:44:35.609042+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-m",
+    "edualc.providers"
+  ],
+  "env": {},
+  "entry": "ch12/end/edualc/providers.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "deepseek: answer, reads=1, Receipt received.\nother: answer, reads=1, Receipt received.\n"
+    }
+  ]
+}

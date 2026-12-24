@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "snapshot"
+      ],
+      "prompt": "You edit the second request and inspect the first. Which copy preserves its contents?",
+      "options": [
+        "Copy nested lists and dictionaries recursively.",
+        "Copy only the outer list."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "An outer copy still shares content blocks with the original."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "reserve"
+      ],
+      "prompt": "The required task already exceeds the budget. What should happen?",
+      "options": [
+        "Stop and narrow the task.",
+        "Drop the system rule."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Removing optional groups cannot recover enough space for the required input and reserve."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "compact"
+      ],
+      "prompt": "Which evidence supports a current answer after a file changes?",
+      "options": [
+        "Freshly read source text.",
+        "The previously saved summary."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The old summary describes an earlier file version."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "snapshot"
+      ],
+      "prompt": "Can an event number reconstruct the request body?",
+      "options": [
+        "You also need the matching snapshot.",
+        "The body can be calculated from the number."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Numbering restarts with each process. Find the snapshot in the original session."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "reserve"
+      ],
+      "prompt": "What does pinning an optional record do?",
+      "options": [
+        "Try the record earlier.",
+        "Increase the budget."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "An oversized group can still be omitted even at the front of the queue."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "compact"
+      ],
+      "prompt": "Both turns include log, but the last line changed. How can you check the evidence for each answer?",
+      "options": [
+        "Read only the group names added in the diff.",
+        "Inspect the version marker and failure line in both snapshots.",
+        "Check whether the filenames match."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The diff compares group names. The snapshots preserve the displayed evidence and its marker."
+    }
+  ]
+}

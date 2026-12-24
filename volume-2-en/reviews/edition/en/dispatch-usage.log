@@ -1,0 +1,46 @@
+auto serial [1157, 189] 20.079733417 API ['board-ready', 'board-waiting']
+Web PASS
+Docs ['board-ready', 'board-waiting']
+ API PASS
+Web PASS
+Docs PASS
+
+auto-board0 207 36 {   "source": "from core import ready, waiting\n\nTITLE = \"Board\"\n\ndef view(project):\
+auto-board1 275 36 {   "source": "from core import ready, waiting\n\nTITLE = \"Board\"\n\ndef view(project):\
+auto-cli0 203 33 {   "source": "from core import ready, waiting\n\nTITLE = \"Ready\"\n\ndef view(project):\
+auto-delegate 150 28 {   "tool": "delegate",   "strategy": "serial",   "reason": "stable core, no changes" }
+auto-plan 69 29 {   "tool": "read_tasks",   "strategy": "serial",   "reason": "stable core, no changes" }
+auto-retry 55 13 {   "call": "board_view.view(project)" }
+auto-route 198 14 {   "call": "board_view.view('Web')" }
+serial serial [1157, 189] 21.621961917 API ['board-ready', 'board-waiting']
+Web PASS
+Docs ['board-ready', 'board-waiting']
+ API PASS
+Web PASS
+Docs PASS
+
+serial-board0 207 36 {   "source": "from core import ready, waiting\n\nTITLE = \"Board\"\n\ndef view(project):\
+serial-board1 275 36 {   "source": "from core import ready, waiting\n\nTITLE = \"Board\"\n\ndef view(project):\
+serial-cli0 203 33 {   "source": "from core import ready, waiting\n\nTITLE = \"Ready\"\n\ndef view(project):\
+serial-delegate 150 28 {   "tool": "delegate",   "strategy": "serial",   "reason": "stable core, no changes" }
+serial-plan 69 29 {   "tool": "read_tasks",   "strategy": "serial",   "reason": "stable core, no changes" }
+serial-retry 55 13 {   "call": "board_view.view(project)" }
+serial-route 198 14 {   "call": "board_view.view('Web')" }
+parallel parallel [1157, 189] 21.341589708 API ['board-ready', 'board-waiting']
+Web PASS
+Docs ['board-ready', 'board-waiting']
+ API PASS
+Web PASS
+Docs PASS
+
+parallel-board0 207 36 {   "source": "from core import ready, waiting\n\nTITLE = \"Board\"\n\ndef view(project):\
+parallel-board1 275 36 {   "source": "from core import ready, waiting\n\nTITLE = \"Board\"\n\ndef view(project):\
+parallel-cli0 203 33 {   "source": "from core import ready, waiting\n\nTITLE = \"Ready\"\n\ndef view(project):\
+parallel-delegate 150 28 {   "tool": "delegate",   "strategy": "serial",   "reason": "stable core, no changes" }
+parallel-plan 69 29 {   "tool": "read_tasks",   "strategy": "serial",   "reason": "stable core, no changes" }
+parallel-retry 55 13 {   "call": "board_view.view(project)" }
+parallel-route 198 14 {   "call": "board_view.view('Web')" }
+failed-route 6 [1230, 782]
+failed-draft 6 [1173, 164]
+failed-schema 7 [1157, 277]
+rejected-plan.json 1 [66, 151]

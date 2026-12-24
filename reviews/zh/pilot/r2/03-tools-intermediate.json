@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_r2int",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "03-tools": "p36–53。实跑 probe 和模拟读盘计数，独立倒排两份不同文件回单。rules 声明扩展仅推演。最有用的是监测错误路径读盘次数。优先减少跨页重输。代理独立试读，非真人。盲答见 intermediate.md，核对 p74–75 全对。OFFLINE=1，逐章 start 验入口、end 验测试与变体，未逐行重抄全章、未联网或试装。"
+  },
+  "figures": [
+    "p39 图3.1 未知键不触盘，缺件另走分支",
+    "p42 图3.2 先看请求再看正文",
+    "p51 图3.3 原编号配回单"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p39–42 能从声明中指出缺少文件原文，空正文工具请求仍有效"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p41 对 json.loads 给了用途，但转换细节延至第12章，坏参数例主要靠模仿。加一行解码前后类型对比，复验字符串与字典差别"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p43–47 重启后多次翻回 p41 重输 request，容易抄错。提供可导入练习数据，复验新进程直接跑坏参数"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p39/42/51 缩页仍能沿两张分支图判断未知键和空消息，并读出配对字段"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p47–49 实测重复编号与空对象均零次读取，但只有后者有同号错误回单"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p46/53 第二题可照抄 by_id 例。加缺一回单变体，复验是否识别不完整结果"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p51 单用卡可复述声明、校验、本地执行和配对"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p36、51、54–55 第4章起点重跑探针，编号尾2427，读取第4章文件，无需手搬回单"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p47 提前读取仍能报对错误，促使我检查副作用"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p45–47 合法与多字段混组得到两回单一次读盘，B/A 回单按编号还原源码和规则"
+    }
+  }
+}

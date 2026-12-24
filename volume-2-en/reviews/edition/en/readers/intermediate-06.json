@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "p92–107 两终端切换回看导入，标提示符再重载。实测 passed timeout expired。只动 project.toml 实见 expired。引向外部规则来源。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "93/102/103 图6.1–3 审批顺序、三秒上限、任一不符可读"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p92–107 已写与通过分开。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p92–107 两终端切换回看导入，标提示符再重载。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p92–107 实测 passed timeout expired。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p92–107 93/102/103 图6.1–3 审批顺序、三秒上限、任一不符可读。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p92–107 换行差异与只改规则辨过期。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p92–107 规则题已演示，换 checker 版本重验。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p92–107 逐项比文件期望版本。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p92–107 引向外部规则来源。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p92–107 写成功但比较失败要留两条。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p92–107 只动 project.toml 实见 expired。"
+    }
+  }
+}

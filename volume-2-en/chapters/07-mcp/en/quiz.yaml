@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "mcp-client"
+      ],
+      "prompt": "Who starts the local rules service?",
+      "options": [
+        "The client",
+        "The tool declaration",
+        "The rule table"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The client chooses the interpreter and server script. The declaration describes an operation and the table holds its data."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "stdio-transport"
+      ],
+      "prompt": "Where should the server write a diagnostic message?",
+      "options": [
+        "Standard input",
+        "Standard error",
+        "Standard output"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The client sends requests on the server's input and reads protocol messages from its output. Standard error can carry diagnostics separately."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "tool-declaration"
+      ],
+      "prompt": "Both services advertise rules. How do you select the team copy?",
+      "options": [
+        "Use alphabetical order",
+        "Use the faster service",
+        "Supply the service-qualified name"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The full name team:rules identifies the source. Listing order and response time say nothing about who owns a rule."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "mcp-server"
+      ],
+      "prompt": "Which reply shows that a project is registered with no conditions?",
+      "options": [
+        "A true found field and an empty conditions list",
+        "An unknown project error",
+        "A lookup timeout"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Registration and condition count have separate fields. An unknown name has no registration, and a timeout supplies no current reply."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "mcp-client"
+      ],
+      "prompt": "A condition asks you to change a file. What should the lookup client do?",
+      "options": [
+        "Execute the command",
+        "Keep the condition as text",
+        "Grant write permission"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The lookup returns text for the checklist. A rule about a file grants no permission to change it."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "stdio-transport"
+      ],
+      "prompt": "After a timeout, how can you obtain the project's current conditions?",
+      "options": [
+        "Use yesterday's reply",
+        "Treat the list as empty",
+        "Reconnect and query the project again"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "A fresh query can return a reply you can validate. Neither an older result nor the missed deadline tells you today's conditions."
+    }
+  ]
+}

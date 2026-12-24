@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "05-skills": "p78–93 中级代理逐页浏览，实跑start check-start。79实跑API:T8仅API变done。最有用的是86改正文检验延迟读取。变式推演，新增第三来源时短名仍应拒绝。优先改善 p91同级排序易带到毕业题，标局部规则并与232换序复验。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p79/84/88 图5.1起依次缩读可辨 双T8、选择后读正文、来源消歧"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p82说明不能授予写权"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p83先发现后加载"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p79实跑API:T8仅API变done。两处同名卡需翻89查限定名，加来源列后调换发现顺序复测"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p79/84/88 图5.1起依次缩读可辨 双T8、选择后读正文、来源消歧"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p86改正文检验延迟读取"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p93交换同级卡检验次序"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p91可以用context核正文"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p91从人记得检查接到自动检查。p91同级排序易带到毕业题，标局部规则并与232换序复验"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p89首行冒号决定可见性"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p78–93 换题判断，新增第三来源时短名仍应拒绝"
+    }
+  }
+}

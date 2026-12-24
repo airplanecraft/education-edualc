@@ -1,0 +1,9 @@
+{
+  "title": "Starting a session",
+  "a0": "Terminal",
+  "b0": "Run the installed command",
+  "a1": "Entry point",
+  "b1": "Load edualc.__main__:main",
+  "a2": "Working directory",
+  "b2": "Read the exercise and start"
+}

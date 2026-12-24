@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "新建 sample，放入 search.py 和 notes.txt，各写一行含 lower 的文字。这次以 sample 为根，只登记这两个文件名。列出两条命中，并说明还缺哪份运行证据。",
+      "done": "两个相对路径都有行号，不能凭扩展名选定入口。",
+      "solution": "solutions/ch06_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "在练习副本让旧例与运行文件逐字一致。交换候选顺序，用实际调用模块的路径选择。",
+      "done": "两种顺序均选中实际载入的文件。",
+      "solution": "solutions/ch06_ex2.py"
+    }
+  ]
+}

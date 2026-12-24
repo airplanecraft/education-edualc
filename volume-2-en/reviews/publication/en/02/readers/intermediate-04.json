@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "p59–76 直接从 W7 demo 到新会话。end 实测58保三行，57暂停，漏 A1。实测 Web A2 53 bytes 无 API A3。偏好转程序步骤。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "61/64/67/70/73 图4.1–5 双框可辨 A3、revision、API exclude、mismatch"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p59–76 请求字节不能推费用。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p59–76 直接从 W7 demo 到新会话。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p59–76 end 实测58保三行，57暂停，漏 A1。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p59–76 61/64/67/70/73 图4.1–5 双框可辨 A3、revision、API exclude、mismatch。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p59–76 改源仍列出却不召回。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p59–76 58 已演示易抄，换中文约束重算。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p59–76 重启只留偏好可验。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p59–76 偏好转程序步骤。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p59–76 查早期错误打破最新优先。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p59–76 实测 Web A2 53 bytes 无 API A3。"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "01-first": "p8–26。从纸上圈 T5 到绑定目标再改搜索。实跑 check-start 显示 Target: not prepared，demo 1.2 只有 T5 可派。保存入口后到配置。MINOR p19 “已写入，未测试”。图中省略拒绝后的文件复读，补一格再让人指出原件。"
+  },
+  "figures": [
+    "图1.1 p10 虚线回送",
+    "图1.2 p13 T8 转 ready",
+    "图1.3 p19 橙字已写未测"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第1章 p8–26。模型据消息建议，工具实际读写。智能体循环把结果再送入请求，审批只准这一次动作。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第1章 p8–26。从纸上圈 T5 到绑定目标再改搜索。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第1章 p8–26。实跑 check-start 显示 Target: not prepared，demo 1.2 只有 T5 可派。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第1章 p8–26。10 虚线回送，13 T8 转 ready，19 橙字已写未测。p19 “已写入，未测试”。图中省略拒绝后的文件复读，补一格再让人指出原件。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第1章 p8–26。T8 重号要先分项目。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第1章 p8–26。练1.2 加注释应挡旧提议。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第1章 p8–26。能按目标、差异、测试复查。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第1章 p8–26。保存入口后到配置。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第1章 p8–26。为何两件只能派一件。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第1章 p8–26。大小写不同再放一张已完成卡，可分辨漏筛。"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Select the destination",
+  "a0": "Profile",
+  "b0": "deepseek",
+  "c0": "DeepSeek host",
+  "a1": "Profile",
+  "b1": "other",
+  "c1": "Anthropic host",
+  "a2": "Before sending",
+  "b2": "Profile credential",
+  "c2": "Call transport",
+  "a3": "Unavailable",
+  "b3": "Keep selection",
+  "c3": "Send nothing"
+}

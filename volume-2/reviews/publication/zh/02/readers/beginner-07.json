@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "07-mcp": "p111–128。先跑探针再选名验回单。推演 team:rules 取 Docs 得已登记无条件。保留解释器供插件和组装。MINOR p115 “print(project, file=sys.stderr)”。英文与标准错误的对应要猜，补中文再让人选日志通道。"
+  },
+  "figures": [
+    "图7.1 p113 读写方向",
+    "图7.2 p117 team",
+    "图7.3 p121 登记",
+    "图7.4 p125 重连"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "第7章 p111–128。MCP 客户端启动并查询服务端，服务端提供规则。工具声明列入参，标准流传输用子进程输入输出送消息。p115 “print(project, file=sys.stderr)”。英文与标准错误的对应要猜，补中文再让人选日志通道。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第7章 p111–128。先跑探针再选名验回单。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第7章 p111–128。推演 team:rules 取 Docs 得已登记无条件。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第7章 p111–128。113 读写方向，117 team，121 登记，125 重连。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第7章 p111–128。Doc 拼错不同于 Docs 空。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第7章 p111–128。换服务同版本仍查项目。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第7章 p111–128。能新建 Mobile 条件再查。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第7章 p111–128。保留解释器供插件和组装。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第7章 p111–128。为什么日志会弄坏消息。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第7章 p111–128。断开只报未知再连。"
+    }
+  }
+}

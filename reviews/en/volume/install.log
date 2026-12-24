@@ -1,0 +1,26 @@
+* Getting build dependencies for wheel...
+* Building wheel...
+Successfully built edualc-1.0.0-py3-none-any.whl
+Install interpreter path: Installed wheel path: /Users/eric/work/education/.work/edualc/english/build/source/install-record.json
+/Users/eric/work/education/.work/edualc/english/build/source/run-env/bin/edualc
+edualc 1.0.0
+/Users/eric/work/education/.work/edualc/english/build/source/run-env/bin/edualc
+Ready: today/
+edualc> HOLD status=finished count=2 required=['test_report.ReportTests.test_named_ar
+edualc> PASS status=finished count=2 required=['test_report.ReportTests.test_named_ar
+edualc> PASS status=finished count=2 required=['test_report.ReportTests.test_named_ar
+edualc> HOLD status=finished count=5 required=['test_today.TodayTests.test_mixed', 't
+edualc> PASS status=finished count=5 required=['test_today.TodayTests.test_mixed', 't
+edualc> PASS status=finished count=5 required=['test_today.TodayTests.test_mixed', 't
+test_all_done (test_today.TodayTests.test_all_done) ... ok
+test_cli (test_today.TodayTests.test_cli) ... ok
+test_empty (test_today.TodayTests.test_empty) ... ok
+test_mixed (test_today.TodayTests.test_mixed) ... ok
+test_swapped (test_today.TodayTests.test_swapped) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.084s
+
+OK
+T5 T8 T3
+80d8fddbb36b6536a8d9da60cbdc866c18bb41f4ac6a836cedca57c806128fc4  /Users/eric/work/education/.work/edualc/english/build/source/dist/edualc-1.0.0-py3-none-any.whl

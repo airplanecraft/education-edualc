@@ -1,0 +1,1 @@
+第 1 章以 Python 3.12 执行 end/lab.py test all，通过入口、审批与视图的六道自动测试。先运行测试确认缺少 entry 时失败，再补齐模块。demo 1.2、try --finish Web:T5 实跑。search 返回编号，过滤 status=open。批准前需重新检查源版本；测试须独立请求，检查器和练习源码必须符合内置版本才运行。start/entry.py 刻意留空。脚本不依赖网络。

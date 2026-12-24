@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "p146–162。先分辨差异再建两树。推演从 main 取 ../cli，未提交先停。三次查询引出侧栏。MINOR p159 “git worktree remove”。缩略图命令省路径，标示意后让人回正文查全命令。"
+  },
+  "figures": [
+    "图9.1 p149 同基线",
+    "图9.2 p152 三目录",
+    "图9.3 p155 cli 脏",
+    "图9.4 p159 查提交"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第9章 p146–162。Git 工作树让分支各有检出目录，暂存区准备下次提交。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第9章 p146–162。先分辨差异再建两树。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第9章 p146–162。推演从 main 取 ../cli，未提交先停。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第9章 p146–162。149 同基线，152 三目录，155 cli 脏，159 查提交。p159 “git worktree remove”。缩略图命令省路径，标示意后让人回正文查全命令。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第9章 p146–162。标题正确可能缺右列。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第9章 p146–162。练9.2 重建后核对提交。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第9章 p146–162。可按状态和提交号交班。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第9章 p146–162。三次查询引出侧栏。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第9章 p146–162。目录移走后代码还在吗。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第9章 p146–162。另加未追踪便签应先保存。"
+    }
+  }
+}

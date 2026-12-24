@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "04-memory",
+  "recordedAt": "2026-12-22T23:48:13.756010+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "4.5"
+  ],
+  "env": {},
+  "entry": "ch04/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Current matches: 0\nStored cards: 2\n"
+    }
+  ]
+}

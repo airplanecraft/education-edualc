@@ -1,0 +1,20 @@
+[
+  {
+    "id": "tree-snapshot",
+    "en": "Worktree snapshot",
+    "zh": "工作树快照",
+    "introducedIn": "10-sidebar"
+  },
+  {
+    "id": "refresh-sequence",
+    "en": "Refresh sequence",
+    "zh": "刷新序号",
+    "introducedIn": "10-sidebar"
+  },
+  {
+    "id": "tree-instance",
+    "en": "Worktree instance",
+    "zh": "工作树实例",
+    "introducedIn": "10-sidebar"
+  }
+]

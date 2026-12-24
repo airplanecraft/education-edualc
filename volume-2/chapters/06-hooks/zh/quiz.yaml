@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "tool-hook"
+      ],
+      "prompt": "哪一步先检查项目名？",
+      "options": [
+        "写入完成",
+        "写前入口",
+        "测试结束"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "缺少归属的提议在形成预览时就会被拒绝。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "tool-hook"
+      ],
+      "prompt": "预览后卡被编辑，应怎样处理旧批准？",
+      "options": [
+        "重新提议",
+        "覆盖编辑",
+        "跳过检查"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "现场版本与被批准的原版不同。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "tool-hook"
+      ],
+      "prompt": "只同意写卡时测试一格填什么？",
+      "options": [
+        "通过",
+        "失败",
+        "未测"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "未获准运行的检查没有返回结果。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "check-report"
+      ],
+      "prompt": "写入成功但测试返回非零，应怎样登记？",
+      "options": [
+        "抹掉写入",
+        "分别记录写入和失败",
+        "再次写入"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "已发生的改动和检查退出码回答不同问题。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "check-report"
+      ],
+      "prompt": "谁给本地子进程设置等待期限？",
+      "options": [
+        "父进程",
+        "卡片",
+        "规则文件"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "启动检查的调用者向 run 提供超时预算。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "check-report"
+      ],
+      "prompt": "只改规则版本后，旧报告怎样处理？",
+      "options": [
+        "照用",
+        "改成失败",
+        "标为过期"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "配置文件摘要已经变化，需要取得新证据。"
+    }
+  ]
+}

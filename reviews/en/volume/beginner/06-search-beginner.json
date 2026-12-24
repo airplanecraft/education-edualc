@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "06-search": "p102–118 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p102 实测 called 指向 taskflow/search.py。推演两份样本第 1 行均命中；交换同内容候选仍以调用后的 __file__ 判定。p118 新根目录需回翻 p109，补一个根和相对名示例，复查两条带行号结果。"
+  },
+  "figures": [
+    "图 6.1–6.3，p104,108,116 缩略可辨主干。p104 从包内导入追到路径"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p102–118 我能解释命中位置和运行位置要分辨。同名同内容也按运行记录选。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p104 至 p116 先看图再核对动作。p102 实测 called 指向 taskflow/search.py。推演两份样本第 1 行均命中；交换同内容候选仍以调用后的 __file__ 判定。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p102 实测 called 指向 taskflow/search.py。推演两份样本第 1 行均命中；交换同内容候选仍以调用后的 __file__ 判定。p118 新根目录需回翻 p109，补一个根和相对名示例，复查两条带行号结果。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 6.1–6.3，p104,108,116 缩略可辨主干。p104 从包内导入追到路径"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p102–118 能用反例判断，同名同内容也按运行记录选。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p117–118 独答六题见 blind.md。p102 实测 called 指向 taskflow/search.py。推演两份样本第 1 行均命中；交换同内容候选仍以调用后的 __file__ 判定。p118 新根目录需回翻 p109，补一个根和相对名示例，复查两条带行号结果。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p116 回顾能复述“命中位置和运行位置要分辨”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p102 起点到 p118 的练习，p102 实测 called 指向 taskflow/search.py。推演两份样本第 1 行均命中；交换同内容候选仍以调用后的 __file__ 判定。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p104 从包内导入追到路径。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "同名同内容也按运行记录选。p102 实测 called 指向 taskflow/search.py。推演两份样本第 1 行均命中；交换同内容候选仍以调用后的 __file__ 判定。"
+    }
+  }
+}

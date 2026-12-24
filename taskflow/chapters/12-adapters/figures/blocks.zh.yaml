@@ -1,0 +1,15 @@
+{
+  "title": "同一次读取的两种写法",
+  "a0": "DeepSeek 动作",
+  "b0": "tool_calls",
+  "c0": "arguments 字符串",
+  "a1": "Anthropic 动作",
+  "b1": "tool_use",
+  "c1": "input 对象",
+  "a2": "DeepSeek 回单",
+  "b2": "tool 角色",
+  "c2": "tool_call_id",
+  "a3": "Anthropic 回单",
+  "b3": "user 角色",
+  "c3": "tool_use_id"
+}

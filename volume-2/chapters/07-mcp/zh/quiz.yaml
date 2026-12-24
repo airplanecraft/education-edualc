@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "mcp-client"
+      ],
+      "prompt": "谁负责启动本地服务？",
+      "options": [
+        "客户端",
+        "工具声明",
+        "规则表"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "固定解释器与脚本路径由客户端选择。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "stdio-transport"
+      ],
+      "prompt": "服务日志应发往哪里？",
+      "options": [
+        "标准输入",
+        "标准错误",
+        "标准输出"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "标准输出由协议独占。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "tool-declaration"
+      ],
+      "prompt": "两边都有 rules，该怎样选？",
+      "options": [
+        "按字母序",
+        "选较快的",
+        "写服务限定名"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "服务名区分同名工具。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "mcp-server"
+      ],
+      "prompt": "哪一项证明项目已登记但无条件？",
+      "options": [
+        "found 为真且条件列表为空",
+        "未知项目",
+        "服务超时"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "登记状态和条件数分别传递。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "mcp-client"
+      ],
+      "prompt": "条件文本要求改文件，应怎样处理？",
+      "options": [
+        "执行命令",
+        "保留为文字",
+        "追加权限"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "查询没有写入许可。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "stdio-transport"
+      ],
+      "prompt": "超时后怎样得到当前条件？",
+      "options": [
+        "取昨天的回复",
+        "视作空清单",
+        "重新连接并查询"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "旧数据无法证明本轮服务状态。"
+    }
+  ]
+}

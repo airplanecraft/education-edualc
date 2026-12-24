@@ -1,0 +1,58 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_mid",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "p129-144 end空条件与keep，start打印四字段及版本。换条件推演或实测见迁移项。已有同名hook时保留原名"
+  },
+  "figures": [
+    "p129-144 缩看图按章内顺序，框内关键词可辨。130/136/140 server查表，撤本轮名称，留用户记忆"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p129-144 复制、登记、移除三阶段"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p129-144 清单先于连接。切换步骤要回看，建议在入口列出前态，遮住上节复述下一步。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p129-144 end空条件与keep，start打印四字段及版本。尚需对照分步现场，建议并列入口与成功信号，在新副本重做上述动作。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p129-144 130/136/140 server查表，撤本轮名称，留用户记忆。缩小后图注小，建议放大图注并核准方位，再以半宽遮正文复述。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p129-144 握手失败还要撤已登记项"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p129-144 8.4能识别已有技能。可凭排除选项过关，改成先写理由再揭选项，用第一个错误答案复测。"
+    },
+    "summary": {
+      "points": 4,
+      "evidence": "p129-144 p142短题需回看136撤销顺序。单靠章末不足，补一行上述判断，合书复述。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p129-144 沿用MCP条件语义"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p129-144 半启用最有价值"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p129-144 已有同名hook时保留原名"
+    }
+  },
+  "blockers": [],
+  "best": "握手失败还要撤已登记项",
+  "priority": "130/136/140 server查表，撤本轮名称，留用户记忆",
+  "scope": "代理分节抽读与读图，非真人。副本运行start check-start，1–12章另验end test all。未逐行校核全部正文代码，未实做自建毕业或在线调用。盲答依据与实操见intermediate-trial.md。"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "snapshot",
+    "en": "Request snapshot",
+    "zh": "请求快照"
+  },
+  {
+    "id": "reserve",
+    "en": "Reply reserve",
+    "zh": "回复预留"
+  },
+  {
+    "id": "compact",
+    "en": "Traceable summary",
+    "zh": "可追溯摘要"
+  }
+]

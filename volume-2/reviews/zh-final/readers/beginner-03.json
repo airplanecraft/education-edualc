@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "p42–59。先追加再读坏尾，最后比较两版。实跑 test all 显示父两步、子三步及 no pending request。独立判断 日志停在批准且卡有新便签时停手。 MINOR “省略编号会选回那个目录对应的父会话”易忘。补无参示例前后两个编号，复查父计划。"
+  },
+  "figures": [
+    "图3.1 p43 W1末格测试问号",
+    "图3.2 p49三种内容只有目标版请测",
+    "图3.3 p53父子共用卡",
+    "图3.4 p56拒绝后零待批"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p42–59 会话日志逐行追加事件，检查点带已算状态和字节位置，会话分叉另复制计划，仍共用文件。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p42–59 先追加再读坏尾，最后比较两版。 需回查步骤。用两个会话的W1复查父计划归属。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p42–59 test all 显示父两步、子三步及 no pending request。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p42–59 缩页可辨。图3.1 p43 W1末格测试问号。图3.2 p49三种内容只有目标版请测。图3.3 p53父子共用卡。图3.4 p56拒绝后零待批"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p42–59 写完未记时从文件找证据。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p42–59 匿名现场要求先数written再判下一步。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p42–59 交班条同时给会话与动作号。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p42–59 历史增长引出下一章请求裁剪。 需回查步骤。用两个会话的W1复查父计划归属。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p42–59 “省略编号会选回那个目录对应的父会话”易忘。补无参示例前后两个编号，复查父计划。 需回查步骤。用两个会话的W1复查父计划归属。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p42–59 日志停在批准且卡有新便签时停手。"
+    }
+  }
+}

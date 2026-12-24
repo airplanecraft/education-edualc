@@ -1,0 +1,16 @@
+{
+  "title": {
+    "zh": "MCP，从本地服务读取团队规则",
+    "en": "Read team rules from a local MCP service"
+  },
+  "code": "ch07",
+  "requires": [
+    "06-hooks"
+  ],
+  "introduces": [
+    "mcp-client",
+    "mcp-server",
+    "stdio-transport",
+    "tool-declaration"
+  ]
+}

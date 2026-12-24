@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "lesson": "10-rules",
+  "recordedAt": "2026-12-22T11:39:44.401053+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "solutions/ch10_ex1.py"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "solutions/ch10_ex1.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Compare two target directories in fresh sessions.\nBook: Chapter 10, section 10.1\nRun: python solutions/ch10_ex1.py\n\"\"\"\nfrom pathlib import Path\nimport sys\n\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"ch10/end\"))\nfrom edualc.rules import handle\n\n\ndef main():\n    for target in (\"reports\", \"archive\"):\n        state = {\"target\": target}\n        print(handle(\"List tasks.\", state))\n        print(handle(\"/inspect 1\", state))\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "2\nusers=['List tasks.']; format=count; source=reports/EDUALC.md\nTASK-104\nTASK-217\nusers=['List tasks.']; format=lines; source=archive/EDUALC.md\n"
+    }
+  ]
+}

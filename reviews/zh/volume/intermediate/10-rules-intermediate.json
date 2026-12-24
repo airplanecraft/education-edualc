@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "10-rules": "p184–201 代理实测，archive写lines，允许时来源子文件，移出名单后退到根ids。19 OK。盲答BABABB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p186 图10.1 缩页可辨，清空保留事件",
+    "p191 图10.2 缩页可辨，获准子目录覆盖",
+    "p199 图10.3 缩页可辨，动作另行审批"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p184–201 目录规则不能授予权限，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p184–201 目录规则不能授予权限，先看p191获准值覆盖，再独立判断10.2外部验收独立"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p184–201 19 OK。archive写lines，允许时来源子文件，移出名单后退到根ids"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p186 图10.1 缩页可辨，清空保留事件；p191 图10.2 缩页可辨，获准子目录覆盖；p199 图10.3 缩页可辨，动作另行审批"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p191获准值覆盖，可对照archive写lines，允许时来源子文件，移出名单后退到根ids"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p200–201 自测全对，10.2外部验收独立。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p199动作另批，能据此重判10.2外部验收独立"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p184–201 版本和轮次分别识别证据之后看目录规则不能授予权限。19 OK，下一章换到11-context核对快照固定嵌套正文"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p191获准值覆盖，同样两个编号可只显示数量"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p184–201 archive写lines，允许时来源子文件，移出名单后退到根ids，据此判断目录规则不能授予权限"
+    }
+  }
+}

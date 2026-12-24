@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "03-tools": "p41–60 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p53 回放看见空 content。推演增加 rules 注册和校验，{} 原 ID 报错、读取 0；按 ID 建索引再按 A、B 输出。p60 扩展要同时动声明和实现，易漏一处。补两处文件指引，再查空参数计数。"
+  },
+  "figures": [
+    "图 3.1–3.3，p44,47,58 缩略可辨主干。p47 无调用才去查正文"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p41–60 我能解释声明与本地执行分开。同名反序只比文件名会错配。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p44 至 p58 先看图再核对动作。p53 回放看见空 content。推演增加 rules 注册和校验，{} 原 ID 报错、读取 0；按 ID 建索引再按 A、B 输出。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p53 回放看见空 content。推演增加 rules 注册和校验，{} 原 ID 报错、读取 0；按 ID 建索引再按 A、B 输出。p60 扩展要同时动声明和实现，易漏一处。补两处文件指引，再查空参数计数。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 3.1–3.3，p44,47,58 缩略可辨主干。p47 无调用才去查正文"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p41–60 能用反例判断，同名反序只比文件名会错配。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p59–60 独答六题见 blind.md。p53 回放看见空 content。推演增加 rules 注册和校验，{} 原 ID 报错、读取 0；按 ID 建索引再按 A、B 输出。p60 扩展要同时动声明和实现，易漏一处。补两处文件指引，再查空参数计数。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p58 回顾能复述“声明与本地执行分开”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p41 起点到 p60 的练习，p53 回放看见空 content。推演增加 rules 注册和校验，{} 原 ID 报错、读取 0；按 ID 建索引再按 A、B 输出。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p47 无调用才去查正文。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "同名反序只比文件名会错配。p53 回放看见空 content。推演增加 rules 注册和校验，{} 原 ID 报错、读取 0；按 ID 建索引再按 A、B 输出。"
+    }
+  }
+}

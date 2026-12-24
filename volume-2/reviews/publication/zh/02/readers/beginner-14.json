@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "14-capstone": "p232–245。先选来源再写视图，中断后重新验收。推演 reference 仅可演练，Ops 按原序，Archive 双空。落实前言干净环境交付。MINOR p241 “python lab.py handoff-check --target delivered”。命令同上章，单看命令难识别题集，补项目名后让接收者核对。"
+  },
+  "figures": [
+    "图14.1 p234 三种输入",
+    "图14.2 p238 分查文件状态请求",
+    "图14.3 p241 空目录换样本"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第14章 p232–245。冻结交付保留构建与文件，换题验收检验另组输入。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第14章 p232–245。先选来源再写视图，中断后重新验收。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第14章 p232–245。推演 reference 仅可演练，Ops 按原序，Archive 双空。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第14章 p232–245。234 三种输入，238 分查文件状态请求，241 空目录换样本。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第14章 p232–245。已有路径也可能接错题。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第14章 p232–245。练14.2 改一张卡追新解锁。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第14章 p232–245。合书可按四件清点重装。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "第14章 p232–245。落实前言干净环境交付。p241 “python lab.py handoff-check --target delivered”。命令同上章，单看命令难识别题集，补项目名后让接收者核对。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第14章 p232–245。两份测试都过仍需换题。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第14章 p232–245。同级大编号在先也不重排。"
+    }
+  }
+}

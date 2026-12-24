@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lesson": "09-worktrees",
+  "recordedAt": "2026-12-22T23:56:07.355335+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch09/start/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "worktree /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-gk6cfvdu/main\nHEAD c90bf17d2078b8317190a196b5747984623ad593\nbranch refs/heads/main\n\nworktree /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-gk6cfvdu/board\nHEAD c90bf17d2078b8317190a196b5747984623ad593\nbranch refs/heads/board\n\nworktree /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-gk6cfvdu/cli\nHEAD c90bf17d2078b8317190a196b5747984623ad593\nbranch refs/heads/cli\n\ncli /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-gk6cfvdu/cli\nboard /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-gk6cfvdu/board\nmain /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-gk6cfvdu/main c90bf17d2078b8317190a196b5747984623ad593\n"
+    }
+  ]
+}

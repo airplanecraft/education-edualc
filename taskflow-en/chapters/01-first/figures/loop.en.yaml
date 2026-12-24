@@ -1,0 +1,15 @@
+input: INPUT
+question: Why does T1 appear?
+tools: TOOLS
+available: File reader
+model: OFFLINE / LIVE
+request: Model requests a read
+permission: PERMISSION
+decision: Check access
+local: LOCAL
+read: Open local file
+allow: Allow
+result: Return file text
+deny: Deny → give reason
+stop: Reply → stop
+readRequest: Read request

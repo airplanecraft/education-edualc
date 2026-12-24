@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Choose two new tasks. Give their IDs in the opening question and use only “those” in the follow-up. Inspect both questions. Replay with the new opening and see where it stops. Restart with the recorded opening and change only the follow-up.",
+      "done": "The list retains the opening IDs even though the follow-up omits them. Replay detects each changed question.",
+      "solution": "solutions/ch02_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Shuffle two fault reports and give them to a classmate. One says Recording mismatch locally. The other contains the sample response {\"error\":{\"message\":\"request denied\"}}. Where should they look in each case?",
+      "done": "Identify an input difference in the first case and a remote error in the second. Keep the error out of the reply text.",
+      "solution": "solutions/ch02_ex2.py"
+    }
+  ]
+}

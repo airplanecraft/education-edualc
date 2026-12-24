@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_final_i",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "03-tools": "代理盲读 p3–5、36–53 BAABA，直接从预置聊天程序切入，验证回单与 rules 扩展。 p74–75核对全对。Python3.12 离线临时副本，2–4章使用配套成品模块验证行为，未逐行录入、联网或真人试读。优先改第一处扣分项。"
+  },
+  "figures": [
+    "图3.1 缩至445像素高 p39 拒绝与缺件分支可读",
+    "图3.2 缩至445像素高 p42 空正文有工具走左支",
+    "图3.3 缩至445像素高 p51 能定位 id 对应 tool_call_id"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p39–41 声明缺少文件原文，模型只能提议"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p36–38 check-start 后用固定键分开错键与缺件"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p47–49 test 通过，探针同号2427带出新增 olive 注释"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p42 遮住正文分支仍能找出请求三字段"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p46–47 空参数可带编号退错，坏编号需整组停"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p53 实加 rules 枚举和本地映射，C 空参报错，读盘零次"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p51 能按卡还原先核号后执行，再按原号配对"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p44 跳读旧聊天需回翻28与30找逐字英文，建议并列给页码，复验从本章独立跑两问"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p49 最有帮助是固定录制请求却能改变回单"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p53 颠倒回单再按请求编号查表，实际先得源码再得 Serve the smallest 字样"
+    }
+  }
+}

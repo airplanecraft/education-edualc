@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "tfbeginner",
+  "sha256": "1055bf680d570e47f1f22d8c85a92eb592f176ddbe57fca9626402d70ff00a85",
+  "chapters": {
+    "03-tools": "p36–53。首次成功为 Ready，最有用的是空参数读盘计数。实跑 end 回放并在内存扩展键、倒序配对。自测5/5。优先在 p44 指回两道原问。 代理试读，Python 3.12.12 临时副本 OFFLINE=1，各章 start 检查及 end 测试通过。未测联网、安装及付费，未逐行重建全章。盲答见 r1/beginner.md，已对照 p75–76。沿用未变图页，复核 r2 唯一文字改动 p48。"
+  },
+  "figures": [
+    "p39 图3.1 未登记不读，缺文件回错",
+    "p42 图3.2 先找请求，再查正文",
+    "p51 图3.3 依原编号配回单"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p41–42 即使正文空也能从请求取参数，回放验证了这一分支"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p44 从交互环境切回命令处容易把命令输进解释器，补 exit()，复验从 p41 连做回放"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p48–49 新版要求比较两处完整编号，实跑请求和回单均为 call_00_7V0cF8fXQhc1nyzK0nXh4029，能判断通过"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p39、42、51 缩图箭头和编号可辨，能沿无请求分支判断空格报错"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p47–48 空参数返回 C 同号错误且读零次，实证提前拒绝"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p53 把回单逆序再按请求号取回，实得源码后接 Show only open，位置配对会失败"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p51 遮住下半页能重述整组验号、逐项验参、复制编号"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p44 要逐字复现上章两问，须倒翻。加 p30 页码，复验两问得到 T2"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p37 读失败后旧值仍在，让我愿意查错误回单"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p53 手动把 rules 加入枚举及读取映射，按 B A 收到也可按 A B 展示"
+    }
+  }
+}

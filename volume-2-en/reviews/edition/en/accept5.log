@@ -1,0 +1,3 @@
+error [code] code/dispatch.py: 203 lines; a file is at most 120 lines
+error [code] code/dispatch.py: the file must start with a 3-line docstring: what it does / Book: Chapter N, section N.M / Run: python …
+2 error(s); fix them first

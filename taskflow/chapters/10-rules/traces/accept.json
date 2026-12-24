@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "10-rules",
+  "recordedAt": "2026-12-22T11:39:44.426874+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "solutions/ch10_ex2.py"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "solutions/ch10_ex2.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Answer: 2\nDeliver: False\n"
+    }
+  ]
+}

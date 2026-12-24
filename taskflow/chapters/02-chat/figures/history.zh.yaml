@@ -1,0 +1,11 @@
+title: 同一进程，两次发送
+first: 第一次发送时
+second: 第二次发送时
+a0: system
+b0: 规则
+a1: user
+b1: 首问
+a2: assistant
+b2: 实际首答
+a3: user
+b3: 追问

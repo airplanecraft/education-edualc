@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "04-loop": "p66–85 代理实测，让reply为None且limit=0，得到budget,None,0。重复与变动通过。盲答ABAABB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p68 图4.1 缩页可辨，追问保留动作",
+    "p72 图4.2 缩页可辨，零轮禁第三问",
+    "p77 图4.3 缩页可辨，同动作换结果可继续",
+    "p83 图4.4 缩页可辨，拒发已读一次"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p66–85 预算按模型请求计，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p66–85 预算按模型请求计，先看p77相同动作不同结果不能按重复停，再独立判断4.2坏号停止"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p66–85 重复与变动通过。让reply为None且limit=0，得到budget,None,0"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p68 图4.1 缩页可辨，追问保留动作；p72 图4.2 缩页可辨，零轮禁第三问；p77 图4.3 缩页可辨，同动作换结果可继续；p83 图4.4 缩页可辨，拒发已读一次"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p77相同动作不同结果不能按重复停，可对照让reply为None且limit=0，得到budget,None,0"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p84–85 自测全对，4.2坏号停止。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p83拒发仍读一次，能据此重判4.2坏号停止"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p66–85 声明、执行、配对分开之后看预算按模型请求计。重复与变动通过，下一章换到05-cli核对事件、请求和实际读取分计"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p77相同动作不同结果不能按重复停，零轮无需可调用对象"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p66–85 让reply为None且limit=0，得到budget,None,0，据此判断预算按模型请求计"
+    }
+  }
+}

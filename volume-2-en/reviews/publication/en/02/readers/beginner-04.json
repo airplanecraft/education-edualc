@@ -1,0 +1,59 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "p59–76 初学者代理，未注明实跑处为推演。上下文是本次发出的内容，压缩保留必要行，项目记忆是确认后跨会话可取的约定。58 刚好，57 暂停。Web 只问 W7/A2，查 Web.txt 后量字节。实跑 4.1 与 4.2。。实见 W7/A1 取代重复文本。MINOR p74 “Both projects need a valid card” 紧跟忘记操作，宜提示先查缺卡，再测空列表恢复。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p61 图4.1 缩页可辨 引用换长文",
+    "p64 图4.2 缩页可辨 保留短标签约定",
+    "p67 图4.3 缩页可辨 来源版本",
+    "p70 图4.4 缩页可辨 排除API",
+    "p73 图4.5 缩页可辨 失配跳过"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p59–76 确认记忆与临时问题分开。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p59–76 从预算到检索。p74 “Both projects need a valid card” 紧跟忘记操作，宜提示先查缺卡，再测空列表恢复。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p59–76 实见 W7/A1 取代重复文本。p74 “Both projects need a valid card” 紧跟忘记操作，宜提示先查缺卡，再测空列表恢复。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p59–76 p61 图4.1 缩页可辨 引用换长文、p64 图4.2 缩页可辨 保留短标签约定、p67 图4.3 缩页可辨 来源版本、p70 图4.4 缩页可辨 排除API、p73 图4.5 缩页可辨 失配跳过。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p59–76 57与58有明确分界。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p59–76 4.2 需主动重建卡片。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p59–76 三命令对应三证据。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p59–76 下一章把偏好转步骤。p74 “Both projects need a valid card” 紧跟忘记操作，宜提示先查缺卡，再测空列表恢复。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p59–76 昨天错误能否留在今天。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p59–76 文件多换行也失效。"
+    }
+  }
+}

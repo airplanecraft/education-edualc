@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "11-context": "p202–221 代理实测，改原嵌套文字Z成X，快照仍Z。22 OK。盲答BBAAAB，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p204 图11.1 缩页可辨，两快照嵌套独立",
+    "p207 图11.2 缩页可辨，先扣回复额度",
+    "p214 图11.3 缩页可辨，版本变重读",
+    "p219 图11.4 缩页可辨，正文查快照"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p202–221 快照固定嵌套正文，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p202–221 快照固定嵌套正文，先看p214同路径末行改变，再独立判断11.2少一字符不可拆组"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p202–221 22 OK。改原嵌套文字Z成X，快照仍Z"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p204 图11.1 缩页可辨，两快照嵌套独立；p207 图11.2 缩页可辨，先扣回复额度；p214 图11.3 缩页可辨，版本变重读；p219 图11.4 缩页可辨，正文查快照"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p214同路径末行改变，可对照改原嵌套文字Z成X，快照仍Z"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p220–221盲答六题全对，p283补出浅复制共用内容块的原因，可推断快照是否变X。仍可排除选项猜对，遮选项复述后再跑嵌套修改。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p219组名不足须看快照，能据此重判11.2少一字符不可拆组"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p202–221 目录规则不能授予权限之后看快照固定嵌套正文。22 OK，下一章换到12-adapters核对协议改写保留调用身份"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p214同路径末行改变，编号不够恢复原文"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p202–221 改原嵌套文字Z成X，快照仍Z，据此判断快照固定嵌套正文"
+    }
+  }
+}

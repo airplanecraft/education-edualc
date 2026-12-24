@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "05-cli",
+  "recordedAt": "2026-12-22T11:33:06.629565+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-m",
+    "edualc",
+    "--learn"
+  ],
+  "stdin": "/model\n/model alt\n/model replay\nRead the marker\n/status\n/exit\n",
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch05/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Learning terminal. Type /help.\nlearn> script | ('local', 'script', 'read_line') | available: script replay\nlearn> Unavailable or busy. Current profile: script\nlearn> replay\nlearn> 1 1 1 model - deepseek-flash\n2 1 1 request call_00_QCJsiF58E4ctLnZZUnkn7217 tool proposed\n3 1 1 execute call_00_QCJsiF58E4ctLnZZUnkn7217 read\n4 1 1 return call_00_QCJsiF58E4ctLnZZUnkn7217 receipt\n5 1 2 model - deepseek-flash\n6 1 2 stop - answer\nThe marker in the line is: **amber-kite-47**\nlearn> answer | reads=1 requests=2 history=5\nlearn> "
+    }
+  ]
+}

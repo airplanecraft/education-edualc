@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "terms": [
+        "diff"
+      ],
+      "type": "single",
+      "prompt": "加号开头的代码行来自哪里？",
+      "options": [
+        "待批准的新文本",
+        "已经保存的文本"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "预览从内存中的文本生成。"
+    },
+    {
+      "id": "q2",
+      "terms": [
+        "patch"
+      ],
+      "type": "single",
+      "prompt": "旧片段出现两次，应该怎么做？",
+      "options": [
+        "替换第一处",
+        "停下并重新定位"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "猜位置可能改变另一段代码。"
+    },
+    {
+      "id": "q3",
+      "terms": [
+        "base"
+      ],
+      "type": "single",
+      "prompt": "预览时读到 A，批准时读到 C，应留下哪份？",
+      "options": [
+        "C",
+        "A"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "当前文件已偏离提案依据的版本。"
+    },
+    {
+      "id": "q4",
+      "terms": [
+        "undo"
+      ],
+      "type": "single",
+      "prompt": "另开进程能撤销刚才的更新吗？",
+      "options": [
+        "能",
+        "不能"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "旧内容只存在上一个进程。"
+    },
+    {
+      "id": "q5",
+      "terms": [
+        "patch"
+      ],
+      "type": "single",
+      "prompt": "开放更新提请后，还需要哪一步？",
+      "options": [
+        "审查差异并单独批准",
+        "直接写文件"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "权限改变没有批准任何具体内容。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "base"
+      ],
+      "prompt": "预览后另一位同事改了文件尾注，原来要替换的那一行没有动。怎么办？",
+      "options": [
+        "重新读整份文件再预览",
+        "原样写回预览版本",
+        "只核对那一行"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "写入前核对完整原文，避免覆盖尾注。"
+    }
+  ]
+}

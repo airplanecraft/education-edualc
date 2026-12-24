@@ -1,0 +1,15 @@
+{
+  "title": "Spending two turns",
+  "a0": "Start",
+  "b0": "Two left",
+  "c0": "Can ask",
+  "a1": "First turn",
+  "b1": "One left",
+  "c1": "Read file",
+  "a2": "Second turn",
+  "b2": "None left",
+  "c2": "Can answer",
+  "a3": "Another read",
+  "b3": "Can execute",
+  "c3": "No third turn"
+}

@@ -1,0 +1,15 @@
+{
+  "title": {
+    "zh": "会话日志、/resume 与 /fork，断电后从哪里继续？",
+    "en": "Session logs, /resume and /fork: Where do you restart?"
+  },
+  "code": "ch03",
+  "requires": [
+    "01-first"
+  ],
+  "introduces": [
+    "session-log",
+    "checkpoint",
+    "session-fork"
+  ]
+}

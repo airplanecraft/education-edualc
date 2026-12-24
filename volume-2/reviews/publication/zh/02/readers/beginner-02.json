@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "p27–41。先读 TOML 再叠启动参数。推演撤参后 Web 盖过 Docs，再查 source。预设权限引出日志需留下决定。MINOR p40 “哪一项在进程退出后消失？”。两选项容易猜，去掉选项重启验来源。"
+  },
+  "figures": [
+    "图2.1 p30 ①②③标来源",
+    "图2.2 p33 两种只读均读",
+    "图2.3 p36 回放离线"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第2章 p27–41。配置优先级决定从谁取项目，权限交集只留双方都准的操作。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第2章 p27–41。先读 TOML 再叠启动参数。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第2章 p27–41。推演撤参后 Web 盖过 Docs，再查 source。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第2章 p27–41。30 ①②③标来源，33 两种只读均读，36 回放离线。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第2章 p27–41。Wbe 能解析却未登记。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第2章 p27–41。练2.2 批准仍没有笔记。p40 “哪一项在进程退出后消失？”。两选项容易猜，去掉选项重启验来源。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第2章 p27–41。按来源与已有文件区分阻止原因。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第2章 p27–41。预设权限引出日志需留下决定。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第2章 p27–41。两天为何查不同组。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第2章 p27–41。文件已存在即使双方允许也停。"
+    }
+  }
+}

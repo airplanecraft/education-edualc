@@ -1,0 +1,26 @@
+[
+  {
+    "id": "llm",
+    "en": "Large language model",
+    "zh": "大语言模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "agent",
+    "en": "Coding agent",
+    "zh": "编程助手",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "tool",
+    "en": "Tool",
+    "zh": "工具",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "stand-in",
+    "en": "Stand-in model",
+    "zh": "替身模型",
+    "introducedIn": "01-first"
+  }
+]

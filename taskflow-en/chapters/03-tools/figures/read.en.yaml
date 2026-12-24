@@ -1,0 +1,13 @@
+{
+  "title": "Follow a fixed key",
+  "a": "Caller supplies key",
+  "b": "Is it line?",
+  "c": "Read fixed path",
+  "d": "taskflow/search.py",
+  "e": "Read succeeds",
+  "f": "Return source",
+  "g": "File missing",
+  "h": "Return error",
+  "i": "Unknown key",
+  "j": "Reject before read"
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "model",
+    "en": "Model",
+    "zh": "模型",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "tool",
+    "en": "Tool",
+    "zh": "工具",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "agent-loop",
+    "en": "Agent loop",
+    "zh": "智能体循环",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "approval",
+    "en": "Approval",
+    "zh": "审批",
+    "introducedIn": "01-first"
+  },
+  {
+    "id": "config-precedence",
+    "en": "Configuration precedence",
+    "zh": "配置优先级",
+    "introducedIn": "02-config"
+  },
+  {
+    "id": "permission-intersection",
+    "en": "Permission intersection",
+    "zh": "权限交集",
+    "introducedIn": "02-config"
+  },
+  {
+    "id": "session-log",
+    "en": "Session log",
+    "zh": "会话日志",
+    "introducedIn": "03-sessions"
+  },
+  {
+    "id": "checkpoint",
+    "en": "Checkpoint",
+    "zh": "检查点",
+    "introducedIn": "03-sessions"
+  },
+  {
+    "id": "session-fork",
+    "en": "Session fork",
+    "zh": "会话分叉",
+    "introducedIn": "03-sessions"
+  },
+  {
+    "id": "context",
+    "en": "Context",
+    "zh": "上下文",
+    "introducedIn": "04-memory"
+  },
+  {
+    "id": "compaction",
+    "en": "Compaction",
+    "zh": "压缩",
+    "introducedIn": "04-memory"
+  },
+  {
+    "id": "project-memory",
+    "en": "Project memory",
+    "zh": "项目记忆",
+    "introducedIn": "04-memory"
+  },
+  {
+    "id": "skill",
+    "en": "Skill",
+    "zh": "技能",
+    "introducedIn": "05-skills"
+  },
+  {
+    "id": "skill-discovery",
+    "en": "Skill discovery",
+    "zh": "技能发现",
+    "introducedIn": "05-skills"
+  },
+  {
+    "id": "lazy-loading",
+    "en": "Lazy loading",
+    "zh": "按需加载",
+    "introducedIn": "05-skills"
+  },
+  {
+    "id": "tool-hook",
+    "en": "Tool hook",
+    "zh": "工具钩子",
+    "introducedIn": "06-hooks"
+  },
+  {
+    "id": "check-report",
+    "en": "Check report",
+    "zh": "检查报告",
+    "introducedIn": "06-hooks"
+  },
+  {
+    "id": "mcp-client",
+    "en": "MCP client",
+    "zh": "MCP 客户端",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "mcp-server",
+    "en": "MCP server",
+    "zh": "MCP 服务端",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "stdio-transport",
+    "en": "Standard I/O transport",
+    "zh": "标准流传输",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "tool-declaration",
+    "en": "Tool declaration",
+    "zh": "工具声明",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "plugin",
+    "en": "Plugin",
+    "zh": "插件",
+    "introducedIn": "08-plugins"
+  },
+  {
+    "id": "plugin-manifest",
+    "en": "Plugin manifest",
+    "zh": "插件清单",
+    "introducedIn": "08-plugins"
+  },
+  {
+    "id": "activation-transaction",
+    "en": "Activation transaction",
+    "zh": "启用事务",
+    "introducedIn": "08-plugins"
+  },
+  {
+    "id": "git-worktree",
+    "en": "Git worktree",
+    "zh": "Git 工作树",
+    "introducedIn": "09-worktrees"
+  },
+  {
+    "id": "tree-snapshot",
+    "en": "Worktree snapshot",
+    "zh": "工作树快照",
+    "introducedIn": "10-sidebar"
+  },
+  {
+    "id": "refresh-sequence",
+    "en": "Refresh sequence",
+    "zh": "刷新序号",
+    "introducedIn": "10-sidebar"
+  },
+  {
+    "id": "tree-instance",
+    "en": "Worktree instance",
+    "zh": "工作树实例",
+    "introducedIn": "10-sidebar"
+  },
+  {
+    "id": "subagent",
+    "en": "Subagent",
+    "zh": "子代理",
+    "introducedIn": "11-workers"
+  },
+  {
+    "id": "task-card",
+    "en": "Task card",
+    "zh": "子代理任务单",
+    "introducedIn": "11-workers"
+  },
+  {
+    "id": "reservation",
+    "en": "Reservation",
+    "zh": "预算预留",
+    "introducedIn": "11-workers"
+  },
+  {
+    "id": "independent-oracle",
+    "en": "Independent oracle",
+    "zh": "独立预期",
+    "introducedIn": "12-evals"
+  },
+  {
+    "id": "build-manifest",
+    "en": "Build manifest",
+    "zh": "构建清单",
+    "introducedIn": "13-package"
+  },
+  {
+    "id": "distribution-wheel",
+    "en": "Distribution wheel",
+    "zh": "分发安装包",
+    "introducedIn": "13-package"
+  },
+  {
+    "id": "import-origin",
+    "en": "Import origin",
+    "zh": "导入来源",
+    "introducedIn": "13-package"
+  }
+]

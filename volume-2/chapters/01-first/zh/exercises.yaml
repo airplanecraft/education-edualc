@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "接着合书独做的现场，核对先拒绝、再批准时文件的变化。若还没有开始，在 start 运行 `python lab.py prepare independent`，再启动助手。",
+      "done": "说出该留下的编号和两个应排除的编号，指出两次批准之间尚未完成的事。",
+      "solution": "solutions/ch01_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "退出助手，回到 start，重新运行 `python lab.py prepare independent` 并启动助手。在 /diff 后，用编辑器在目标 search.py 末尾加一行注释并保存。先预测文件会不会被改写，再输入 /approve。",
+      "done": "核对提示，重读文件，检查注释是否保留、旧提议是否写入。用 /exit 退出。需要重做时重新领取一个目录。",
+      "solution": "solutions/ch01_ex2.py"
+    }
+  ]
+}

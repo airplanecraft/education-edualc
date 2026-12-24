@@ -1,0 +1,16 @@
+check: ok (14 chapters, en, 0 warning(s))
+check: ok (14 chapters, en, 0 warning(s))
+wrote /Users/eric/work/education/books/edualc/volume-2-en/delivery/edualc-volume-2-en.pdf (247 pages)
+wrote /Users/eric/work/education/books/edualc/volume-2-en/delivery/edualc-volume-2-en.epub (20 parts, 50 figures, epubcheck passed)
+wrote /Users/eric/work/education/books/edualc/volume-2-en/delivery/edualc-volume-2-en-preview.pdf (66 pages)
+wrote /Users/eric/work/education/books/edualc/volume-2-en/delivery/edualc-volume-2-en-preview.epub (9 parts, 11 figures, epubcheck passed)
+Validating using EPUB version 3.4 rules.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos
+
+EPUBCheck completed
+Validating using EPUB version 3.4 rules.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos
+
+EPUBCheck completed

@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "01-first": "p7–22 中级代理阅读。实测沿用上轮，终版复核页面和题解。p10 先定位终端再查三张卡。实测 export 改 T3 open→done，前后都 Matches: T3，后者应空；推演两卡同名全关仍全出。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是timeout 与 paper 都应为空却只有一个出错。优先改进 p21–22 选项含关闭编辑器，容易排除；改为两次相近的运行记录，再让人辨认已保存状态"
+  },
+  "figures": [
+    "图1.1–4，页 9, 14, 17, 20，缩小后标签和方向可辨。p17 两条件分离，T3 被标题排除"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p7–22 本地工具开文件，脚本只决定请求"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p10 先定位终端再查三张卡"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p7–22 实测 export 改 T3 open→done，前后都 Matches: T3，后者应空；推演两卡同名全关仍全出。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图1.1–4，页 9, 14, 17, 20，缩小后标签和方向可辨。p17 两条件分离，T3 被标题排除"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p7–22 timeout 与 paper 都应为空却只有一个出错"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p21–22 选项含关闭编辑器，容易排除；改为两次相近的运行记录，再让人辨认已保存状态"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p20 依据末图可重新判断，本地工具开文件，脚本只决定请求"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p7–22 把已完成任务留给下一章追问"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p7–22 值得继续追查，timeout 与 paper 都应为空却只有一个出错"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p7–22 实测 export 改 T3 open→done，前后都 Matches: T3，后者应空；推演两卡同名全关仍全出。"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Continue the independent repair. Inspect the file after rejecting the proposal and again after approving the new one. To start fresh, run `python lab.py prepare independent` in start and launch the assistant.",
+      "done": "Identify the ID to keep and the two to exclude. Explain what still needs to happen between the two approvals.",
+      "solution": "solutions/ch01_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Exit the assistant. In start, run `python lab.py prepare independent` again and launch the assistant. After /diff, add a comment at the end of the target search.py in your editor and save it. Predict what will happen to the file, then enter /approve.",
+      "done": "Read the response and reopen the file. Check whether your comment survived and whether the earlier proposal was applied. Exit with /exit. Prepare a fresh directory for another attempt.",
+      "solution": "solutions/ch01_ex2.py"
+    }
+  ]
+}

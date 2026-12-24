@@ -1,0 +1,24 @@
+check: ok (14 chapters, zh, 0 warning(s))
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+Pages:           63
+   2  Annotation    https://github.com/airplanecraft/books-edualc-2/tree/main
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+Pages:           253
+   2  Annotation    https://github.com/airplanecraft/books-edualc-2/tree/main
+No errors detected in compressed data of books/edualc/volume-2/delivery/edualc-volume-2-zh-preview.epub.
+images broken pre overflow_px [ 11, 0, 36, 0 ]
+No errors detected in compressed data of books/edualc/volume-2/delivery/edualc-volume-2-zh.epub.
+images broken pre overflow_px [ 50, 0, 143, 0 ]
+476 lines and inline commands
+edualc-volume-2-zh poppler 94 blocks 245 lines 0 differences
+edualc-volume-2-zh pdfkit 94 blocks 245 lines 0 differences
+edualc-volume-2-zh epub 94 blocks 245 lines 0 differences
+edualc-volume-2-zh-preview poppler 21 blocks 66 lines 0 differences
+edualc-volume-2-zh-preview pdfkit 21 blocks 66 lines 0 differences
+edualc-volume-2-zh-preview epub 21 blocks 66 lines 0 differences
+Full 14-chapter TOC in sample confirmed
+No repeated figure numbers
+## main
+995261521829fb3d622264de7625170185a872ca

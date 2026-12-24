@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "独立建立两棵树并分别提交，核对各次提交修改的文件。",
+      "done": "两笔提交各改一个视图，main 仍在起点。",
+      "solution": "solutions/ch09_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "在练习副本留下一个未暂存文件，检查哪棵树能移除。",
+      "done": "区分干净目录与有修改的目录，保留未提交工作。",
+      "solution": "solutions/ch09_ex2.py"
+    }
+  ]
+}

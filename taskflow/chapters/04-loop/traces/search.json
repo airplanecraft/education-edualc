@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "04-loop",
+  "recordedAt": "2026-12-22T11:13:18.360191+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "-m",
+    "edualc",
+    "ask",
+    "Why are completed tasks listed?"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch04/end/edualc/__main__.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "{'role': 'tool', 'tool_call_id': 'local-1', 'content': '\"\"\"Return matching task IDs.\\nBook: Chapter 4, section 4.1\\nRun: python lab.py test\\n\"\"\"\\ndef search(tasks, query):\\n    matches = []\\n    for task in tasks:\\n        if query.lower() in task[\"title\"].lower():\\n            matches.append(task[\"id\"])\\n    return matches\\n\\n# marker: amber-kite-47\\n'}\nanswer | Search checks titles but ignores task status. | 1\n"
+    }
+  ]
+}

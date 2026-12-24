@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "p27–41。先写TOML，再改参数和权限。实跑 项目选择两项测试通过。独立判断 用户没设权限时项目写也只能读。 MINOR “第一次直接批准时没有提议”三次状态要回读。建议并排三行，再遮结果判断哪次产生笔记。"
+  },
+  "figures": [
+    "图2.1 p30从启动参数下读到用户文件",
+    "图2.2 p33仅双write可写",
+    "图2.3 p36现场一格才联网"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p27–41 配置优先级挑一个值，权限交集只放行双方都允许的操作。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p27–41 先写TOML，再改参数和权限。 需回查步骤。给权限空缺的第三项，再让读者预测有效值。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p27–41 项目选择两项测试通过。 需回查步骤。给权限空缺的第三项，再让读者预测有效值。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p27–41 缩页可辨。图2.1 p30从启动参数下读到用户文件。图2.2 p33仅双write可写。图2.3 p36现场一格才联网"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p27–41 Wbe可解析却查无项目。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p27–41 只读拒写后还须重启核原值。 需回查步骤。给权限空缺的第三项，再让读者预测有效值。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p27–41 交接先看source，再查提议与同名文件。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p27–41 project.py保存后换到日志，批准本身不能证明执行。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p27–41 “第一次直接批准时没有提议”三次状态要回读。建议并排三行，再遮结果判断哪次产生笔记。 需回查步骤。给权限空缺的第三项，再让读者预测有效值。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p27–41 用户没设权限时项目写也只能读。"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{"at": "2026-12-22T09:42:46.768259+00:00", "user": "local", "source": "live", "feature": "chat", "task": 44770, "model": "deepseek-flash", "input": 28, "output": 141, "peak_usd": "0.0001776"}
+{"at": "2026-12-22T09:43:02.036974+00:00", "user": "local", "source": "live", "feature": "chat", "task": 44770, "model": "deepseek-flash", "input": null, "output": null, "peak_usd": null}
+{"at": "2026-12-22T09:43:25.599046+00:00", "user": "local", "source": "live", "feature": "probe", "task": 45062, "model": "deepseek-flash", "input": 288, "output": 37, "peak_usd": "0.0001308"}
+{"at": "2026-12-22T09:43:26.163885+00:00", "user": "local", "source": "live", "feature": "chat", "task": 45061, "model": "deepseek-flash", "input": 28, "output": 133, "peak_usd": "0.000168"}
+{"at": "2026-12-22T09:43:29.716767+00:00", "user": "local", "source": "live", "feature": "chat", "task": 45061, "model": "deepseek-flash", "input": 177, "output": 131, "peak_usd": "0.0002103"}
+{"at": "2026-12-22T09:44:12.474366+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45216, "model": "deepseek-flash", "input": 300, "output": 37, "peak_usd": "0.0001344"}
+{"at": "2026-12-22T09:44:15.013702+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45216, "model": "deepseek-flash", "input": 371, "output": 13, "peak_usd": "0.0001269"}
+{"at": "2026-12-22T09:44:30.434251+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45251, "model": "deepseek-flash", "input": null, "output": null, "peak_usd": null}
+{"at": "2026-12-22T09:44:53.331416+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45367, "model": "deepseek-flash", "input": null, "output": null, "peak_usd": null}
+{"at": "2026-12-22T09:46:05.897580+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45687, "model": "deepseek-flash", "input": 300, "output": 37, "peak_usd": "0.0001344"}
+{"at": "2026-12-22T09:46:05.994524+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45688, "model": "deepseek-flash", "input": 300, "output": 37, "peak_usd": "0.0001344"}
+{"at": "2026-12-22T09:46:08.403850+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45688, "model": "deepseek-flash", "input": 397, "output": 51, "peak_usd": "0.0001803"}
+{"at": "2026-12-22T09:46:08.797418+00:00", "user": "local", "source": "live", "feature": "ask", "task": 45687, "model": "deepseek-flash", "input": 397, "output": 176, "peak_usd": "0.0003303"}

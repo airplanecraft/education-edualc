@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "14-capstone": "p232–245 中级代理逐页浏览，实跑start check-start。239分别提交后才验入口。最有用的是242先验项目集合防漏空组。变式推演，先写board则恢复只给board测。优先改善 p244二选一可猜，附恢复前后两号并反转先写者复核。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p234/238/241 图14.1起依次缩读可辨 三种数据、三问判阶段、异地重装"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p243参考演练不计毕业"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p235先定验收再看草稿"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p239分别提交后才验入口。跨终端交接需回翻240查复制对象，给独做题补命令索引定位并另起空目录核验"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p234/238/241 图14.1起依次缩读可辨 三种数据、三问判阶段、异地重装"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p242先验项目集合防漏空组"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p245改前置且保留Archive为空。p244二选一可猜，附恢复前后两号并反转先写者复核"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p243能从四件重做交接"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p243回扣首章循环与前言"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p240不给故障行号"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p232–245 换题判断，先写board则恢复只给board测"
+    }
+  }
+}

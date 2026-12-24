@@ -1,0 +1,8 @@
+title: 一次现场调用
+a0: 本机聊天程序
+b0: 本地网关
+b1: DeepSeek
+request: 模型与消息
+deliver: 确认后发送
+answer: 回复与用量
+result: 返回字典

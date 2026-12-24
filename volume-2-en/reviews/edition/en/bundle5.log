@@ -1,0 +1,13 @@
+HEAD is now at 0b72226 Chapter 12: replay measured delegation, review and integration in English
+Switched to a new branch 'my-edualc'
+0b7222668b80921015826dcb1ec111393f5e7b8a
+..................................                                       [100%]
+34 passed in 15.04s
+Python 3.12.12 | /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/tmp.QyClzppqUd/books-edualc-2/ch01/start
+Target: not prepared
+mode=script target=/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/edualc-board-k40f47zi
+before Web today: T5 Export report, T8 Login button
+before Web ready: T5 Export report
+before API today: T8 Login token
+before API ready: T8 Login token
+/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/edualc-board-k40f47zi/Web-board.html

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "助手说修好了，如何证明？"
+  },
+  "code": "ch09",
+  "requires": [
+    "08-edit"
+  ],
+  "introduces": [
+    "assertion",
+    "subprocess",
+    "test-evidence"
+  ]
+}

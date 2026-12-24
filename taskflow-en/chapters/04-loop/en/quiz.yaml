@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "turn"
+      ],
+      "prompt": "One reply asks for two reads. How many turns does it cost?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Each request to the model costs one turn. Reads have a separate count."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "loop"
+      ],
+      "prompt": "What goes in the second request?",
+      "options": [
+        "Only the file",
+        "The system message, question, assistant request, matching receipts, and tool declarations"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The history identifies the action that produced each receipt."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "stop"
+      ],
+      "prompt": "Which check guarantees an exit if the file changes every time?",
+      "options": [
+        "Compare filenames",
+        "Limit the number of turns"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "A changing result can keep passing the progress check."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "turn"
+      ],
+      "prompt": "The first reply requests line once. You decline to send the receipt after a successful read. How many reads succeeded?",
+      "options": [
+        "Zero",
+        "One"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "You see the preview after the local read."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "stop"
+      ],
+      "prompt": "What happens with a zero budget?",
+      "options": [
+        "The model gets a request",
+        "The function returns budget immediately"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The condition is false before the first request."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "turn"
+      ],
+      "prompt": "One reply requests two valid reads. What goes into the next turn if one turn remains?",
+      "options": [
+        "The reply and both matching results",
+        "Only the second file",
+        "The second read needs its own model request"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "One model request costs one turn and can request several reads."
+    }
+  ]
+}

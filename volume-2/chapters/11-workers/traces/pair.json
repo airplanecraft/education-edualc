@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lesson": "11-workers",
+  "recordedAt": "2026-12-22T23:58:38.785271+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch11/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "cli /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-ceuja20m/cli\nboard /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-ceuja20m/board\nmain /private/var/folders/q4/vqzn32x15qg8xr2q5bq5mr580000gn/T/taskflow-ceuja20m/main 034e33766da7981c456ac0f5c46f916c96a82874\nPASS content cli\nPASS content board\nboard write W1\ncli write W2\ncli test W3\nboard test W4\ncli done 1352 None\nboard done 1353 None\n"
+    }
+  ]
+}

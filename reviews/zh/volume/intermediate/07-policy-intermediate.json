@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "07-policy": "p123–140 代理实测，同目标新文y换Y，依次deny、allow，仅记录y一次。8 OK。盲答AAACBC，核对6/6。仍未重写全部模块。"
+  },
+  "figures": [
+    "p125 图7.1 缩页可辨，计划更新拒绝",
+    "p134 图7.2 缩页可辨，新文改变重新问",
+    "p138 图7.3 缩页可辨，无人停询问"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p123–140 授权针对具体提议，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p123–140 授权针对具体提议，先看p134换新文须重问，再独立判断7.2用相等比较验证"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p123–140 8 OK。同目标新文y换Y，依次deny、allow，仅记录y一次"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p125 图7.1 缩页可辨，计划更新拒绝；p134 图7.2 缩页可辨，新文改变重新问；p138 图7.3 缩页可辨，无人停询问"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p134换新文须重问，可对照同目标新文y换Y，依次deny、allow，仅记录y一次"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p139–140 自测全对，7.2用相等比较验证。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p138执行核对，能据此重判7.2用相等比较验证"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p123–140 命中地址不能确定执行关系之后看授权针对具体提议。8 OK，下一章换到08-edit核对预览与批准有独立基线"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p134换新文须重问，同名不同内容足以推翻批准"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p123–140 同目标新文y换Y，依次deny、allow，仅记录y一次，据此判断授权针对具体提议"
+    }
+  }
+}

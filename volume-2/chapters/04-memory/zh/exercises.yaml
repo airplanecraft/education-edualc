@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "在长会话上把压缩预算改为恰好容纳必要原文，记录被省去的动作。再将预算减少一字节。",
+      "done": "提交两个预算、两次结果和触发暂停的原因。",
+      "solution": "solutions/ch04_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "完成章末独做。给 Web 和 API 各存一条 login 偏好，只在 Web 的空会话引用 W7/A2。",
+      "done": "请求小于 90 字节，含 Web 来源及指定错误，不含 API 约定或 A3，列表只含偏好。",
+      "solution": "solutions/ch04_ex2.py"
+    }
+  ]
+}

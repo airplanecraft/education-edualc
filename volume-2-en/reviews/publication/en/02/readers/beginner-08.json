@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "p124–138 初学者代理，未注明实跑处为推演。插件打包能力，清单列成员，激活事务失败时撤销本次注册。冲突保留旧工具，Docs 返回空，卸载留记忆。实跑 check-start 指向 server.py。。清单实见 require-title。MINOR p129 “return undo.pop_all()” 到131才释，旁注转交清理责任后重测 enable 返回再查询。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p125 图8.1 缩页可辨 成员文件",
+    "p131 图8.2 缩页可辨 失败清理",
+    "p134 图8.3 缩页可辨 卸载保记忆"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "p124–138 复制和激活分开。p129 “return undo.pop_all()” 到131才释，旁注转交清理责任后重测 enable 返回再查询。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "p124–138 异步清理跨度大。p129 “return undo.pop_all()” 到131才释，旁注转交清理责任后重测 enable 返回再查询。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p124–138 清单实见 require-title。p129 “return undo.pop_all()” 到131才释，旁注转交清理责任后重测 enable 返回再查询。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p124–138 p125 图8.1 缩页可辨 成员文件、p131 图8.2 缩页可辨 失败清理、p134 图8.3 缩页可辨 卸载保记忆。p129 “return undo.pop_all()” 到131才释，旁注转交清理责任后重测 enable 返回再查询。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p124–138 重启会掩盖泄漏。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p124–138 须实际调用旧工具。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p124–138 卸载三路径复核。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p124–138 接工作树换成新场景。p129 “return undo.pop_all()” 到131才释，旁注转交清理责任后重测 enable 返回再查询。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p124–138 坏服务如何恢复。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p124–138 只占 hook 时连接零次。"
+    }
+  }
+}

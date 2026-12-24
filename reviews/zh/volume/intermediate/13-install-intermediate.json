@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "volume_intermediate",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "13-install": "p243–261 代理实测，3.12.12核对摘要后无索引安装，导出记录在ch14通过。导出install-record。盲答CABCAA，核对6/6。未测现场和Windows。"
+  },
+  "figures": [
+    "p246 图13.1 缩页可辨，命令进main",
+    "p249 图13.2 缩页可辨，wheel跨环境传递",
+    "p259 图13.3 缩页可辨，入口来源行为都要查"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p243–261 安装记录绑定实际wheel，可用下述反例说明边界。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p243–261 安装记录绑定实际wheel，先看p257无回执用量未知，再独立判断13.1改名不影响摘要"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p252–253两问分列，macOS解释器与随包wheel对应首轮实操路径，记录成功传到第14章。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p246 图13.1 缩页可辨，命令进main；p249 图13.2 缩页可辨，wheel跨环境传递；p259 图13.3 缩页可辨，入口来源行为都要查"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p257无回执用量未知，可对照3.12.12核对摘要后无索引安装，导出记录在ch14通过"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p260–261 自测全对，13.1改名不影响摘要。选择题可凭排除法过，难确认能否独做，建议遮选项先写依据，再用练习反例复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p259跨目录核入口，能据此重判13.1改名不影响摘要"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p243–261 协议改写保留调用身份之后看安装记录绑定实际wheel。导出install-record，下一章换到14-project核对同级稳定且终端空值单独格式化"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p257无回执用量未知，绝对路径避开旧安装"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p243–261 3.12.12核对摘要后无索引安装，导出记录在ch14通过，据此判断安装记录绑定实际wheel"
+    }
+  }
+}

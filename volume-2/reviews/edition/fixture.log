@@ -1,0 +1,2 @@
+T9 open: ready=['T8', 'T9'] waiting=[('T10', 'T9')]
+T9 done: ready=['T8', 'T10'] waiting=[]

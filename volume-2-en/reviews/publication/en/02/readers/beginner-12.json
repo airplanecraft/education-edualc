@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "en2wholebegin",
+  "sha256": "ef7898d3602bcffccb734455a7e2282cefddee5eb1e4cff37d1e1e0d25664c2c",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "12-evals": "p190–207 初学者代理，未注明实跑处为推演。独立判据从票据另算，双方都漏时报 cli 与 board-ready。两次决定分 ID。实跑合并后 API CLI T8 T9、HTML 却 T5，改实参后 T8 T9、T10 等 T9，读取 HTML 源码。。API 标题配 T5 改实参后恢复。MINOR p205 “Return to your original ch12/start.” 后又给 cd，可能重复进入，注明从根执行再验。自测 6/6，逐题见 beginner-trial.md。"
+  },
+  "figures": [
+    "p192 图12.1 缩页可辨 合并两提交",
+    "p194 图12.2 缩页可辨 标题与行错配",
+    "p199 图12.3 缩页可辨 计时终点"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p190–207 独立答案能抓双错。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p190–207 计时与模型实验分开。p205 “Return to your original ch12/start.” 后又给 cd，可能重复进入，注明从根执行再验。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p190–207 API 标题配 T5 改实参后恢复。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p190–207 p192 图12.1 缩页可辨 合并两提交、p194 图12.2 缩页可辨 标题与行错配、p199 图12.3 缩页可辨 计时终点。p205 “Return to your original ch12/start.” 后又给 cd，可能重复进入，注明从根执行再验。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p190–207 Docs 可查固定 Web。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p190–207 12.1 练习复用列表，换漏票再验。p205 “Return to your original ch12/start.” 后又给 cd，可能重复进入，注明从根执行再验。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p190–207 交接要求证据来源。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p190–207 连第13章草稿。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p190–207 两个绿灯仍错。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p190–207 同优先交换顺序。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "a": "Caller expects API",
+  "b": "Service returns project name",
+  "c": "Compare name and version",
+  "d": "Check found, then read rules"
+}

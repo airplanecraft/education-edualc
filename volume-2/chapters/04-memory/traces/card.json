@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lesson": "04-memory",
+  "recordedAt": "2026-12-22T23:48:13.679919+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "4.3"
+  ],
+  "env": {},
+  "entry": "ch04/end/lab.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Web Use short login labels Web.txt 1a6bf2c2\n"
+    }
+  ]
+}

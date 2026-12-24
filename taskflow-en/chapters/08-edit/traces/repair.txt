@@ -1,0 +1,32 @@
+called | taskflow/search.py
+matches | T1, T2
+--- before/search.py
++++ after/search.py
+@@ -5,7 +5,7 @@
+ def search(tasks, query):
+     matches = []
+     for task in tasks:
+-        if query.lower() in task["title"].lower():
++        if query.lower() in task["title"].lower() and task["status"] == "open":
+             matches.append(task["id"])
+     return matches
+ 
+
+Applied
+called | taskflow/search.py
+matches | T2
+--- before/search.py
++++ after/search.py
+@@ -5,7 +5,7 @@
+ def search(tasks, query):
+     matches = []
+     for task in tasks:
+-        if query.lower() in task["title"].lower() and task["status"] == "open":
++        if query.lower() in task["title"].lower():
+             matches.append(task["id"])
+     return matches
+ 
+Type /approve to undo.
+Applied
+called | taskflow/search.py
+matches | T1, T2

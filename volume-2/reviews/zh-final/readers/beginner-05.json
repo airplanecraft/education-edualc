@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "05-skills": "p78–93。错关另一组T8后写停止条件。实跑 probe 指定Web后仅Web变done，测试给出两个来源供选择。独立判断 本章T2、T9、T1，毕业同级则看原序。 MINOR “今日排序”按编号易和后文同级按输入混。标独立规则，用T9在前分别验两题。"
+  },
+  "figures": [
+    "图5.1 p79双T8须带项目",
+    "图5.2 p84列表与读步骤分开",
+    "图5.3 p88项目版才查缺失"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p78–93 技能是复用步骤，发现登记用途和位置，按需加载在选定后才取正文。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p78–93 错关另一组T8后写停止条件。 需回查步骤。补一行本题专用的同级规则，复测交换顺序。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p78–93 probe 指定Web后仅Web变done，测试给出两个来源供选择。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p78–93 缩页可辨。图5.1 p79双T8须带项目。图5.2 p84列表与读步骤分开。图5.3 p88项目版才查缺失"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p78–93 中文冒号让条目消失。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p78–93 排序卡要求调换输入再排。 需回查步骤。补一行本题专用的同级规则，复测交换顺序。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p78–93 用途、卡身和context各有验法。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p78–93 手工记步骤易漏，转到自动检查。 需回查步骤。补一行本题专用的同级规则，复测交换顺序。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p78–93 “今日排序”按编号易和后文同级按输入混。标独立规则，用T9在前分别验两题。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p78–93 本章T2、T9、T1，毕业同级则看原序。"
+    }
+  }
+}

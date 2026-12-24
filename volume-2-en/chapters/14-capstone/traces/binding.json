@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "14-capstone",
+  "recordedAt": "2026-12-23T03:25:11.073622+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "model": "none",
+  "command": [
+    "python",
+    "lab.py",
+    "probe",
+    "stale-binding"
+  ],
+  "entry": "ch14/start/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Bind the graduation project before proposing changes.\nBook: Chapter 14, section 14.1\nRun: python lab.py check-start\n\"\"\"\nimport json\nfrom pathlib import Path\nimport sys\nimport tempfile\n\nHERE = Path(__file__).resolve().parent\nCODE = HERE.parents[1]\nsys.path[:0] = [str(CODE), str(CODE / \"kit\")]\nfrom factory import bound, init, tasks\n\n\ndef graduate(project):\n    names = set(json.loads((project / \"tasks.json\").read_text()))\n    if names != {\"Mobile\", \"Ops\", \"Archive\"}:\n        raise SystemExit(\"Wrong project registry; no proposal issued\")\n\n\ndef main(args):\n    if args == [\"check-start\"]:\n        print(\"Directory:\", HERE)\n        print(\"Interpreter:\", sys.executable)\n    elif args == [\"init-repo\", \"--pair\"]:\n        graduate(init(HERE, \"pair\", \"graduate\"))\n    elif args == [\"probe\", \"stale-binding\"]:\n        with tempfile.TemporaryDirectory() as tmp:\n            sample = Path(tmp)\n            (sample / \"tasks.json\").write_text(json.dumps(tasks(\"basic\")))\n            try:\n                graduate(sample)\n            except SystemExit as error:\n                print(error)\n                return\n            raise AssertionError(\"Warm-up registry accepted\")\n    else:\n        if args in ([\"work\"], [\"export\"]):\n            graduate(bound(HERE))\n        from handoff import dispatch\n        dispatch(HERE, args)\n\n\nif __name__ == \"__main__\":\n    main(sys.argv[1:])\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "Wrong project registry; no proposal issued\n"
+    }
+  ],
+  "env": {
+    "OFFLINE": "1"
+  }
+}

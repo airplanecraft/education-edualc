@@ -1,0 +1,15 @@
+{
+  "title": "Which file supplied the format?",
+  "a0": "Root",
+  "b0": "EDUALC.md",
+  "c0": "format: ids",
+  "a1": "Child",
+  "b1": "reports/EDUALC.md",
+  "c1": "format: count",
+  "a2": "Filter",
+  "b2": "Allowed files",
+  "c2": "Last valid value",
+  "a3": "Request",
+  "b3": "format=count",
+  "c3": "reports/EDUALC.md"
+}

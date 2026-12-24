@@ -1,0 +1,58 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "10-sidebar": "p163–179。先查逐树状态再接乱序结果。实跑 test all 见 accepted frame 2 dirty True，实例1变4。独立判断 79列全给左边，80列只留46。 MINOR “左边：会话输出”实际图竖排，脑中要旋转。建议画双栏小样，遮正文定位插入点。"
+  },
+  "figures": [
+    "图10.1 p164每个路径查status",
+    "图10.2 p167草稿与光标可读但左右栏竖排",
+    "图10.3 p170丢迟到1",
+    "图10.4 p174同路径新实例"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p163–179 快照是一次取样，刷新序号按发起顺序，实例是从创建到移除的一棵树。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p163–179 先查逐树状态再接乱序结果。 需回查步骤。把关栏试验顺延至accept完成，补双栏图，再验插入b。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p163–179 test all 见 accepted frame 2 dirty True，实例1变4。 需回查步骤。把关栏试验顺延至accept完成，补双栏图，再验插入b。"
+    },
+    "figures": {
+      "points": 8,
+      "evidence": "p163–179 缩页可辨。图10.1 p164每个路径查status。图10.2 p167草稿与光标可读但左右栏竖排。图10.3 p170丢迟到1。图10.4 p174同路径新实例 需回查步骤。把关栏试验顺延至accept完成，补双栏图，再验插入b。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p163–179 失败7仍挡住迟到6。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p163–179 72列收栏与96列展开可测。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p163–179 合书靠命令追脏树并对照Git。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p163–179 观察缺口关系到下一章重启。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p163–179 “左边：会话输出”实际图竖排，脑中要旋转。建议画双栏小样，遮正文定位插入点。 需回查步骤。把关栏试验顺延至accept完成，补双栏图，再验插入b。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p163–179 79列全给左边，80列只留46。"
+    }
+  }
+}

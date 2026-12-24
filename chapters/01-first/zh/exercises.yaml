@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "自选一对会错叫的票，分别预测两种顺序，再运行叫号台。",
+      "done": "能指出决定文字顺序的第一个不同字符。",
+      "solution": "solutions/ch01_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "另选一对旧程序能叫对的票，再找一对反例。",
+      "done": "两次输出一正一误，能说明通过旧例为何不够。",
+      "solution": "solutions/ch01_ex2.py"
+    }
+  ]
+}

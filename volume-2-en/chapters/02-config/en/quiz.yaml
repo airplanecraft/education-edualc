@@ -1,0 +1,98 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "config-precedence"
+      ],
+      "prompt": "You launch without an argument. The user file selects Docs and the project file selects Web. Which project opens?",
+      "options": [
+        "Web",
+        "Docs"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The assistant finds Web in the project file before it needs the user default."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "config-precedence"
+      ],
+      "prompt": "Which choice disappears when the process exits?",
+      "options": [
+        "The project file",
+        "The launch argument"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The argument belongs to this launch. The next launch can still read the project file."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "config-precedence"
+      ],
+      "prompt": "The project value is \"Wbe\", with both quotes present. Which check finds the mistake?",
+      "options": [
+        "Checking the registered project names",
+        "Parsing a TOML string"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "TOML accepts the quoted string. The name fails when validate compares it with Web, API and Docs."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "permission-intersection"
+      ],
+      "prompt": "The user grants read and the project requests write. Which action does the assistant allow?",
+      "options": [
+        "Creating a file",
+        "Reading"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Creating a file falls outside the scope the user granted."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "permission-intersection"
+      ],
+      "prompt": "Both sides allow write. What else must happen before the assistant creates a note?",
+      "options": [
+        "You approve a specific pending proposal",
+        "You enter the project name again"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Permission allows the assistant to propose the change. Your approval authorizes that one proposal."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [],
+      "prompt": "Which question goes beyond the evidence in the teaching sample?",
+      "options": [
+        "What result was saved for the query?",
+        "Which tool would a model choose today?"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The sample pairs a saved input with a result. It contains no new model decision."
+    }
+  ]
+}

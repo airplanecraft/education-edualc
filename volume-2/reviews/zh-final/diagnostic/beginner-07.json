@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "/root/vol_begin",
+  "sha256": "2ce29a5c5447bdad12f390eef7afe83d9c936ab3fda3f66642b72d85175f47a4",
+  "chapters": {
+    "07-mcp": "第7章 冻结PDF p110–127 代理顺读关键段与全部图题，实跑start/check-start。复用3.12.12、MCP 2.3.0。probe rules 返回Web v1 found True 和Review the page sketch。 实操只覆盖所列项目，其他判断为推演。最有帮助的是空条件与拼错项目只差一个布尔值。 优先改「标准输出」须换成服务视角。标两端读写方向，复验日志不混入回复。"
+  },
+  "figures": [
+    "第7章 冻结PDF p110–127 图7.1起依序见p113/117/121/125 客户端拉服务，team限定，API对照登记，超时另连。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 14,
+      "evidence": "第7章 冻结PDF p110–127 MCP是客户端与服务端约定的问答方式。客户端启动服务，服务端查规则。stdio经标准流传消息。工具声明列出可请求的操作。须换成服务视角。标两端读写方向，复验日志不混入回复。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第7章 冻结PDF p110–127 先记下解释器，留给8章。须换成服务视角。标两端读写方向，复验日志不混入回复。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第7章 冻结PDF p110–127 复用3.12.12、MCP 2.3.0。probe rules 返回Web v1 found True 和Review the page sketch。未复建环境，宜以新解释器复跑。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第7章 冻结PDF p110–127 图7.1起依序见p113/117/121/125 客户端拉服务，team限定，API对照登记，超时另连。 缩至单页宽约342像素时主字及顺序可辨，细图注需放大。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第7章 冻结PDF p110–127 查Doc与Docs不能都算无条件。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "第7章 冻结PDF p110–127 盲答6/6，逐题引文见beginner-trial.md。7.4需同时判断found与条件，建议把空清单与未知并列。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第7章 冻结PDF p110–127 章末复述：能说清本地测试与进程探针各自覆盖哪些行为。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第7章 冻结PDF p110–127 先记下解释器，留给8章。 能说清本地测试与进程探针各自覆盖哪些行为。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第7章 冻结PDF p110–127 空条件与拼错项目只差一个布尔值。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第7章 冻结PDF p110–127 查Doc与Docs不能都算无条件。 据此改输入后逐项比对。"
+    }
+  }
+}

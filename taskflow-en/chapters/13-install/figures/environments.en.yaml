@@ -1,0 +1,9 @@
+{
+  "title": "Two Python environments",
+  "a0": "build-env",
+  "b0": "build calls flit_core",
+  "a1": "dist",
+  "b1": "Inspect the wheel",
+  "a2": "run-env",
+  "b2": "pip creates the command"
+}

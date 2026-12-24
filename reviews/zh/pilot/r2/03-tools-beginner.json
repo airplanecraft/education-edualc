@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_r2beg",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "03-tools": "代理盲读及离线临时副本实跑，非真人。未联网。p36–53 正文重点读操作和校验，start 检查 Ready，end 测试通过并修改文件回放。未逐行重写或实现 rules。最有用是不同内容乱序，优先改 p44 回放定位。"
+  },
+  "figures": [
+    "图3.1 缩图 p39 键未登记直接拒绝",
+    "图3.2 缩图 p42 有请求先取参数",
+    "图3.3 缩图 p51 原号配对清楚"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p39–41 我能区分声明与真正执行，前者只说明参数。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p45 首次需找回 request 字典，建议注明 p41，复验新开解释器能直接定位。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p49 probe 回单编号尾 2427，含新增 # trial，本机读到修改。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p39、42、51 能沿箭头区分缺件和未登记、空回复和工具请求，并核对编号。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p47–48 末项改空实测异常且 read_text 零次。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p53 五题全对，3.2 与 p46 建表几乎同题，易抄，建议加缺单情形，复验只给 B 会否误配 A。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p51 仅凭卡能按声明、执行、配对顺序排查。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p44 要逐字输入旧两问，需翻找，建议注明 p28、30，复验独立重放。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p49 改注释能否出现在旧请求的回单里让我想试。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p53 独立模拟 x、y 后反转回单，按编号复原 x、y。"
+    }
+  }
+}

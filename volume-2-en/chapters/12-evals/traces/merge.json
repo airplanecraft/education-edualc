@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "12-evals",
+  "recordedAt": "2026-12-23T03:24:59.237401+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch12/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Merge independent views and test the real application entry points.\nBook: Chapter 12, section 12.2\nRun: python lab.py demo\n\"\"\"\nfrom html.parser import HTMLParser\nfrom pathlib import Path\nimport subprocess\nimport sys\nimport tempfile\nfrom concurrent.futures import ThreadPoolExecutor\nfrom time import monotonic\nfrom evaluate import check_outputs, record_decision\n\nHERE = Path(__file__).resolve().parent\nsys.path.insert(0, str(HERE.parents[1]))\nfrom factory import init, bound, git\n\n\nclass Columns(HTMLParser):\n    def __init__(self):\n        super().__init__()\n        self.rows = []\n        self.item = None\n\n    def handle_starttag(self, tag, attrs):\n        if tag == \"section\":\n            self.rows.append([])\n        if tag == \"li\":\n            self.item = \"\"\n\n    def handle_data(self, data):\n        if self.item is not None:\n            self.item += data\n\n    def handle_endtag(self, tag):\n        if tag == \"li\":\n            self.rows[-1].append(self.item)\n            self.item = None\n\n\ndef run(tree, *args):\n    return subprocess.check_output([sys.executable, *args], cwd=tree, text=True).strip()\n\n\ndef assess(main):\n    failures = []\n    for project, ready, waiting in [\n        (\"API\", [\"T8\", \"T9\"], [\"T10 waits for T9\"]), (\"Web\", [\"T5\"], [\"T8 waits for T5\"]),\n        (\"Docs\", [], []),\n    ]:\n        cli = run(main, \"main.py\", \"ready\", project).splitlines()\n        page = Columns()\n        page.feed(Path(run(main, \"main.py\", \"board\", project)).read_text())\n        failed = check_outputs(ready, waiting, [] if cli == [\"EMPTY\"] else cli, *page.rows)\n        print(project, failed or \"PASS\")\n        failures.extend(failed)\n    return failures\n\n\ndef branch_check(tree):\n    return run(tree, \"check.py\", tree.name)\n\n\ndef compare(main):\n    trees = [main.parent / role for role in (\"cli\", \"board\")]\n    for parallel in (False, True):\n        start = monotonic()\n        with ThreadPoolExecutor(2) as pool:\n            results = list(pool.map(branch_check, trees)) if parallel else list(map(branch_check, trees))\n        print(\"parallel\" if parallel else \"serial\", *results, round(monotonic()-start, 4), \"s\")\n\n\ndef tests():\n    assert check_outputs([\"x\"], [], [], [], [\"y\"]) == [\"cli\", \"board-ready\", \"board-waiting\"]\n    assert check_outputs([\"y\",\"x\"], [], [\"y\",\"x\"], [\"x\",\"y\"], []) == [\"board-ready\"]\n    assert record_decision(\"local\", \"B\", False) == dict(source=\"local\", request_id=\"B\", approved=False)\n    for args in [(\"other\", \"A\", True), (\"live\", \"\", False), (\"local\", \"A\", \"yes\")]:\n        try:\n            record_decision(*args)\n        except ValueError:\n            continue\n        raise AssertionError(args)\n    print(\"PASS evaluator\")\n\n\ndef demo():\n    with tempfile.TemporaryDirectory() as binding:\n        main = init(binding, \"completed\", \"dispatch\")\n        compare(main)\n        for role in (\"cli\", \"board\"):\n            git(main, \"merge\", \"--no-edit\", role)\n            git(main, \"merge-base\", \"--is-ancestor\", role, \"HEAD\")\n        assert assess(main)\n        app = main / \"main.py\"\n        app.write_text(app.read_text().replace('board_view.view(\"Web\")', 'board_view.view(project)'))\n        assert not assess(main)\n        git(main, \"commit\", \"-am\", \"Route the requested project\")\n\n\nif __name__ == \"__main__\":\n    args = sys.argv[1:]\n    if args == [\"test\", \"all\"]: tests()\n    elif args in ([\"demo\"], [\"demo\", \"all\"]): demo()\n    elif args == [\"check-start\"]: print(\"PASS Python\", sys.version.split()[0])\n    elif args == [\"init-repo\", \"--completed\"]: init(HERE, \"completed\", \"dispatch\")\n    elif args == [\"assess\"]: sys.exit(bool(assess(bound(HERE))))\n    elif args == [\"compare\"]: compare(bound(HERE))\n    else: sys.exit(\"Use check-start, init-repo --completed, assess, compare, test all or demo\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "cli <temp>/taskflow-l4nu1xgz/cli\nboard <temp>/taskflow-l4nu1xgz/board\nmain <temp>/taskflow-l4nu1xgz/main 71a33bfa2823912f65f689a4d6205ea84ad659c2\nserial PASS content cli PASS content board 0.0583 s\nparallel PASS content cli PASS content board 0.0267 s\nAPI ['board-ready', 'board-waiting']\nWeb PASS\nDocs ['board-ready', 'board-waiting']\nAPI PASS\nWeb PASS\nDocs PASS\n"
+    }
+  ]
+}

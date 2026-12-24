@@ -1,0 +1,57 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/pubfix_novice",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "p129–145。先验包再复制、启用、移除。推演握手失败撤销两个入口。同名资源过渡到并行目录。MINOR p136 “pop_all”。上下文管理器与回调集中出现，补一行退出顺序再模拟失败。"
+  },
+  "figures": [
+    "图8.1 p131 三文件",
+    "图8.2 p137 撤新增",
+    "图8.3 p141 留记忆"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第8章 p129–145。插件组合多种入口，插件清单列成员，启用事务让失败时能撤回本轮登记。"
+    },
+    "progression": {
+      "points": 13,
+      "evidence": "第8章 p129–145。先验包再复制、启用、移除。p136 “pop_all”。上下文管理器与回调集中出现，补一行退出顺序再模拟失败。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第8章 p129–145。推演握手失败撤销两个入口。仅纸面判断，复验时按章保留现场并实际核对上述预测，避免把推演当成运行。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "第8章 p129–145。131 三文件，137 撤新增，141 留记忆。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第8章 p129–145。服务名还在也可能连接已断。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第8章 p129–145。练8.2 冲突后调用旧工具。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第8章 p129–145。能分磁盘副本和活动登记。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第8章 p129–145。同名资源过渡到并行目录。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第8章 p129–145。为何改源文件不生效。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第8章 p129–145。旧工具同名先报冲突。"
+    }
+  }
+}

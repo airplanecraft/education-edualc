@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lesson": "06-search",
+  "recordedAt": "2026-12-22T11:34:11.446676+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "command": [
+    "python",
+    "-c",
+    "from taskflow.main import demo; demo()"
+  ],
+  "env": {},
+  "entry": "ch06/end/taskflow/main.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run TaskFlow's local search example.\nBook: Chapter 6, section 6.1\nRun: python lab.py demo\n\"\"\"\nimport json\nfrom pathlib import Path\n\nfrom . import search\n\n\ndef demo():\n    tasks = json.loads(Path(__file__).with_name(\"tasks.json\")\n                       .read_text(encoding=\"utf8\"))\n    ids = search.search(tasks, \"login\")\n    print(\"called |\", Path(search.__file__).relative_to(\n        Path(__file__).parent.parent))\n    print(\"matches |\", \", \".join(ids))\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "called | taskflow/search.py\nmatches | T1, T2\n"
+    }
+  ]
+}

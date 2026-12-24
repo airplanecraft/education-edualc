@@ -1,0 +1,5 @@
+{
+  "a": "用户 read ＋ 项目 write → read",
+  "b": "用户 write ＋ 项目 read → read",
+  "c": "用户 write ＋ 项目 write → write"
+}

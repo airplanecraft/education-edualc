@@ -1,0 +1,137 @@
+{
+  "01-first": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      99,
+      99
+    ],
+    "average": 99
+  },
+  "02-chat": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      99,
+      98
+    ],
+    "average": 98.5
+  },
+  "03-tools": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "04-loop": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      96,
+      99
+    ],
+    "average": 97.5
+  },
+  "05-cli": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      100,
+      99
+    ],
+    "average": 99.5
+  },
+  "06-search": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "07-policy": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      99,
+      99
+    ],
+    "average": 99
+  },
+  "08-edit": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      98,
+      98
+    ],
+    "average": 98
+  },
+  "09-tests": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "10-rules": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      97,
+      99
+    ],
+    "average": 98
+  },
+  "11-context": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      98,
+      99
+    ],
+    "average": 98.5
+  },
+  "12-adapters": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      99,
+      99
+    ],
+    "average": 99
+  },
+  "13-install": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      99,
+      98
+    ],
+    "average": 98.5
+  },
+  "14-project": {
+    "stage": "chapter",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      100,
+      99
+    ],
+    "average": 99.5
+  },
+  "book": {
+    "stage": "book",
+    "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+    "totals": [
+      97,
+      98
+    ],
+    "average": 97.5
+  }
+}

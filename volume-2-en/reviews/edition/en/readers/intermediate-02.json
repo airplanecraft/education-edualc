@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "en2wholemid",
+  "sha256": "ce34c9cd006cfa48645ab61987e958550de0a147b86b91f3d8afef0c0fdc61c3",
+  "stage": "chapter",
+  "chapters": {
+    "02-config": "p27–40 单 TOML 再三源再重启。ready API 回放 mismatch，回翻找 Web，列出录制键重试。只放宽项目仍 read，参考运行确认。参数寿命引出会话。代理实测范围见 intermediate-trial.md，2–11 参考 end 完成组装。"
+  },
+  "figures": [
+    "31/33/36 图2.1–3 三行清晰，权限缺双 read，补行再验四组合"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p27–40 选项目按优先级，权限取交集。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p27–40 单 TOML 再三源再重启。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p27–40 ready API 回放 mismatch，回翻找 Web，列出录制键重试。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p27–40 31/33/36 图2.1–3 三行清晰，权限缺双 read，补行再验四组合。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p27–40 Wbe 与漏引号分辨解析校验。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p27–40 API effective read，二选易猜，补问两文件值复核。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p27–40 交班用来源和已有笔记定位。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p27–40 参数寿命引出会话。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p27–40 已有同名文件促使查盘。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p27–40 只放宽项目仍 read，参考运行确认。"
+    }
+  }
+}

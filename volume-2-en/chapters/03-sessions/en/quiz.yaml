@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "What links the records on either side of a single write?",
+      "options": [
+        "The same action ID",
+        "The same clock second",
+        "The number of lines in the file"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "A proposal retains its action ID. Several events can happen in the same second."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "checkpoint"
+      ],
+      "prompt": "Where should you start reading after a checkpoint?",
+      "options": [
+        "The beginning of the last line",
+        "The byte position immediately after the last complete record processed",
+        "The current end of the file"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The saved position points to the first record you have yet to process."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "The log has no written event, but the card matches the target version and has no test result. What should you do?",
+      "options": [
+        "Write the card again",
+        "Report that it passed",
+        "Request a new test"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "You verified the target contents. A separate test must still establish whether the change works."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "The card matches neither version in the proposal. What comes next?",
+      "options": [
+        "Request approval to overwrite it",
+        "Stop and inspect the difference",
+        "Restore the previous approval"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The old proposal cannot account for the contents you just found. Inspect what changed before deciding on a new action."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "session-fork"
+      ],
+      "prompt": "After a fork, which item changes when you append a step to the child's list?",
+      "options": [
+        "The parent directory",
+        "The parent plan",
+        "The child plan"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Each plan has its own list of steps. Both still point at the same target file."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "session-log"
+      ],
+      "prompt": "The last record for W1 is rejected. How many requests for that action await the new operator's approval?",
+      "options": [
+        "Zero",
+        "One",
+        "Two"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The refusal closed the request. Continuing requires a fresh proposal."
+    }
+  ]
+}

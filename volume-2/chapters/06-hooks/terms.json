@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tool-hook",
+    "en": "Tool hook",
+    "zh": "工具钩子",
+    "introducedIn": "06-hooks"
+  },
+  {
+    "id": "check-report",
+    "en": "Check report",
+    "zh": "检查报告",
+    "introducedIn": "06-hooks"
+  }
+]

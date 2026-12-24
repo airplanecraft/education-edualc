@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "volume_novice",
+  "sha256": "25526128a2b10cabe3a8b658e23b1f53f6a77a3a521b16cdd090c61c97ef8c4f",
+  "chapters": {
+    "04-loop": "p66–85 藏新暗号能分辨猜中和读过。上轮离线实跑 ask得到amber-kite-47，计一次。复核上轮盲答 ABAABB，6/6。练习推演 测AA和AB终点,换号应报错停。缺完整手写与现场验证。"
+  },
+  "figures": [
+    "p68 图4.1 缩读可辨，两条变四条",
+    "p72 图4.2 缩读可辨，两轮后禁第三次",
+    "p77 图4.3 缩读可辨，重复与耗尽不同",
+    "p83 图4.4 缩读可辨，拒发仍计读"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p66–85 按请求轮扣,原对话加成对回单,预算兜底,读完拒发仍计一次,零轮不请求,批量回传"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p72–77 两种停止条件要回看。建议在预算格旁标同结果优先判定，复验时两轮AA与AB分别判停。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p66–85 ask得到amber-kite-47，计一次。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p68 图4.1 缩读可辨，两条变四条；p72 图4.2 缩读可辨，两轮后禁第三次；p77 图4.3 缩读可辨，重复与耗尽不同；p83 图4.4 缩读可辨，拒发仍计读"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p66–85 藏新暗号能分辨猜中和读过，批量回传"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p84–85 测AA和AB终点,换号应报错停。选择题单看选项可排除部分干扰项，容易高估掌握程度。建议先遮选项并写反例，复验时换一组输入再判。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p83 图4.4 缩读可辨，拒发仍计读，能据此复述。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p66–85 p68 图4.1 缩读可辨，两条变四条，可从对应副本进入。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p66–85 藏新暗号能分辨猜中和读过"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p84–85 换条件推演 测AA和AB终点,换号应报错停，依据 按请求轮扣,原对话加成对回单,预算兜底,读完拒发仍计一次,零轮不请求,批量回传"
+    }
+  }
+}

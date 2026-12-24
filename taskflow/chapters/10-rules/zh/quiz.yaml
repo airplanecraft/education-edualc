@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "清空之后再问，两次请求各含几条用户消息？",
+      "options": [
+        "0、1",
+        "1、1",
+        "1、2"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "首份事件保存独立列表。清空只影响下一次请求。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "根目录与获准的目标子目录给出不同的有效格式，选哪一个？",
+      "options": [
+        "根目录",
+        "目标子目录",
+        "同时采用"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "沿路径向下逐级覆盖同一字段。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "在项目文件里写免审批，受控更新会怎样？",
+      "options": [
+        "自动执行",
+        "仍要经过策略判断"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "说明文件没有授权接口。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "未授权的子目录文件在磁盘上存在，根文件获准且有有效值。来源是什么？",
+      "options": [
+        "根文件",
+        "子目录文件"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "允许清单决定哪些文件可以读。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "连续问三次同一个问题，检查什么能发现误去重？",
+      "options": [
+        "按顺序比较全部用户正文和出现次数",
+        "只查关键词有没有出现"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "用户重复提问仍应在请求中逐项保留。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "project-rule"
+      ],
+      "prompt": "只输出数量，怎样检查完整标识是否交付？",
+      "options": [
+        "将实际列表同独立写出的预期编号列表比较",
+        "仅比较任务数量"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "数量相同的两批任务可以包含不同编号。"
+    }
+  ]
+}

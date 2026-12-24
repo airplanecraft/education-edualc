@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "pilot_r2beg",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "01-first": "代理盲读及离线临时副本实跑，非真人。未联网。p4–19。已有 Python，未重装。首次成功 p10 Called A10。未遇必须猜的命令，最受用是交换位置排除首行假设。优先澄清两入口关系。"
+  },
+  "figures": [
+    "图1.1 缩图 p8 许可后 LOCAL 才读盘",
+    "图1.2 缩图 p13 上方验票，下方查源码",
+    "图1.3 缩图 p16 第二位分胜负",
+    "图1.4 缩图 p17 换票后两条命令可辨"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p7–8 能区分提问已带条件和实际见过代码。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–12 从查版本到 -m 逐步执行，凭目录核对工作副本。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p10–13 实跑两入口，调查返回 min(tickets)，换票看 Tickets 生效。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p13 箭头易误解成自动串行，建议改并列，复验只改票能否选上框。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p13 交换票能让首行和文字两种预测分离。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p19 新选 A6/A9 正确、A9/A23 错误，盲答五题全对。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p17 独看卡可依次找文件、验票、取源码。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p8、18 能从 when 指认下章待查的提问条件。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p13 “程序总叫文件里的第一张”让我想立刻交换。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p19 自选 A8/A30，3 在 8 前，实叫 A30。"
+    }
+  }
+}

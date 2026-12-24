@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "09-tests": "p156–175 中级代理阅读。实测沿用上轮，终版复核页面和题解。p158 先推期望再读 p169 验收条件。推演用同标题一开一闭，旧报告替换后 run ID 失配；零发现恢复测试、跳过补跑、超时查等待。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是同源码旧运行仍可能错。优先改进 p174 9.4 需识别零退出码与无成功记录的冲突，结合 p169 我能判定缺失必测 ID，p175 还要求重排记录验证。"
+  },
+  "figures": [
+    "图9.1–3，页 158, 162, 173，缩小后标签和方向可辨。p173 跳过与零发现的下一步不同"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p156–175 通过须匹配本次版本和必测集合"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p158 先推期望再读 p169 验收条件"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p156–175 推演用同标题一开一闭，旧报告替换后 run ID 失配；零发现恢复测试、跳过补跑、超时查等待。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图9.1–3，页 158, 162, 173，缩小后标签和方向可辨。p173 跳过与零发现的下一步不同"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p156–175 同源码旧运行仍可能错"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p174 9.4 需识别零退出码与无成功记录的冲突，结合 p169 我能判定缺失必测 ID，p175 还要求重排记录验证。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p173 依据末图可重新判断，通过须匹配本次版本和必测集合"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p156–175 p172 从独立检查转到交付要求。p5 允许跳入但章首 Read first 指向前章，容易退回；标出可直接做的离线小节，再从新目录复验。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p156–175 值得继续追查，同源码旧运行仍可能错"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p156–175 推演用同标题一开一闭，旧报告替换后 run ID 失配；零发现恢复测试、跳过补跑、超时查等待。"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "05-cli": "p81–101 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p84、93 实测第二次请求停下时 reads=1 history=0。invalid 两回执，仅 read-1-1 读成功。p83 图 5.1 已标 read-1-1，能直接核对 p84 第三事件。"
+  },
+  "figures": [
+    "图 5.1–5.4，p83,87,91,99 缩略可辨主干。p91 第二次请求尚未执行"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p81–101 我能解释停止丢弃草稿但保留已读计数。首步前停只有取消事件。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p83 至 p99 先看图再核对动作。p84、93 实测第二次请求停下时 reads=1 history=0。invalid 两回执，仅 read-1-1 读成功。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p84、93 实测第二次请求停下时 reads=1 history=0。invalid 两回执，仅 read-1-1 读成功。p83 图 5.1 已标 read-1-1，能直接核对 p84 第三事件。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 5.1–5.4，p83,87,91,99 缩略可辨主干。p91 第二次请求尚未执行p83 图 5.1 已标 read-1-1，能直接核对 p84 第三事件。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p81–101 能用反例判断，首步前停只有取消事件。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p100–101 独答六题见 blind.md。p84、93 实测第二次请求停下时 reads=1 history=0。invalid 两回执，仅 read-1-1 读成功。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p99 回顾能复述“停止丢弃草稿但保留已读计数”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p81 起点到 p101 的练习，p84、93 实测第二次请求停下时 reads=1 history=0。invalid 两回执，仅 read-1-1 读成功。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p91 第二次请求尚未执行。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "首步前停只有取消事件。p84、93 实测第二次请求停下时 reads=1 history=0。invalid 两回执，仅 read-1-1 读成功。"
+    }
+  }
+}

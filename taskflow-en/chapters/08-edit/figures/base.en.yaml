@@ -1,0 +1,12 @@
+{
+  "title": "Does the file still match?",
+  "b0": "Preview remembers A",
+  "c0": "Propose A to B",
+  "a0": "Read disk at approval",
+  "a1": "Same text",
+  "b1": "Found A",
+  "c1": "Write B",
+  "a2": "File changed",
+  "b2": "Found C",
+  "c2": "Stop and keep C"
+}

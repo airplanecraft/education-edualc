@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "p60–77 中级代理逐页浏览，实跑start check-start。60实跑4.1及end 4.2见A3和短标签。最有用的是66算58恰够，57少一字节。变式推演，换主题大写仍只取当前项目。优先改善 p60两个目录易走错，给4.2命令加end标志，空白start重试。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p62/65/68/71/73 图4.1起依次缩读可辨 A3原文、标签限制、路径版本、排除API、旧卡跳过"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p63字节不能结算"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p60跳读可走完成版"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p60实跑4.1及end 4.2见A3和短标签。未补compact时误跑4.2，按60页切end复验"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p62/65/68/71/73 图4.1起依次缩读可辨 A3原文、标签限制、路径版本、排除API、旧卡跳过"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p66算58恰够，57少一字节"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p77要求另选A2并限90"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p74能按问题选context或trace"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p75保存四函数后转检查步骤"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p73同文换行也改版本"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p60–77 换题判断，换主题大写仍只取当前项目"
+    }
+  }
+}

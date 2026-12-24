@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "06-hooks": "第6章 p94–110 中级代理，实跑范围为 end 实见wrong root rejected、timeout及expired，能区分未写与已写未验。其余以阅读推演。最有帮助的是只加注释足以使原始字节摘要过期。独立变式推演为末尾追加换行，先看repr差异，再按原约定重测。先改处与复验建议为给reload标解释器窗口，图6.2两出口并排，再复验不批准和超时的区别。"
+  },
+  "figures": [
+    "第6章 p94–110 PDF 缩览。图6.1 p95二次核对；图6.2 p104两种等候结果；图6.3 p105一项不同过期，后两图分支和顺序同形。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第6章 p94–110 测试结果与报告是否仍适用互相独立。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "第6章 p94–110 从交互解释器跳到reload再修改版本，有一次需回看哪个进程持有旧模块。扣分处及复验建议见本章记录。给reload标解释器窗口，图6.2两出口并排，再复验不批准和超时的区别。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "第6章 p94–110 end 实见wrong root rejected、timeout及expired，能区分未写与已写未验。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第6章 p94–110 95二次核对、104两种等候结果、105一项不同过期，后两图分支和顺序同形。扣分处及复验建议见本章记录。给reload标解释器窗口，图6.2两出口并排，再复验不批准和超时的区别。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第6章 p94–110 只加注释足以使原始字节摘要过期。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第6章 p94–110 改期望与改卡分别重试，须留下两次证据。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第6章 p94–110 交接明确要说明修了哪项。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第6章 p94–110 本地规则变外部规则后仍要追来源。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "第6章 p94–110 “把纸条实验搬到自己的终端”前几轮动作稍密。扣分处及复验建议见本章记录。给reload标解释器窗口，图6.2两出口并排，再复验不批准和超时的区别。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第6章 p94–110 末尾追加换行，先看repr差异，再按原约定重测。"
+    }
+  }
+}

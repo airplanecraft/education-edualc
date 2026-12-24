@@ -1,0 +1,59 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "04-memory": "p60–77。先看五条消息，再量换行。实跑 session 实测58保留三行，重载后57提示Pause。独立判断 源文件末尾换行也须重新确认。 MINOR “先把两份目录的位置记下来”切换费时。建议列出顺读起点，复测在start直接读五行。"
+  },
+  "figures": [
+    "图4.1 p62 A1留编号A3保错误",
+    "图4.2 p65短标签只在下格",
+    "图4.3 p68保存路径版本",
+    "图4.4 p71排除API",
+    "图4.5 p73改版须重读"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p60–77 上下文是本次请求正文，压缩按预算选要点，项目记忆保存确认过且能回源的约定。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p60–77 先看五条消息，再量换行。 需回查步骤。把两个起点分成并排入口，直接从start再测。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p60–77 session 实测58保留三行，重载后57提示Pause。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p60–77 缩页可辨。图4.1 p62 A1留编号A3保错误。图4.2 p65短标签只在下格。图4.3 p68保存路径版本。图4.4 p71排除API。图4.5 p73改版须重读"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p60–77 去掉换行会误放行57。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p60–77 独做要追溯A2、排除A3且小于90。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p60–77 三条命令能各查请求、错误和偏好。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p60–77 约定与操作卡的区别引到技能。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p60–77 “先把两份目录的位置记下来”切换费时。建议列出顺读起点，复测在start直接读五行。 需回查步骤。把两个起点分成并排入口，直接从start再测。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p60–77 源文件末尾换行也须重新确认。"
+    }
+  }
+}

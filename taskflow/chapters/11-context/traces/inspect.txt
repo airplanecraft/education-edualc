@@ -1,0 +1,5 @@
+No failure evidence.
+FAIL case-17
+1 omitted=['log'] [{"role": "system", "content": [{"type": "text", "text": "Report evidence."}]}, {"role": "user", "content": [{"type": "text", "text": "Use case IDs."}]}, {"role": "user", "content": [{"type": "text", "text": "Review convention"}]}]
+2 omitted=['convention'] [{"role": "system", "content": [{"type": "text", "text": "Report evidence."}]}, {"role": "user", "content": [{"type": "text", "text": "PASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nPASS case-01\nFAIL case-17"}]}, {"role": "user", "content": [{"type": "text", "text": "Review failure"}]}]
+removed=['convention'] added=['log']

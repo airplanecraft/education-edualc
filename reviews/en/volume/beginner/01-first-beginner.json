@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "01-first": "p7–22 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p15 修改 T2 后两张都 done，预期空、实测 T1 T2。export 的 T3 改 done 仍命中，已恢复。p22 要新建两卡，现有三卡怎样处理需回看 p15。注明另存整表再替换，复跑后核对还原。"
+  },
+  "figures": [
+    "图 1.1–1.4，p9,14,17,20 缩略可辨主干。p17 T3 标题不符，T1 状态排除"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p7–22 我能解释登录任务不按状态过滤。换成 export 后只改状态可区分偶然正确和真的过滤。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9 至 p20 先看图再核对动作。p15 修改 T2 后两张都 done，预期空、实测 T1 T2。export 的 T3 改 done 仍命中，已恢复。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p15 修改 T2 后两张都 done，预期空、实测 T1 T2。export 的 T3 改 done 仍命中，已恢复。p22 要新建两卡，现有三卡怎样处理需回看 p15。注明另存整表再替换，复跑后核对还原。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 1.1–1.4，p9,14,17,20 缩略可辨主干。p17 T3 标题不符，T1 状态排除"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p7–22 能用反例判断，换成 export 后只改状态可区分偶然正确和真的过滤。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p21–22 独答六题见 blind.md。p15 修改 T2 后两张都 done，预期空、实测 T1 T2。export 的 T3 改 done 仍命中，已恢复。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p20 回顾能复述“登录任务不按状态过滤”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p7 起点到 p22 的练习，p15 修改 T2 后两张都 done，预期空、实测 T1 T2。export 的 T3 改 done 仍命中，已恢复。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p17 T3 标题不符，T1 状态排除。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "换成 export 后只改状态可区分偶然正确和真的过滤。p15 修改 T2 后两张都 done，预期空、实测 T1 T2。export 的 T3 改 done 仍命中，已恢复。"
+    }
+  }
+}

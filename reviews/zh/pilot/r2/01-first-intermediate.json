@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_r2int",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "01-first": "p3–19。实改 start 两张票后恢复，A42 换行仍胜 A8。最有帮助的是只换行序排除首行假说。优先改图1.2，避免误判命令依赖。代理独立试读，非真人。盲答见 intermediate.md，核对 p74–75 全对。OFFLINE=1，逐章 start 验入口、end 验测试与变体，未逐行重抄全章、未联网或试装。"
+  },
+  "figures": [
+    "p8 图1.1 去程请求，回程送原文，许可与停止标签近",
+    "p13 图1.2 两命令可辨，箭头像先后依赖",
+    "p16 图1.3 遮末位不影响比较",
+    "p17 图1.4 先换票再复现与调查"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p7–9 能圈出 when 是题干所给条件，不能证明读过文件"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p9–12 从版本、目录到两个入口，能分辨解释器与目录错误"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p10–14 亲跑 demo、调查和换票，核对 Tickets、Called、min 三者"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "p13 缩到约438像素宽命令仍清楚，两入口间向下箭头易读成必须连跑。改并列，复验只改票时能否单选入口"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p13–15 交换行后 A42 仍胜，排除了按第一行叫号"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p19 两题重复找反例，第二题可复用第一题。要求额外排除首行假说，再验交换预测"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p17 单看图1.4 能找到换票文件及两条命令"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p14–18 能区分已读源码和未来修复，去第2章无需迁移票号"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p13 若只叫首行怎么办，促使我实际颠倒文件"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p16 改为先到先叫时还需到达记录，A4/A8 同序不能验证规则"
+    }
+  }
+}

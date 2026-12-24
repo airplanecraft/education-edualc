@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_r2int",
+  "sha256": "d0ad82995e1b197eedca99cb770c096a5f861f1bf8ef1525bc845e4223d1c88f",
+  "chapters": {
+    "02-chat": "p20–35。按 p5 跳读路线独立检查消息，inspect 新票并跑两类失配与原录制。最有用的是首答替换测试。优先澄清 p32 两份副本的实验变量。代理独立试读，非真人。盲答见 intermediate.md，核对 p74–75 全对。OFFLINE=1，逐章 start 验入口、end 验测试与变体，未逐行重抄全章、未联网或试装。"
+  },
+  "figures": [
+    "p23 图2.1 role 与正文分开",
+    "p25 图2.2 实线发送，虚线返回",
+    "p30 图2.3 虚框是追加的两条",
+    "p33 图2.4 可选 test 检查交接"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p23–24 能辨署名与授权，指出删首问后人工答复没有票号"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p25–27 跳到清单2.3 会跳过紧邻的 make_payload 操作说明，需回看。将跳转定位到实现段，复验无密钥路线"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p28–31 原题回放输入28和177，换问在对应步失配，能从第一处差异恢复"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p23/25/30/33 缩页仍能追到网关回程箭头、两条新增消息及 test 行"
+    },
+    "examples": {
+      "points": 9,
+      "evidence": "p32 两次均在同目录 inspect，未实际切换输入源，重复运行不足以检验文件名变化的作用。明确仅审核消息内容，复验能否指出结论依据"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p35 自选 A42/A8，分别替换两问准确预测中断位置"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 只看卡能选 inspect 检查拼装，test 检验交接"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "p5、20 跳读承诺和先读第1章提示冲突，虽能凭目录命令继续，建议标明已备Python可跳，复验直接进第二章"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p31 能否用猜对证明历史传递，驱动我检查正文"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p24/35 换中文追问仍能查四角色，不能用旧录制验证新答案"
+    }
+  }
+}

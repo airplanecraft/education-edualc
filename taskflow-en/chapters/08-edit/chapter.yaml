@@ -1,0 +1,16 @@
+{
+  "title": {
+    "zh": "让助手改代码，也能撤销改动",
+    "en": "Review, apply and undo an edit"
+  },
+  "code": "ch08",
+  "requires": [
+    "07-policy"
+  ],
+  "introduces": [
+    "diff",
+    "patch",
+    "base",
+    "undo"
+  ]
+}

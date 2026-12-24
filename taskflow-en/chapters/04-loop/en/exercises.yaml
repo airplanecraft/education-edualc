@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Rewrite run and dispatch in a blank module. Have the stand-in request the same file every turn. With a two-turn limit, try A followed by A, then A followed by B.",
+      "done": "The first run stops at no-progress and the second at budget. Each reads twice.",
+      "solution": "solutions/ch04_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Change the call ID on the receipt supplied to the script. Check whether the script requests another read.",
+      "done": "The script reports a missing matching receipt and stops immediately.",
+      "solution": "solutions/ch04_ex2.py"
+    }
+  ]
+}

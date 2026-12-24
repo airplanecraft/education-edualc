@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "12-adapters": "p212–233 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p225 实测两个协议各读 1，四项测试通过。推演反序按 ID 归位本身读 0；other 和 deepseek 用不同假值分别捕获。p233 配对和演示的读数易混，给两个计数分别命名，分开跑后复述。"
+  },
+  "figures": [
+    "图 12.1–12.4，p214,217,223,231 缩略可辨主干。p217 两列的结果角色不同"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p212–233 我能解释统一循环转换不同协议。相同假值会掩盖错用凭据。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p214 至 p231 先看图再核对动作。p225 实测两个协议各读 1，四项测试通过。推演反序按 ID 归位本身读 0；other 和 deepseek 用不同假值分别捕获。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p225 实测两个协议各读 1，四项测试通过。推演反序按 ID 归位本身读 0；other 和 deepseek 用不同假值分别捕获。p233 配对和演示的读数易混，给两个计数分别命名，分开跑后复述。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 12.1–12.4，p214,217,223,231 缩略可辨主干。p217 两列的结果角色不同"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p212–233 能用反例判断，相同假值会掩盖错用凭据。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p232–233 独答六题见 blind.md。p225 实测两个协议各读 1，四项测试通过。推演反序按 ID 归位本身读 0；other 和 deepseek 用不同假值分别捕获。p233 配对和演示的读数易混，给两个计数分别命名，分开跑后复述。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p231 回顾能复述“统一循环转换不同协议”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p212 起点到 p233 的练习，p225 实测两个协议各读 1，四项测试通过。推演反序按 ID 归位本身读 0；other 和 deepseek 用不同假值分别捕获。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p217 两列的结果角色不同。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "相同假值会掩盖错用凭据。p225 实测两个协议各读 1，四项测试通过。推演反序按 ID 归位本身读 0；other 和 deepseek 用不同假值分别捕获。"
+    }
+  }
+}

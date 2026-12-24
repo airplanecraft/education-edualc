@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Give archive a format that prints one identifier per line. Send the same question to reports and archive.",
+      "done": "The user messages match. Each source names its own directory. The first answer gives a count and the second prints separate lines.",
+      "solution": "solutions/ch10_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "The reports directory requests a count. Delivery requires both full identifiers in their original order. Decide whether to deliver, then check against fixed expectations.",
+      "done": "Show that the count format took effect and that the identifier check still fails.",
+      "solution": "solutions/ch10_ex2.py"
+    }
+  ]
+}

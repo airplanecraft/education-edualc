@@ -1,0 +1,8 @@
+[
+  {
+    "id": "git-worktree",
+    "en": "Git worktree",
+    "zh": "Git 工作树",
+    "introducedIn": "09-worktrees"
+  }
+]

@@ -1,0 +1,298 @@
+SOURCE <temp>/edualc-qualification-_thwgql3
+ch01 PASS check-start, unfinished, test, save, import, altered module rejected
+ch02 PASS check-start, unfinished, test, save, import, altered module rejected
+ch03 PASS check-start, unfinished, test, save, import, altered module rejected
+ch04 PASS check-start, unfinished, test, save, import, altered module rejected
+ch05 PASS check-start, unfinished, test, save, import, altered module rejected
+ch06 PASS check-start, unfinished, test, save, import, altered module rejected
+ch07 PASS check-start, unfinished, test, save, import, altered module rejected
+ch08 PASS check-start, unfinished, test, save, import, altered module rejected
+ch09 PASS check-start, unfinished, test, save, import, altered module rejected
+ch10 PASS check-start, unfinished, test, save, import, altered module rejected
+ch11 PASS check-start, unfinished, test, save, import, altered module rejected
+ch12 PASS check-start, unfinished, test, save, import, altered module rejected
+start ('assemble', '--mine')
+ch01 my-build/ch01/2 {'entry.py': 'fa0e81b0161e025816362616899290bee3a4466f214a3a9693a7505c050b06f1'}
+ch02 my-build/ch02/2 {'project.py': 'b682f3e70502e71ba73e210cd7f04a60aa052c77313a86d97bb8cdcab3f66ec7'}
+ch03 my-build/ch03/2 {'session.py': '37ccd24756e046397a6f7da5e165bf02fe1cd52065b8cfbcfeefeaa1394d1f33'}
+ch04 my-build/ch04/2 {'memory.py': 'ffd881e31399fabe69522205b436f03f6360c2941592d7487150b1be9917e418'}
+ch05 my-build/ch05/2 {'skills.py': 'b925cee3ec1ed3f26b80dc59947d68cb96b8723cf5a36adeb27ac2a9ca5cdd4d'}
+ch06 my-build/ch06/2 {'hooks.py': '242ac15608c0402b6ffd96990b8fe00327f2b685b2652bae198bc18698f8417b'}
+ch07 my-build/ch07/2 {'client.py': 'bdbf06b9213a88ddb7496d3d226a974dc4e55073d78ca57ba9869b5e3da90182'}
+ch08 my-build/ch08/2 {'edualc/plugin.py': '3f86d0c99dd6173b9cf4649c010acf6065ce3e1ddfd3e522a031ce15b82c58c6'}
+ch09 my-build/ch09/2 {'trees.py': '5438320c47a0a1f402edc5a8648c9fe202ae7b62cbbe0e2e32ceaf2ac3c562d8'}
+ch10 my-build/ch10/2 {'sidebar.py': '34aa1f160609ba5a53f3bad51d5f055c2a9f194963a90dd5a9a37d6c1d5e9595'}
+ch11 my-build/ch11/2 {'workers.py': 'e6bd6fce04746248de4fc6fbb6c560550a13a37ea770ba5cb698130b763914d9'}
+ch12 my-build/ch12/2 {'evaluate.py': '9660b6b0bfb27b73a3ea1155d3c5ecdcfc620399773ee3e552252a7adcf74607'}
+<temp>/edualc-qualification-_thwgql3/my-build/mine-clb1w42r
+start ('build', '--mine')
+edualc-2.0.0-py3-none-any.whl
+<temp>/edualc-qualification-_thwgql3/my-build/mine-clb1w42r/edualc-2.0.0-py3-none-any.whl 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+start ('install-check', '--mine')
+Processing <temp>/edualc-qualification-_thwgql3/my-build/mine-clb1w42r/edualc-2.0.0-py3-none-any.whl
+Installing collected packages: edualc
+Successfully installed edualc-2.0.0
+Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+Build: mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+start ('acceptance', '--mine')
+Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+Web team:ready Check prerequisites. request a new test
+
+Live local service: ('Review the page sketch',)
+
+cli <temp>/taskflow-s9ymvaca/cli
+board <temp>/taskflow-s9ymvaca/board
+main <temp>/taskflow-s9ymvaca/main 84e121bc4c624af52d5a86c481c246a8256a26be
+serial review only     return [], []
+serial 351 69 wall_ms 24332 overlap_ms 0
+parallel review only     return [], []
+parallel 351 69 wall_ms 3477 overlap_ms 2054
+serial 362 71 wall_ms 4439 overlap_ms 0
+parallel 362 71 wall_ms 5376 overlap_ms 1684
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+board write W1
+cli write W2
+
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+--- 
++++ 
+@@ -1,7 +1,6 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
+-
++TITLE = "Board"
+ 
+ def view(project):
+-    return [], []
++    return [], [] write W1
+board rejected W1
+
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+board write W3
+--- 
++++ 
+@@ -1,7 +1,6 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
+-
++TITLE = "Board"
+ 
+ def view(project):
+-    return [], []
++    return ready(project), waiting(project) write W3
+
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+Rejected Stale approval or wrong phase
+
+Rejected W1 unchanged; resubmitted W3 old request blocked
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+--- 
++++ 
+@@ -1,7 +1,6 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
+-
++TITLE = "Ready"
+ 
+ def view(project):
+-    return []
++    return ready(project)
+ write W2
+cli test W4
+
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+cli test W5
+board write W6
+
+PASS content cli
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+ test W5
+
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+--- 
++++ 
+@@ -1,7 +1,6 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
+-
++TITLE = "Board"
+ 
+ def view(project):
+-    return [], []
++    return ready(project), waiting(project) write W6
+board test W7
+
+PASS content board
+Current worktrees: ['<temp>/taskflow-s9ymvaca/board', '<temp>/taskflow-s9ymvaca/cli', '<temp>/taskflow-s9ymvaca/main']
+ test W7
+
+Board review: {"rejected": "W1", "resubmitted": "W3", "approved_write": "W6", "approved_test": "W7", "unchanged_on_refusal": true, "stale_blocked": true, "before": "7a9034d06e3121f863d1a004d7376acaa1c6cf24e6a01fd8b5dd466e5abbf1a7", "after": "ee32d8365d99d19b1720facdfffa53e761728dd56b2727c02d58d1ec4dbc0457", "recording": "b325c78eec38e4e459e825bb52c22c43d95d793904f67269a049080426c63610", "first_recording": "b8381cbb54cf7bf1f0f9e19edcce7b2708c759389d49ef5fc5c63bda651386ed"}
+{'name': 'read_line', 'arguments': '{"key": "line"}'}
+{"source": "history", "request_id": "call_00_7V0cF8fXQhc1nyzK0nXh4029", "approved": false}
+
+Caught routing error and verified correction: {'API': ['board-ready', 'board-waiting'], 'Docs': ['board-ready', 'board-waiting']}
+Accepted mine <temp>/edualc-qualification-_thwgql3/my-build/accepted/mine-clb1w42r
+start ('select-build', '--mine')
+Handoff mine <temp>/handoff-um4761zb
+start ('init-repo', '--integrated')
+cli <temp>/taskflow-pe3zfpkr/cli
+board <temp>/taskflow-pe3zfpkr/board
+main <temp>/taskflow-pe3zfpkr/main 9da6242f11dd92fc7e2e16979fbfce12c90020f2
+start ('export',)
+Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+PASS Web ['T5'] ['T8 waits for T5'] <temp>/taskflow-f71boqg3/board.html
+PASS API ['T8', 'T9'] [] <temp>/taskflow-cdnao_cu/board.html
+PASS Docs [] [] <temp>/taskflow-xq08lyzn/board.html
+mine <temp>/handoff-um4761zb
+edualc-qualification-_thwgql3-recipient ('verify-release',)
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+edualc-qualification-_thwgql3-recipient ('install',)
+Processing <temp>/edualc-qualification-_thwgql3-recipient/release/edualc-2.0.0-py3-none-any.whl
+Installing collected packages: edualc
+Successfully installed edualc-2.0.0
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+Python: <temp>/edualc-installed-4q3pwo3w/bin/python 
+Package: <temp>/edualc-installed-4q3pwo3w/lib/python3.12/site-packages/edualc
+Build: mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+edualc-qualification-_thwgql3-recipient ('handoff-check', '--target', 'delivered')
+Web team:ready Check prerequisites. request a new test
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+Python: <temp>/edualc-installed-4q3pwo3w/bin/python 
+Package: <temp>/edualc-installed-4q3pwo3w/lib/python3.12/site-packages/edualc
+PASS Web ['T5'] ['T8 waits for T5'] <temp>/taskflow-an0jpgg8/board.html
+PASS API ['T8', 'T9'] [] <temp>/taskflow-87aazjcs/board.html
+PASS Docs [] [] <temp>/taskflow-ln292wot/board.html
+edualc-qualification-_thwgql3-recipient ('handoff-check', '--target', 'delivered', '--profile', 'alternate')
+Web team:ready Check prerequisites. request a new test
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+Python: <temp>/edualc-installed-4q3pwo3w/bin/python 
+Package: <temp>/edualc-installed-4q3pwo3w/lib/python3.12/site-packages/edualc
+PASS API ['T8'] [] <temp>/taskflow-0viej26c/board.html
+PASS Docs [] [] <temp>/taskflow-q8fzlzko/board.html
+PASS Web ['T8'] [] <temp>/taskflow-89_rls2e/board.html
+PASS independent delivery <temp>/edualc-qualification-_thwgql3-recipient
+start ('check-start',)
+Directory: <temp>/edualc-qualification-_thwgql3/ch14/start
+Interpreter: <checkout>/books/mcp/lab/.venv/bin/python
+start ('probe', 'stale-binding')
+Wrong project registry; no proposal issued
+start ('select-build', '--mine')
+Handoff mine <temp>/handoff-_0rb8xa3
+start ('init-repo', '--pair')
+cli <temp>/taskflow-v3tgo7lf/cli
+board <temp>/taskflow-v3tgo7lf/board
+main <temp>/taskflow-v3tgo7lf/main 5fd5e67efedac5480ffa04f8aa164c35dc4bd336
+Current worktrees: ['<temp>/taskflow-v3tgo7lf/board', '<temp>/taskflow-v3tgo7lf/cli', '<temp>/taskflow-v3tgo7lf/main']
+workers> workers> workers> cli write W1
+board write W2
+workers> Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-v3tgo7lf/board', '<temp>/taskflow-v3tgo7lf/cli', '<temp>/taskflow-v3tgo7lf/main']
+workers> workers> --- 
++++ 
+@@ -1,7 +1,4 @@
+ from core import ready, waiting
+-
+-TITLE = "Draft"
+-
+-
++TITLE = "List"
+ def view(project):
+-    return [], []
++    return (ready(project), waiting(project))
+ write W2
+workers> board test W3
+workers> Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+cli write W1
+board test W3
+PASS ch14_ex1
+Current worktrees: ['<temp>/taskflow-v3tgo7lf/board', '<temp>/taskflow-v3tgo7lf/cli', '<temp>/taskflow-v3tgo7lf/main']
+workers> cli write W4
+board test W5
+workers> workers> Rejected Stale approval or wrong phase
+workers> Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-v3tgo7lf/board', '<temp>/taskflow-v3tgo7lf/cli', '<temp>/taskflow-v3tgo7lf/main']
+workers> workers>  test W5
+workers> PASS content board
+workers> Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-v3tgo7lf/board', '<temp>/taskflow-v3tgo7lf/cli', '<temp>/taskflow-v3tgo7lf/main']
+workers> workers> --- 
++++ 
+@@ -1,7 +1,4 @@
+ from core import ready, waiting
+-
+-TITLE = "Draft"
+-
+-
++TITLE = "List"
+ def view(project):
+-    return []
++    return list(ready(project))
+ write W4
+workers> cli test W6
+workers> Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-v3tgo7lf/board', '<temp>/taskflow-v3tgo7lf/cli', '<temp>/taskflow-v3tgo7lf/main']
+workers> workers>  test W6
+workers> PASS content cli
+workers> Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+[board 8b7407f] Complete board
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+Updating 5fd5e67..8b7407f
+Fast-forward
+ board_view.py | 7 ++-----
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+[cli 136c5ee] Complete cli
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+Merge made by the 'ort' strategy.
+ cli_view.py | 7 ++-----
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+[main 83f7182] Route requested team
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+PASS wrong routing refused Mismatch: Ops ['O3', 'O1'] [['M1'], ['M2 waits for M1']], expected ['O3', 'O1'] []
+
+start ('export',)
+Python: <temp>/edualc-installed-kuc1v3s8/bin/python 
+Package: <temp>/edualc-installed-kuc1v3s8/lib/python3.12/site-packages/edualc
+PASS Mobile ['M1'] ['M2 waits for M1'] <temp>/taskflow-axqu7chz/board.html
+PASS Ops ['O3', 'O1'] [] <temp>/taskflow-czm1_hmw/board.html
+PASS Archive [] [] <temp>/taskflow-51655q45/board.html
+mine <temp>/handoff-_0rb8xa3
+edualc-qualification-_thwgql3-recipient-graduate ('verify-release',)
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+edualc-qualification-_thwgql3-recipient-graduate ('install',)
+Processing <temp>/edualc-qualification-_thwgql3-recipient-graduate/release/edualc-2.0.0-py3-none-any.whl
+Installing collected packages: edualc
+Successfully installed edualc-2.0.0
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+Python: <temp>/edualc-installed-qeo22zs7/bin/python 
+Package: <temp>/edualc-installed-qeo22zs7/lib/python3.12/site-packages/edualc
+Build: mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+edualc-qualification-_thwgql3-recipient-graduate ('handoff-check', '--target', 'delivered')
+Web team:ready Check prerequisites. request a new test
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+Python: <temp>/edualc-installed-qeo22zs7/bin/python 
+Package: <temp>/edualc-installed-qeo22zs7/lib/python3.12/site-packages/edualc
+PASS Mobile ['M1'] ['M2 waits for M1'] <temp>/taskflow-uai68jxb/board.html
+PASS Ops ['O3', 'O1'] [] <temp>/taskflow-isdz5zrm/board.html
+PASS Archive [] [] <temp>/taskflow-fe6u5f9t/board.html
+edualc-qualification-_thwgql3-recipient-graduate ('handoff-check', '--target', 'delivered', '--profile', 'blind')
+Web team:ready Check prerequisites. request a new test
+mine mine-clb1w42r 86110cc135271bb1d0becd8f60f2fafb6b4731175ec83348e047aa93ef934230
+Python: <temp>/edualc-installed-qeo22zs7/bin/python 
+Package: <temp>/edualc-installed-qeo22zs7/lib/python3.12/site-packages/edualc
+PASS Archive [] [] <temp>/taskflow-_f6kh2ip/board.html
+PASS Mobile ['M2'] ['M3 waits for M2'] <temp>/taskflow-dy2uls13/board.html
+PASS Ops ['O2', 'O1'] ['O3 waits for O2'] <temp>/taskflow-m_uanvwu/board.html
+PASS graduation, blind sample and tampered-file rejection

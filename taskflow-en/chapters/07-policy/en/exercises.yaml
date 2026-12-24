@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Propose an update to search.py. Pass an empty list\u2019s append method as the writer and omit the reviewer. Return the decision and list.",
+      "done": "The decision is ask and the list is empty.",
+      "solution": "solutions/ch07_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Approve one specific proposal. Change only the old text, new text, operation, or target in four separate trials.",
+      "done": "The reviewer declines all four changed proposals.",
+      "solution": "solutions/ch07_ex2.py"
+    }
+  ]
+}

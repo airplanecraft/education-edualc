@@ -1,0 +1,18 @@
+/report | report.py
+Create report.py printing T2 | --- before/report.py
++++ after/report.py
+@@ -0,0 +1 @@
++print("T2")
+
+/approve | Applied
+Create report.py printing T2 | Stopped: Operation denied or file already exists
+/update | Stopped: Operation denied or file already exists
+/permissions update | Update proposals enabled for report.py.
+/update | --- before/report.py
++++ after/report.py
+@@ -1 +1 @@
+-print("T2")
++print("T3")
+
+/approve | Applied
+print("T3")

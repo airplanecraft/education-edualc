@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "taskflowenglish_beginner",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "10-rules": "p176–193 代理按序查读和抽跑，略过选读、参考实现，未全量重写。p190 三个规则测试通过。推演 archive 用 lines 输出 TASK-104 和 TASK-217，reports 给 2，不能交付完整列表。p185–188 先展示同题实现效果，p193 独做难辨是否记住。改用新目录与新 ID 再验。"
+  },
+  "figures": [
+    "图 10.1–10.3，p178,183,191 缩略可辨主干。p183 子目录 count 覆盖 ids"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p176–193 我能解释有效的最近规则只改变格式。子目录无效时回到根规则。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p178 至 p191 先看图再核对动作。p190 三个规则测试通过。推演 archive 用 lines 输出 TASK-104 和 TASK-217，reports 给 2，不能交付完整列表。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p190 三个规则测试通过。推演 archive 用 lines 输出 TASK-104 和 TASK-217，reports 给 2，不能交付完整列表。p185–188 先展示同题实现效果，p193 独做难辨是否记住。改用新目录与新 ID 再验。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图 10.1–10.3，p178,183,191 缩略可辨主干。p183 子目录 count 覆盖 ids"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p176–193 能用反例判断，子目录无效时回到根规则。"
+    },
+    "exercises": {
+      "points": 8,
+      "evidence": "p192–193 独答六题见 blind.md。p190 三个规则测试通过。推演 archive 用 lines 输出 TASK-104 和 TASK-217，reports 给 2，不能交付完整列表。p185–188 先展示同题实现效果，p193 独做难辨是否记住。改用新目录与新 ID 再验。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p191 回顾能复述“有效的最近规则只改变格式”。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p176 起点到 p193 的练习，p190 三个规则测试通过。推演 archive 用 lines 输出 TASK-104 和 TASK-217，reports 给 2，不能交付完整列表。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "愿意跟下去的原因来自 p183 子目录 count 覆盖 ids。"
+    },
+    "transfer": {
+      "points": 4,
+      "evidence": "子目录无效时回到根规则。p190 三个规则测试通过。推演 archive 用 lines 输出 TASK-104 和 TASK-217，reports 给 2，不能交付完整列表。p185–188 先展示同题实现效果，p193 独做难辨是否记住。改用新目录与新 ID 再验。"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Read the second request in order: system, user, assistant, user. The task IDs belong to the first user message. Replay compares the entire request.

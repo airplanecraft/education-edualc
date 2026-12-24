@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "Both branches contain committed changes. Where should you test the user command?",
+      "options": [
+        "The merged main directory",
+        "Either individual branch directory",
+        "The list of branch names"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The command in main uses both merged views. Each branch holds only its own change, and inspecting names never runs the command."
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "The heading says API but the board shows Web tickets. What should you inspect first?",
+      "options": [
+        "The CSS border",
+        "The project argument passed to the board view",
+        "The terminal font"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The heading and row lookup take their project values separately. Borders and fonts cannot change which tickets the lookup returns."
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "Which comparison catches a reversal in the ready tickets?",
+      "options": [
+        "Convert both sequences to sets",
+        "Count the rows",
+        "Compare the ordered lists item by item"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Reversing two distinct tickets preserves membership and count. An ordered comparison catches the change at the first differing position."
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "What did the history command replay?",
+      "options": [
+        "The TaskFlow delegation in this chapter",
+        "An earlier request to read source code",
+        "A new paid request"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The saved request selected read_line. Its matched result contains source for search, and the player makes zero new calls."
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "What does the parallel time printed by lab.py compare include?",
+      "options": [
+        "Both local branch content tests",
+        "Time waiting for a model",
+        "Time waiting for a reviewer"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The driver waits for both test processes to exit. This command never submits a model request or asks a reviewer to approve work."
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "independent-oracle"
+      ],
+      "prompt": "A run record has no cost figure. What should you enter?",
+      "options": [
+        "Zero dollars",
+        "The reserved budget",
+        "Awaiting verification"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "A reservation gives the amount set aside. Missing usage gives no evidence for a charge of zero or for charging the full reservation."
+    }
+  ]
+}

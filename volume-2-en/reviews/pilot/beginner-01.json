@@ -1,0 +1,57 @@
+{
+  "stage": "chapter",
+  "role": "beginner",
+  "reviewer": "en2beginner",
+  "sha256": "d74a0f98954ab1fe21a680c820d8082f03203449e7dfccc352e6b02c663647c2",
+  "chapters": {
+    "01-first": "pp.1–26、42 盲读，先圈 Web T5，再预测 Web T8。首次成功为 p.13 路径和列表。纸推四卡得 B、D，独立任务具体 ID 与旧提案响应须配套文件实测。最有用是写后未测的停顿，优先补 ZIP 来源。"
+  },
+  "figures": [
+    "p.11 图1.1 右虚线返回内容",
+    "p.14 图1.2 完成后两栏都只见 T8",
+    "p.21 图1.3 橙字清楚区分写入与测试。三图缩至页高650像素可辨"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p.10 可区分建议、工具和结果，遮住回复就不能引文件。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "pp.12–18 先会看路径再写选择函数，可排除缺 search.py 的绝对路径。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p.5 只有仓库地址时需猜 ZIP 位置，标明版本下载入口，再从版权页独立找 start。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "pp.11、14、21 可独立复述返回箭头、T8 变化和未测区间。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "pp.22–23 同名复测能区别大小写与提前停止。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p.26 写入与测试分批查，注释和条件须分别核验，单猜选项不够。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p.24 交接表可重建目标、改动、返回 ID 三份证据。"
+    },
+    "continuity": {
+      "points": 9,
+      "evidence": "pp.16–17 只开目录便要求留着第二张网页，需回找，补打开第二份 HTML 后重做冲突。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p.13 数对派错想继续，p.17 函数定义重复已知内容会跳读，删定义后复述 binding。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p.23 两个同名开放项加同名完成项，预测返回两个开放 ID，能排除首项捷径。"
+    }
+  }
+}

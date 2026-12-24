@@ -1,0 +1,55 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "taskflowenglish_intermediate",
+  "sha256": "f8a57ca25fbb987a62da318c8e0526df199ee0c04c02967bf1ff9c5498d5479c",
+  "chapters": {
+    "04-loop": "p61–80 中级代理阅读。实测沿用上轮，终版复核页面和题解。p63 从四条消息再到 p67 预算，p70 分开观察器和回执输出。实测 end 两组 PASS、marker 为 amber-kite-47；推演 AA 重复，AB 预算尽，各两读，换 ID 找不到回执。未实测在线调用、跨系统安装或逐行重建全部模块。最有用的是AA 与 AB 能区分读到相同和不同内容。优先改进 p79 预算上限和双读问题重复，容易照记；加一次最后一轮仍请求文件，核对能否形成回答"
+  },
+  "figures": [
+    "图4.1–4，页 63, 67, 72, 78，缩小后标签和方向可辨。p72 重复与预算出口分开"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p61–80 一轮按请求计，读取另计"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p63 从四条消息再到 p67 预算，p70 分开观察器和回执输出"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p61–80 实测 end 两组 PASS、marker 为 amber-kite-47；推演 AA 重复，AB 预算尽，各两读，换 ID 找不到回执。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "图4.1–4，页 63, 67, 72, 78，缩小后标签和方向可辨。p72 重复与预算出口分开"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p61–80 AA 与 AB 能区分读到相同和不同内容"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p79 预算上限和双读问题重复，容易照记；加一次最后一轮仍请求文件，核对能否形成回答"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p78 依据末图可重新判断，一轮按请求计，读取另计"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p61–80 p78 从停止理由进入可追踪事件"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p61–80 值得继续追查，AA 与 AB 能区分读到相同和不同内容"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p61–80 实测 end 两组 PASS、marker 为 amber-kite-47；推演 AA 重复，AB 预算尽，各两读，换 ID 找不到回执。"
+    }
+  }
+}

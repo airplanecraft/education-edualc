@@ -1,0 +1,27 @@
+[
+  {
+    "id": "chat",
+    "en": "Chat model",
+    "zh": "聊天模型"
+  },
+  {
+    "id": "message",
+    "en": "Message",
+    "zh": "消息"
+  },
+  {
+    "id": "role",
+    "en": "Role",
+    "zh": "角色"
+  },
+  {
+    "id": "gateway",
+    "en": "Gateway",
+    "zh": "网关"
+  },
+  {
+    "id": "api",
+    "en": "Application programming interface",
+    "zh": "API"
+  }
+]

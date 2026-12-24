@@ -1,0 +1,15 @@
+{
+  "title": "Where each loop waits",
+  "a0": "Outer",
+  "b0": "Wait for input",
+  "c0": "Skip a blank line",
+  "a1": "Route",
+  "b1": "Command or question",
+  "c1": "Handle commands locally",
+  "a2": "Inner",
+  "b2": "Run the question",
+  "c2": "Allow another round",
+  "a3": "Finish",
+  "b3": "Save history",
+  "c3": "Wait for input again"
+}

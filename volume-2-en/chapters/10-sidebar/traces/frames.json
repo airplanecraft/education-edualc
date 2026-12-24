@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lesson": "10-sidebar",
+  "recordedAt": "2026-12-23T03:24:57.802355+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "lab.py",
+    "demo",
+    "all"
+  ],
+  "env": {
+    "OFFLINE": "1"
+  },
+  "entry": "ch10/end/lab.py",
+  "steps": [
+    {
+      "kind": "code",
+      "text": "\"\"\"Run the worktree sidebar lab offline.\nBook: Chapter 10, section 10.3\nRun: python lab.py demo all\n\"\"\"\nimport sys\nfrom pathlib import Path\n\nHERE = Path(__file__).resolve().parent\nsys.path.insert(0, str(HERE.parents[1]))\nfrom factory import bound, init\nfrom sidebar import State, labels, layout, sample\n\n\ndef delayed():\n    state = State()\n    state.accept(2, {\"cli\": (\"cli\", \"b\", True)}, 2)\n    state.accept(1, {\"cli\": (\"cli\", \"a\", False)}, 1)\n    assert state.rows[\"cli\"] == (\"cli\", \"b\", True)\n    print(\"accepted frame\", state.seq, \"dirty\", state.rows[\"cli\"][2])\n\n\ndef checks():\n    import tempfile\n    import subprocess\n    with tempfile.TemporaryDirectory() as folder:\n        subprocess.run([\"git\", \"init\", \"-q\", \"-b\", \"main\", folder], check=True)\n        path = str(Path(folder).resolve())\n        assert sample(path)[path][2] is False\n        (Path(path) / \"note\").touch()\n        assert sample(path)[path][2] is True\n    delayed()\n    state = State()\n    rows = {\"cli\": (\"cli\", \"abcd\", False)}\n    state.accept(1, rows, 1)\n    old = state.instances[\"cli\"]\n    state.accept(2, None, 2)\n    assert state.rows == rows and state.stale and state.success == 1\n    state.accept(3, {}, 3)\n    state.accept(4, rows, 4)\n    assert old != state.instances[\"cli\"]\n    assert layout(79, True) == 79 and layout(90, True) == 56\n    assert \"clean\" in next(labels(state))\n    print(\"old instance\", old, \"new instance\", state.instances[\"cli\"])\n\n\nif __name__ == \"__main__\":\n    args = sys.argv[1:]\n    if args == [\"check-start\"]:\n        print(HERE, sys.version.split()[0])\n    elif args == [\"init-repo\", \"--pair\"]:\n        init(HERE, mode=\"pair\")\n    elif args == [\"chat\"]:\n        import curses\n        from screen import chat\n        curses.wrapper(chat, bound(HERE))\n    elif args == [\"probe\", \"delayed\"]:\n        delayed()\n    elif args in ([\"test\", \"all\"], [\"demo\", \"all\"], [\"demo\"]):\n        checks()\n    else:\n        raise SystemExit(\"check-start | init-repo --pair | chat | probe delayed | test all | demo\")\n"
+    },
+    {
+      "kind": "stdout",
+      "text": "accepted frame 2 dirty True\nold instance 1 new instance 4\n"
+    }
+  ]
+}

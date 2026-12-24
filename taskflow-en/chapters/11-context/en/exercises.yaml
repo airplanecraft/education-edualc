@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "Compact the repeated passes while preserving the final failed case number. Compare both requests.",
+      "done": "Both runs report case-17. Compaction also makes room for the convention.",
+      "solution": "solutions/ch11_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "Place a required call and receipt at the exact budget boundary, then reduce the limit by one character.",
+      "done": "At an exact fit the identifiers match. One character below it the entire turn stops.",
+      "solution": "solutions/ch11_ex2.py"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"exercises":[{"id":"e1","prompt":"把固定键 rules 登记到 desk/rules.txt，更新声明和执行函数，并用空参数验证磁盘读取次数。","done":"rules 返回练习文件原文，空参数生成带原编号的错误，并且没有打开文件。","solution":"solutions/ch03_ex1.py"},{"id":"e2","prompt":"自己写一个显示函数，接收按 A、B 排列的请求和按 B、A 排列的回单。A 读 line，B 读 rules。按请求顺序返回源码和规则组成的列表。","done":"交换回单顺序后，两个请求仍然各自显示对应的文件内容。","solution":"solutions/ch03_ex2.py"}]}

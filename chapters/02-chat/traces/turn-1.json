@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "lesson": "02-chat",
+  "recordedAt": "2026-12-22T09:43:25+00:00",
+  "framework": "Python",
+  "frameworkVersion": "3.11.9",
+  "model": "deepseek-flash",
+  "command": [
+    "python -m edualc.chat --replay"
+  ],
+  "entry": "ch02/end/edualc/chat.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "Model: deepseek-flash\nInput: 28  Output: 133  Total: 161\nBecause text sorting compares characters from left to right, not whole numbers.\n\nFor `\"A10\"` and `\"A2\"`:\n\n- First character: `A` vs `A` — tie.\n- Second character: `1` vs `2`.\n\nSince `\"1\"` comes before `\"2\"` in text order, `\"A10\"` is placed before `\"A2\"`.\n\nThe key point is that `\"10\"` is treated as the characters `\"1\"` then `\"0\"`, not as the number ten. So text sorting does not understand that 2 is less than 10."
+    }
+  ]
+}

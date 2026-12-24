@@ -1,0 +1,1 @@
+{"exercises":[{"id":"e1","prompt":"构造对 search.py 的更新。给入口传入空列表的 append 充当写入器，省略批准函数，返回判定与列表。","done":"判定为 ask，列表为空。","solution":"solutions/ch07_ex1.py"},{"id":"e2","prompt":"编写只认可给定提议的回答函数。保持文件名不变，把旧串或新串改掉，再分别改变操作和目标。","done":"四种改动都得不到原提议的同意。","solution":"solutions/ch07_ex2.py"}]}

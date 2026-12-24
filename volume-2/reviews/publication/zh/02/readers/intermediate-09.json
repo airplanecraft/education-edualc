@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "09-worktrees": "p146–162 中级代理逐页浏览，实跑start check-start。148实跑init-repo得main 06d5678。最有用的是158未跟踪草稿躲过diff。变式推演，只有未跟踪文件也先保留。优先改善 p150重置练习容易沿用旧main，标两根目录并复查列表。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p149/152/155/159 图9.1起依次缩读可辨 共享基线、同级路径、cli独改、移除保留提交"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p151分支与目录可分离"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p150暂存练习后另开基线。p150重置练习容易沿用旧main，标两根目录并复查列表"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "p148实跑init-repo得main 06d5678。两个main须回查路径，给交接条加根路径并查列表"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p149/152/155/159 图9.1起依次缩读可辨 共享基线、同级路径、cli独改、移除保留提交"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p158未跟踪草稿躲过diff"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p162查各提交仅改一个文件"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p160能凭三份状态决定保留"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p160脏状态接侧栏"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p155漏等待列仍可过标题"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p146–162 换题判断，只有未跟踪文件也先保留"
+    }
+  }
+}

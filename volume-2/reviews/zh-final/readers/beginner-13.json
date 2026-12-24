@@ -1,0 +1,59 @@
+{
+  "role": "beginner",
+  "reviewer": "/root/vol_fresh_start",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "13-package": "p213–228。十二份快照先组装后制包、安装、联合验收。实跑 mine-xb1_mvyy Accepted mine，另装a4ch_ik4后alternate Web仅T8。独立判断 只改start未保存仍会取旧修订。 MINOR “同名文件有两份”要多次回看。建议命令前标开发端与接收端，复测先导出再装。"
+  },
+  "figures": [
+    "图13.1 p214按编号追来源",
+    "图13.2 p216后端与成品分开",
+    "图13.3 p217验实际导入",
+    "图13.4 p220本轮拒绝无新结果",
+    "图13.5 p224四件重建环境"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p213–228 构建清单记来源和文件，wheel供安装，导入来源是实际加载位置。"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p213–228 十二份快照先组装后制包、安装、联合验收。 需回查步骤。加开发和交付双列，重做缺清单诊断。"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p213–228 mine-xb1_mvyy Accepted mine，另装a4ch_ik4后alternate Web仅T8。"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p213–228 缩页可辨。图13.1 p214按编号追来源。图13.2 p216后端与成品分开。图13.3 p217验实际导入。图13.4 p220本轮拒绝无新结果。图13.5 p224四件重建环境"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p213–228 env-old揭出字符串前缀误判。"
+    },
+    "exercises": {
+      "points": 9,
+      "evidence": "p213–228 改副本一行即可验摘要。 需回查步骤。加开发和交付双列，重做缺清单诊断。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p213–228 空目录换题暴露隐含路径依赖。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p213–228 已验构建交下章选取。"
+    },
+    "engagement": {
+      "points": 4,
+      "evidence": "p213–228 “同名文件有两份”要多次回看。建议命令前标开发端与接收端，复测先导出再装。 需回查步骤。加开发和交付双列，重做缺清单诊断。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p213–228 只改start未保存仍会取旧修订。"
+    }
+  }
+}

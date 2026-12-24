@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mcp-client",
+    "en": "MCP client",
+    "zh": "MCP 客户端",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "mcp-server",
+    "en": "MCP server",
+    "zh": "MCP 服务端",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "stdio-transport",
+    "en": "Standard I/O transport",
+    "zh": "标准流传输",
+    "introducedIn": "07-mcp"
+  },
+  {
+    "id": "tool-declaration",
+    "en": "Tool declaration",
+    "zh": "工具声明",
+    "introducedIn": "07-mcp"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh": "用自己的 API Key 接入 DeepSeek，完成两轮对话"
+  },
+  "code": "ch02",
+  "requires": ["01-first"],
+  "introduces": [
+    "chat",
+    "message",
+    "role",
+    "gateway",
+    "api"
+  ]
+}

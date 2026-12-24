@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "stable-order"
+      ],
+      "prompt": "同级待办 T8 先于 T3 到达，谁先输出？",
+      "options": [
+        "T8",
+        "T3"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "同级保留到达次序。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "handoff"
+      ],
+      "prompt": "所有任务都已完成，函数返回什么？",
+      "options": [
+        "EMPTY 字符串",
+        "空列表"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "EMPTY 属于终端格式。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "handoff"
+      ],
+      "prompt": "拿到一份通过记录，先核对哪一项？",
+      "options": [
+        "被测文件版本",
+        "聊天轮数"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "改过文件以后，旧记录不能证明新版本通过。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "handoff"
+      ],
+      "prompt": "开放更新提请后谁决定是否写入？",
+      "options": [
+        "模型自动决定",
+        "审读差异的操作人"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "许可上限与这一次的批准分别判断。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "stable-order"
+      ],
+      "prompt": "怎样判断次序错误已经修好？",
+      "options": [
+        "比较两组输入的完整编号列表",
+        "比较第一项"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "交换同级项时首项可以不变。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "stable-order"
+      ],
+      "prompt": "同级 T12、T3、T11 都待办，按此顺序到达，组件返回什么？",
+      "options": [
+        "T12、T3、T11",
+        "T11、T12、T3",
+        "T3、T11、T12"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "同级按输入次序保留，不能按编号排序。"
+    }
+  ]
+}

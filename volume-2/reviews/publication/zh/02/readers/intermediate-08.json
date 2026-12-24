@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/pubfix_mid",
+  "sha256": "72955c8e0188dfd519c8399097bc455ebabc3e24ed1e732895a1302cba75b333",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "08-plugins": "p129–145 中级代理逐页浏览，实跑start check-start。138改安装副本触发握手失败。最有用的是139旧名称仍需实调。变式推演，换成技能名碰撞仍应保护旧项。优先改善 p137两份清单易改错处，附安装路径并复验broken。其余按文推演，未完整独立编程，盲答6/6。"
+  },
+  "figures": [
+    "p131/137/141 图8.1起依次缩读可辨 三个成员、失败撤销、移除保留记忆"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p133复制与注册分开"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "p134先撤销登记再讲栈移交"
+    },
+    "practice": {
+      "points": 13,
+      "evidence": "p138改安装副本触发握手失败。误改源清单会错过握手失败，标出安装目录再试"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p131/137/141 图8.1起依次缩读可辨 三个成员、失败撤销、移除保留记忆"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p139旧名称仍需实调"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p145预登记同名工具能验覆盖"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p143能交四条证据"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p143重名过渡到独立目录"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p136栈丢失导致入口消失"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p129–145 换题判断，换成技能名碰撞仍应保护旧项"
+    }
+  }
+}

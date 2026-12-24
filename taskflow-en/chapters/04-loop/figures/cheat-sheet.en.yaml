@@ -1,0 +1,21 @@
+{
+  "title": "Read-only loop",
+  "a0": "Request",
+  "b0": "Keep reply",
+  "c0": "Spend one turn",
+  "a1": "Receipt",
+  "b1": "Match IDs",
+  "c1": "Preview first",
+  "a2": "Exit",
+  "b2": "Text or repeat",
+  "c2": "Budget caps turns",
+  "a3": "Evidence",
+  "b3": "Change marker",
+  "c3": "Count reads",
+  "a4": "Decline",
+  "b4": "After reading",
+  "c4": "withheld, one read",
+  "a5": "Wrong ID",
+  "b5": "Check receipt",
+  "c5": "Stop on error"
+}

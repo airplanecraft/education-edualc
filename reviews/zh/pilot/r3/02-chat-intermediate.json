@@ -1,0 +1,58 @@
+{
+  "stage": "chapter",
+  "role": "intermediate",
+  "reviewer": "pilot_final_i",
+  "sha256": "2ddadfa8daccf542e58e12e0d99bacf61909ba7820efdb83331e85dee44ec409",
+  "chapters": {
+    "02-chat": "代理盲读 p3–5、20–35 ABACAB，从消息列表检查第二次请求，换两次输入。 p74–75核对全对。Python3.12 离线临时副本，2–4章使用配套成品模块验证行为，未逐行录入、联网或真人试读。优先改第一处扣分项。"
+  },
+  "figures": [
+    "图2.1 缩至445像素高 p23 role 与 content 分栏明确",
+    "图2.2 缩至445像素高 p25 网关箭头往返可读",
+    "图2.3 缩至445像素高 p30 虚线两行是新增历史",
+    "图2.4 缩至445像素高 p33 可分辨新答和回放"
+  ],
+  "blockers": [],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "p23 角色标签不能证明真实来源，inspect 的人工首答即反例"
+    },
+    "progression": {
+      "points": 14,
+      "evidence": "p5、23–24 跳读到消息列表要回翻20找目录，建议在2.2加 ch02/start 与文件名，复验从此直接启动 inspect"
+    },
+    "practice": {
+      "points": 15,
+      "evidence": "p28–31 换首问和追问分别报 mismatch，恢复原文两笔 Input 为28和177"
+    },
+    "figures": {
+      "points": 10,
+      "evidence": "p30 挡住虚线可复述第一笔只有规则与问题"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "p24、31 首答换成样本文字仍有四条，test 通过才另证交接"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "p35 新票触发匹配失败，人工 error 应读 message 后停止，能区分两类故障"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "p33 新问题查拼装选 inspect，查交接选 test"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "p32–33 本机文件名未入列表，引出读取动机"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "p31 最有帮助是划掉历史后追问还能指谁"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "p35 A5/A41 只出现在首问，追问仍能沿列表定位"
+    }
+  }
+}

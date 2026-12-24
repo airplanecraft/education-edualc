@@ -1,0 +1,56 @@
+Current worktrees: ['<temp>/taskflow-qyare34n/board', '<temp>/taskflow-qyare34n/cli', '<temp>/taskflow-qyare34n/main']
+workers> workers> workers> cli write W1
+board write W2
+workers> workers> --- 
++++ 
+@@ -1,7 +1,7 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
++TITLE = "Ready"
+ 
+ 
+ def view(project):
+-    return []
++    return ready(project)
+ write W1
+workers> cli write 47841 W1
+board write 47842 W2
+workers> Python: <temp>/edualc-installed-mfzc1mj0/bin/python 
+Package: <temp>/edualc-installed-mfzc1mj0/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-qyare34n/board', '<temp>/taskflow-qyare34n/cli', '<temp>/taskflow-qyare34n/main']
+workers> cli test W3
+workers> cli test 47841 W3
+board write 47842 W2
+workers> Python: <temp>/edualc-installed-mfzc1mj0/bin/python 
+Package: <temp>/edualc-installed-mfzc1mj0/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-qyare34n/board', '<temp>/taskflow-qyare34n/cli', '<temp>/taskflow-qyare34n/main']
+workers> cli test W4
+board write W5
+workers> cli test 47841 W4
+board write 47842 W5
+workers> workers> --- 
++++ 
+@@ -1,7 +1,7 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
++TITLE = "Board"
+ 
+ 
+ def view(project):
+-    return [], []
++    return ready(project), waiting(project)
+ write W5
+workers> cli test 47841 W4
+board write 47842 W5
+workers> Python: <temp>/edualc-installed-mfzc1mj0/bin/python 
+Package: <temp>/edualc-installed-mfzc1mj0/lib/python3.12/site-packages/edualc
+Current worktrees: ['<temp>/taskflow-qyare34n/board', '<temp>/taskflow-qyare34n/cli', '<temp>/taskflow-qyare34n/main']
+workers> board test W6
+workers> PASS content board
+workers> workers> PASS content cli
+workers> cli done 47841 None
+board done 47842 None
+workers> Python: <temp>/edualc-installed-mfzc1mj0/bin/python 
+Package: <temp>/edualc-installed-mfzc1mj0/lib/python3.12/site-packages/edualc

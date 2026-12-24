@@ -1,0 +1,16 @@
+{
+  "exercises": [
+    {
+      "id": "e1",
+      "prompt": "在第二次读之前停下，记录两次请求编号，再立即另问。",
+      "done": "第一次有执行事件，第二次只有请求；停止时实际读取数是一。",
+      "solution": "solutions/ch05_ex1.py"
+    },
+    {
+      "id": "e2",
+      "prompt": "输入 invalid 让第二个请求携带错误参数，找出成功读取的编号。",
+      "done": "两份回单，一次实际读取，只有第一次执行标为 read。",
+      "solution": "solutions/ch05_ex2.py"
+    }
+  ]
+}

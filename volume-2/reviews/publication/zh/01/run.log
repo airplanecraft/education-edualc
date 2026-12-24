@@ -1,0 +1,272 @@
+..............................                                           [100%]
+30 passed in 11.02s
+ch01/start test all
+test_changed_source_expires (test_lab.ApprovalTests.test_changed_source_expires) ... ok
+test_changed_test_expires_and_unfamiliar_checker_is_refused (test_lab.ApprovalTests.test_changed_test_expires_and_unfamiliar_checker_is_refused) ... ok
+test_practice_bytes_are_identical_across_platforms (test_lab.ApprovalTests.test_practice_bytes_are_identical_across_platforms) ... ok
+test_separate_permissions (test_lab.ApprovalTests.test_separate_permissions) ... ok
+test_unmarked_directory_is_refused (test_lab.ApprovalTests.test_unmarked_directory_is_refused) ... ok
+test_uses_bound_target (test_lab.EntryTests.test_uses_bound_target) ... ok
+test_finish_affects_only_web (test_lab.ViewTests.test_finish_affects_only_web) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.063s
+
+OK
+ch01/start save-part
+Saved ch01 revision 1
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch01/1
+ch02/start test all
+test_layers (test_project.Config.test_layers) ... ok
+test_projects (test_project.Config.test_projects) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+OK
+ch02/start save-part
+test_layers (test_project.Config.test_layers) ... ok
+test_projects (test_project.Config.test_projects) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch02/1
+ch03/start test all
+W1 proposed -> approved -> written
+FileNotFoundError: No such file or directory
+request a new test
+parent: ['filter project', 'check status'] child: ['filter project', 'check status', 'inspect labels']
+no pending request
+ch03/start save-part
+W1 proposed -> approved -> written
+FileNotFoundError: No such file or directory
+request a new test
+parent: ['filter project', 'check status'] child: ['filter project', 'check status', 'inspect labels']
+no pending request
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch03/1
+ch04/start test all
+PASS memory
+ch04/start save-part
+PASS memory
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch04/1
+ch05/start test all
+before login {'Web:T8': 'waiting', 'API:T8': 'waiting'}
+after  login {'Web:T8': 'waiting', 'API:T8': 'done'}
+Input, approval and stop condition present
+latest body loaded on request
+Choose a source: project:isolation, user:isolation
+ch05/start save-part
+before login {'Web:T8': 'waiting', 'API:T8': 'waiting'}
+after  login {'Web:T8': 'waiting', 'API:T8': 'done'}
+Input, approval and stop condition present
+latest body loaded on request
+Choose a source: project:isolation, user:isolation
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch05/1
+ch06/start test all
+before_tool: wrong project or target | card: waiting
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+before_tool: wrong project or target | card: waiting
+wrong root rejected: waiting
+approval: preview expired
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: untested
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) wrong
+/trace: failed
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: passed
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: untested
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) wrong
+/trace: failed
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: passed
+/trace: timeout
+/verify: expired
+ch06/start save-part
+before_tool: wrong project or target | card: waiting
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+before_tool: wrong project or target | card: waiting
+wrong root rejected: waiting
+approval: preview expired
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: untested
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) wrong
+/trace: failed
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: passed
+preview: card.txt -> ready | test: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: written
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: untested
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) wrong
+/trace: failed
+test request: books/mcp/lab/.venv/bin/python -c import pathlib,sys; sys.exit(pathlib.Path('card.txt').read_text() != sys.argv[1]) ready
+/trace: passed
+/trace: timeout
+/verify: expired
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch06/1
+ch07/start test all
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+ch07/start save-part
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch07/1
+ch08/start test all
+installed
+{'name': 'team-kit', 'version': '1.0', 'skill': 'review.md', 'hook': 'require-title', 'service': 'server.py'}
+enabled
+['skill:base', 'skill:review']
+['tool:rules']
+empty title accepted: False
+Docs conditions: ()
+keep
+ch08/start save-part
+installed
+{'name': 'team-kit', 'version': '1.0', 'skill': 'review.md', 'hook': 'require-title', 'service': 'server.py'}
+enabled
+['skill:base', 'skill:review']
+['tool:rules']
+empty title accepted: False
+Docs conditions: ()
+keep
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch08/1
+ch09/start test all
+PASS assigned paths and rejected edits
+ch09/start save-part
+PASS assigned paths and rejected edits
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch09/1
+ch10/start test all
+accepted frame 2 dirty True
+old instance 1 new instance 4
+ch10/start save-part
+accepted frame 2 dirty True
+old instance 1 new instance 4
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch10/1
+ch11/start test all
+PASS queue [('cli', 47644), ('board', 47645)]
+ch11/start save-part
+PASS queue [('board', 47650), ('cli', 47649)]
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch11/1
+ch12/start test all
+PASS evaluator
+ch12/start save-part
+PASS evaluator
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/ch12/1
+ch13/start assemble --mine
+ch01 my-build/ch01/1 {'entry.py': 'fa0e81b0161e025816362616899290bee3a4466f214a3a9693a7505c050b06f1'}
+ch02 my-build/ch02/1 {'project.py': 'b682f3e70502e71ba73e210cd7f04a60aa052c77313a86d97bb8cdcab3f66ec7'}
+ch03 my-build/ch03/1 {'session.py': '37ccd24756e046397a6f7da5e165bf02fe1cd52065b8cfbcfeefeaa1394d1f33'}
+ch04 my-build/ch04/1 {'memory.py': 'ffd881e31399fabe69522205b436f03f6360c2941592d7487150b1be9917e418'}
+ch05 my-build/ch05/1 {'skills.py': 'b925cee3ec1ed3f26b80dc59947d68cb96b8723cf5a36adeb27ac2a9ca5cdd4d'}
+ch06 my-build/ch06/1 {'hooks.py': '242ac15608c0402b6ffd96990b8fe00327f2b685b2652bae198bc18698f8417b'}
+ch07 my-build/ch07/1 {'client.py': 'bdbf06b9213a88ddb7496d3d226a974dc4e55073d78ca57ba9869b5e3da90182'}
+ch08 my-build/ch08/1 {'edualc/plugin.py': '3f86d0c99dd6173b9cf4649c010acf6065ce3e1ddfd3e522a031ce15b82c58c6'}
+ch09 my-build/ch09/1 {'trees.py': '5438320c47a0a1f402edc5a8648c9fe202ae7b62cbbe0e2e32ceaf2ac3c562d8'}
+ch10 my-build/ch10/1 {'sidebar.py': '34aa1f160609ba5a53f3bad51d5f055c2a9f194963a90dd5a9a37d6c1d5e9595'}
+ch11 my-build/ch11/1 {'workers.py': 'e6bd6fce04746248de4fc6fbb6c560550a13a37ea770ba5cb698130b763914d9'}
+ch12 my-build/ch12/1 {'evaluate.py': '9660b6b0bfb27b73a3ea1155d3c5ecdcfc620399773ee3e552252a7adcf74607'}
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/mine-26l4z3k7
+ch13/start build --mine
+edualc-2.0.0-py3-none-any.whl
+.work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/mine-26l4z3k7/edualc-2.0.0-py3-none-any.whl 392a3b2495053e4a92c7ddcd8d15833e3de97125c18d62c65680f86752925016
+ch13/start install-check --mine
+Processing .work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/mine-26l4z3k7/edualc-2.0.0-py3-none-any.whl
+Installing collected packages: edualc
+Successfully installed edualc-2.0.0
+Python: <temp>/edualc-installed-mfzc1mj0/bin/python 
+Package: <temp>/edualc-installed-mfzc1mj0/lib/python3.12/site-packages/edualc
+Build: mine-26l4z3k7 392a3b2495053e4a92c7ddcd8d15833e3de97125c18d62c65680f86752925016
+ch13/start acceptance --mine
+Python: <temp>/edualc-installed-mfzc1mj0/bin/python 
+Package: <temp>/edualc-installed-mfzc1mj0/lib/python3.12/site-packages/edualc
+Web team:ready Check prerequisites. request a new test
+
+Live local service: ('Review the page sketch',)
+
+cli <temp>/taskflow-ix8_vrk6/cli
+board <temp>/taskflow-ix8_vrk6/board
+main <temp>/taskflow-ix8_vrk6/main 5d159d31b04cb9d550e2deb215e418dafaec4643
+Current worktrees: ['<temp>/taskflow-ix8_vrk6/board', '<temp>/taskflow-ix8_vrk6/cli', '<temp>/taskflow-ix8_vrk6/main']
+cli write W1
+board write W2
+
+Current worktrees: ['<temp>/taskflow-ix8_vrk6/board', '<temp>/taskflow-ix8_vrk6/cli', '<temp>/taskflow-ix8_vrk6/main']
+--- 
++++ 
+@@ -1,7 +1,7 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
++TITLE = "Ready"
+ 
+ 
+ def view(project):
+-    return []
++    return ready(project)
+ write W1
+cli test W3
+
+Current worktrees: ['<temp>/taskflow-ix8_vrk6/board', '<temp>/taskflow-ix8_vrk6/cli', '<temp>/taskflow-ix8_vrk6/main']
+cli test W4
+board write W5
+
+PASS content cli
+Current worktrees: ['<temp>/taskflow-ix8_vrk6/board', '<temp>/taskflow-ix8_vrk6/cli', '<temp>/taskflow-ix8_vrk6/main']
+ test W4
+
+Current worktrees: ['<temp>/taskflow-ix8_vrk6/board', '<temp>/taskflow-ix8_vrk6/cli', '<temp>/taskflow-ix8_vrk6/main']
+--- 
++++ 
+@@ -1,7 +1,7 @@
+ from core import ready, waiting
+ 
+-TITLE = "Draft"
++TITLE = "Board"
+ 
+ 
+ def view(project):
+-    return [], []
++    return ready(project), waiting(project)
+ write W5
+board test W6
+
+PASS content board
+Current worktrees: ['<temp>/taskflow-ix8_vrk6/board', '<temp>/taskflow-ix8_vrk6/cli', '<temp>/taskflow-ix8_vrk6/main']
+ test W6
+
+{'name': 'read_line', 'arguments': '{"key": "line"}'}
+{"source": "history", "request_id": "call_00_7V0cF8fXQhc1nyzK0nXh4029", "approved": false}
+
+Caught routing error and verified correction: {'API': ['board-ready', 'board-waiting'], 'Docs': ['board-ready', 'board-waiting']}
+Accepted mine .work/edualc/pub-zh-01/book/tmp/books-edualc-2/my-build/accepted/mine-26l4z3k7
+ch13/start select-build --mine
+Handoff mine <temp>/handoff-46p4way4
+ch14/start select-build --mine
+Handoff mine <temp>/handoff-kgahlwiw
+ch14/start probe stale-binding
+Wrong project registry; no proposal issued
+ch14/start init-repo --pair
+cli <temp>/taskflow-qyare34n/cli
+board <temp>/taskflow-qyare34n/board
+main <temp>/taskflow-qyare34n/main 9c387e63951d856acb9177c75700c90089583d65

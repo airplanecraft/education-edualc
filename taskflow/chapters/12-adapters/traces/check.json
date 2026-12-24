@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "lesson": "12-adapters",
+  "recordedAt": "2026-12-22T11:44:35.668188+00:00",
+  "model": "none",
+  "framework": "Python",
+  "frameworkVersion": "3.12.12",
+  "command": [
+    "python",
+    "test_providers.py"
+  ],
+  "env": {},
+  "entry": "ch12/end/test_providers.py",
+  "steps": [
+    {
+      "kind": "stdout",
+      "text": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n"
+    }
+  ]
+}

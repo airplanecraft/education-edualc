@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "两个分支的 HEAD 相同意味着什么？",
+      "options": [
+        "目录相同",
+        "当前提交相同",
+        "暂存区共享"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "两棵树可从同一提交独立开发。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "普通 diff 空白，哪里可见已暂存的一行？",
+      "options": [
+        "git branch",
+        "git log",
+        "git diff --cached"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "暂存区相对当前提交的差异用 --cached 查看。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "要创建 cli 的同级目录，在 main 应写哪个路径？",
+      "options": [
+        "../cli",
+        "./cli",
+        "main/cli"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "先上一层才能落在共同父目录。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "标题通过但漏等待列，用什么捕捉？",
+      "options": [
+        "提交号",
+        "board 内容检查",
+        "工作树列表"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "内容断言包含任务和前置任务。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "移除前 cli 有未提交文件，下一步？",
+      "options": [
+        "强制移除",
+        "删除分支",
+        "先检查修改"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "未提交内容还没有进入分支历史。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "git-worktree"
+      ],
+      "prompt": "如何重新检出仍存在的 cli 分支？",
+      "options": [
+        "git worktree add ../cli cli",
+        "git init cli",
+        "git add cli"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "明确指定已有分支可以重新建立检出目录。"
+    }
+  ]
+}

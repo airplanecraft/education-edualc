@@ -1,0 +1,55 @@
+{
+  "role": "intermediate",
+  "reviewer": "/root/vol_fresh_mid",
+  "sha256": "838ce904664cd0a69265dee8348544759fc8a6e35d60c5aff03096bb469e7372",
+  "blockers": [],
+  "stage": "chapter",
+  "chapters": {
+    "03-sessions": "第3章 p42–59 中级代理，实跑范围为 end 输出 request a new test、no pending request，匿名脚本要回找3.5。其余以阅读推演。最有帮助的是已写缺记录与后来留便签必须分流。独立变式推演为日志末尾只写半个中文字符，保留上一个完整偏移等下轮。先改处与复验建议为图3.2补先看拒绝，练习旁补起点；拿已拒绝且仍原版重判。"
+  },
+  "figures": [
+    "第3章 p42–59 PDF 缩览。图3.1 p43测试问号；图3.2 p49三路判断；图3.3 p53共用card；图3.4 p56拒绝归零可读，49单看未带拒绝前置。"
+  ],
+  "scores": {
+    "clarity": {
+      "points": 15,
+      "evidence": "第3章 p42–59 会话号定位日志，动作号串联写入。"
+    },
+    "progression": {
+      "points": 15,
+      "evidence": "第3章 p42–59 追加、完整行、检查点、恢复和计划分叉逐级加状态。"
+    },
+    "practice": {
+      "points": 14,
+      "evidence": "第3章 p42–59 end 输出 request a new test、no pending request，匿名脚本要回找3.5。扣分处及复验建议见本章记录。图3.2补先看拒绝，练习旁补起点；拿已拒绝且仍原版重判。"
+    },
+    "figures": {
+      "points": 9,
+      "evidence": "第3章 p42–59 43测试问号、49三路判断、53共用card、56拒绝归零可读，49单看未带拒绝前置。扣分处及复验建议见本章记录。图3.2补先看拒绝，练习旁补起点；拿已拒绝且仍原版重判。"
+    },
+    "examples": {
+      "points": 10,
+      "evidence": "第3章 p42–59 已写缺记录与后来留便签必须分流。"
+    },
+    "exercises": {
+      "points": 10,
+      "evidence": "第3章 p42–59 匿名现场加重放两行，不能只看最后状态。"
+    },
+    "summary": {
+      "points": 5,
+      "evidence": "第3章 p42–59 交接需会话、版本与仍缺证据。"
+    },
+    "continuity": {
+      "points": 10,
+      "evidence": "第3章 p42–59 历史增长直接引出压缩。"
+    },
+    "engagement": {
+      "points": 5,
+      "evidence": "第3章 p42–59 “另一份从未获准写的卡”能防拿错现场。"
+    },
+    "transfer": {
+      "points": 5,
+      "evidence": "第3章 p42–59 日志末尾只写半个中文字符，保留上一个完整偏移等下轮。"
+    }
+  }
+}

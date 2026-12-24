@@ -1,0 +1,9 @@
+{
+  "title": "Before handoff",
+  "a0": "Command",
+  "b0": "Absolute path and version",
+  "a1": "Origin",
+  "b1": "Import path and wheel digest",
+  "a2": "Behavior",
+  "b2": "Check both argument lists"
+}

@@ -1,0 +1,6 @@
+{
+  "a": "Record same baseline",
+  "b": "Run both branch checks",
+  "c": "Wait for both exits",
+  "d": "Count integration separately"
+}

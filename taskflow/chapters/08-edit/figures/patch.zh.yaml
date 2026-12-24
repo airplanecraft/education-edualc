@@ -1,0 +1,12 @@
+{
+  "title": "三张任务卡，两道判断",
+  "a0": "T1",
+  "b0": "Login timeout",
+  "c0": "标题符合，状态 done → 跳过",
+  "a1": "T2",
+  "b1": "Login button",
+  "c1": "标题符合，状态 open → 收入 T2",
+  "a2": "T3",
+  "b2": "Export report",
+  "c2": "标题不符 → 跳过"
+}

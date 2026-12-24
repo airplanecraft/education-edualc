@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "terms": [
+        "event"
+      ],
+      "prompt": "两份回单能证明什么？",
+      "options": [
+        "两次实际读取",
+        "两个调用分别得到结果"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "错误参数也会产生回单。"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "terms": [
+        "event"
+      ],
+      "prompt": "哪项用来配对回单？",
+      "options": [
+        "事件序号",
+        "调用标识"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "同一次调用的多条事件共享标识。"
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "terms": [
+        "step"
+      ],
+      "prompt": "停止后哪项保留？",
+      "options": [
+        "临时用户消息",
+        "已发生的读取计数"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "放弃问题不会撤销磁盘读取。"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "terms": [
+        "step"
+      ],
+      "prompt": "哪项增加模型请求数？",
+      "options": [
+        "/trace",
+        "单步真正发起请求"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "查询只读取事件列表。"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "terms": [
+        "profile"
+      ],
+      "prompt": "切换来源后历史如何处理？",
+      "options": [
+        "从空对话开始",
+        "带走旧问题"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "不同来源分别开始对话。"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "terms": [
+        "step"
+      ],
+      "prompt": "新问题已进入单步模式，还未输入第一次 /next 就按 /stop，哪个数会增加？",
+      "options": [
+        "实际读取数",
+        "模型请求数",
+        "记录的事件条数"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "停止本身留下一条记录。生成器尚未推进，模型和文件都没有被访问。"
+    }
+  ]
+}
